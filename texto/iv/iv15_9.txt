@@ -1,0 +1,31 @@
+@iv/iv15_9.ivt
+=1 21
++msg:2:13:Mmm...<KEY><W><C>
+=3 1
++msg:1:1:¿Qué le pasa?<KEY><W><C>
+=21 1
++msg:2:13:Es que no sé qué preparar<BR>para la cena...<KEY>
++msg:2:13:Por más que lo pienso,<BR>se me ocurre siempre<BR>lo mismo.<KEY><W><C>
+=3 1
++msg:1:1:¿Y qué se le ocurre?<KEY><W><C>
+=30 3
++msg:2:13:Calabaza gratinada, oveja<BR>bomba gratinada, tiburón<BR>flotante gratinado...<KEY><W><C>
+=34 15
++msg:1:1:Todo gratinado...<KEY><W><C>
+=50 14
++msg:3:2:¿Me permite una<BR>sugerencia?<KEY>
++msg:3:2:En ese caso, ¿qué le<BR>parece un guiso?<KEY>
++msg:3:2:Un guiso de calabaza<BR>también puede ser muy<BR>rico, ¿sabe?<KEY><W><C>
+=67 2
++msg:2:13:Guiso de calabaza...<KEY>
+=70 1
++msg:2:13:¡Claro! ¡No se me había<BR>ocurrido!<KEY>
++msg:2:13:Eso voy a preparar<BR>esta noche.<KEY><W><C>
+=3 1
++msg:1:1:¡Qué bien!<KEY><W><C>
+=21 1
++msg:2:13:¡Muchísimas gracias<BR>a las dos!<KEY>
++msg:2:13:Ya tengo para una buena<BR>temporada de guisos.<KEY><W><C>
+=77 27
++msg:3:2:...<KEY><W><C>
+=105 8

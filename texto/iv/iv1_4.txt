@@ -1,0 +1,25 @@
+@iv/iv1_4.ivt
+=1 22
++msg:0:2:Bien... Antes de empezar<BR>a dirigir una tienda<BR>de objetos,<KEY>
++msg:0:2:te voy a explicar lo<BR>mínimo que debes saber.<KEY><W><C>
+=25 2
++msg:1:1:¡Sí! ¿Qué hago primero?<KEY><W><C>
+=28 3
++msg:0:2:Veamos... Empecemos por<BR>exponer la mercancía.<KEY>
++msg:0:2:No sirve de mucho<BR>conseguir mercancía<BR>y dejarla guardada.<KEY>
++msg:0:2:Los clientes ni siquiera<BR>podrán verla.<KEY><W><C>
+=25 1
++msg:1:1:Tengo que acercarme<BR>a una mesa, ¿no?<KEY><W><C>
+=21 1
++msg:0:2:Así es... Primero elige<BR>la mesa donde quieres<BR>exponer algo<KEY>
++msg:0:2:y después selecciona<BR>el objeto.<KEY>
++msg:0:2:Lo que expongas también<BR>influirá en el ambiente<BR>de la tienda,<KEY>
++msg:0:2:así que procura elegir<BR>con cuidado...<KEY><W><C>
+=45 3
++msg:1:1:¡Sí!<KEY><W><C>
+=21 1
++msg:0:2:Bien, para empezar,<KEY>
++msg:0:2:intenta colocar en las<BR>mesas todos los objetos<BR>que tienes ahora.<KEY><W><C>
+=52 2
++msg:1:1:¡Sííí!<KEY><W><C>
+=55 6

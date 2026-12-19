@@ -1,0 +1,28 @@
+@iv/iv18_6.ivt
+=1 23
++msg:2:7:Así que vienes de un país<BR>del norte, Louie.<KEY>
++msg:2:7:Allí el invierno es<BR>tremendo, ¿no?<KEY><W><C>
+=26 2
++msg:3:3:Ya lo creo. Cae una<BR>cantidad absurda de nieve.<KEY>
++msg:3:3:Más de una vez casi<BR>me quedé sepultado<BR>al salir de casa.<KEY><W><C>
+=30 2
++msg:2:7:¡La nieve te pone bien<BR>fuertes las piernas!<BR>Da gusto contar contigo.<KEY><W><C>
+=34 2
++msg:3:3:Pues para querer ser<BR>sacerdote, usted está<BR>muy en forma, Elan.<KEY><W><C>
+=37 2
++msg:2:7:Ja, ja, ja. Es que así son<BR>las cosas en mi orden.<KEY>
++msg:2:7:¡Aunque a mí eso me viene<BR>como anillo al dedo!<KEY><W><C>
+=41 2
++msg:2:7:...En fin...<KEY>
++msg:2:7:Ya va siendo hora, ¿no?<KEY><W><C>
+=45 3
++msg:3:3:¡Vamos allá! ¡Hoy sí<BR>que no pierdo!<KEY><W><C>
+=49 3
++msg:2:7:¡A darle!<KEY><W><C>
+=53 6
++msg:3:3:¡Jefe! ¡Lo de hoy me lo<BR>apunta a la cuenta!<KEY><W><C>
+=60 28
++msg:1:1:Qué rápido se fueron<BR>los dos...<KEY><W><C>
+=89 1
++msg:0:2:...De veras. Eso es<BR>casi lo mismo que irse<BR>sin pagar.<KEY><W><C>
+=91 8

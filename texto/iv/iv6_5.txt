@@ -1,0 +1,29 @@
+@iv/iv6_5.ivt
+=1 22
++msg:4:7:¡Ey! ¿Qué tal?<KEY><W><C>
+=24 3
++msg:1:1:¡Ah, Elan! ¡Así que vino<BR>a visitarnos!<KEY><W><C>
+=21 1
++msg:4:7:No creo que pueda comprar<BR>nada muy caro, pero...<KEY><W><C>
+=3 1
++msg:1:1:No importa. Mirar es<BR>gratis.<KEY><W><C>
+=32 2
++msg:4:7:¡Ja, ja, ja! En eso<BR>tienes razón.<KEY><W><C>
+=35 13
++msg:0:2:...<KEY><W><C>
+=49 15
++msg:4:7:Este...<KEY><W><C>
+=65 2
++msg:1:1:A ver... ¿Ustedes dos<BR>no se conocían?<KEY>
++msg:1:1:Ella es Tear. Llevamos<BR>la tienda juntas.<KEY>
++msg:1:1:Tear, él es Elan,<BR>el aventurero.<KEY><W><C>
++msg:0:2:En este establecimiento<BR>no se fía. ¿Lo sabía?<KEY><W><C>
+=71 16
++msg:4:7:Ay, caray... ¿Me viste<BR>aquella vez en la taberna?<KEY>
+=9 1
++msg:4:7:Aquí voy a pagar como se<BR>debe, tranquila.<KEY><W><C>
+=90 2
++msg:0:2:En ese caso, no hay<BR>problema. ¡Bienvenido<BR>a Recettear!<KEY><W><C>
+=93 2
++msg:4:7:¡Gracias! Me pasaré<BR>de vez en cuando.<KEY><W><C>
+=96 8

@@ -1,0 +1,34 @@
+@iv/iv17_36.ivt
+=1 14
++msg:4:17:...Snif.<KEY><W><C>
+=16 18
++msg:1:1:¿Qué te pasa?<KEY><W><C>
+=35 2
++msg:4:17:Perdí mi broche favorito<BR>del pelo.<KEY><W><C>
+=4 1
++msg:1:1:No llores. Te vamos<BR>a ayudar a buscarlo.<KEY><W><C>
+=14 1
++msg:4:17:¿De veras?<KEY><W><C>
+=42 3
++msg:1:1:¡Sí, déjamelo a mí!<KEY>
++msg:1:1:¡Aunque no lo parezca,<BR>Tear es experta en<BR>encontrar cosas!<KEY><W><C>
+=47 2
++msg:0:2:¡¿Qué?!<KEY><W><C>
++msg:1:1:Puede meterse en cualquier<BR>rendijita para buscarlo.<KEY><W><C>
+=51 1
++msg:0:2:...Así que era eso.<KEY><W><C>
+=53 3
++msg:4:17:Sí, gracias.<KEY><W><C>
+=57 8
++msg:1:1:Qué bueno que apareció,<BR>¿verdad?<KEY><W><C>
+=14 1
++msg:4:17:¡Muchas gracias a las dos!<KEY><W><C>
+=68 4
++msg:0:2:...<KEY><W><C>
+=29 1
++msg:1:1:Tear, estás toda negra.<KEY><W><C>
+=59 1
++msg:0:2:De todos los lugares<BR>posibles, tenía que caer<BR>en una alcantarilla...<KEY><W><C>
+=43 1
++msg:1:1:Buen trabajo, Tear.<KEY><W><C>
+=79 6

@@ -1,0 +1,50 @@
+@iv/iv8_1.ivt
+=1 13
++msg:4:0:...<KEY><W><C>
+=15 5
++msg:4:0:...<KEY><W><C>
+=21 7
++msg:4:0:...<KEY><W><C>
+=29 19
++msg:1:1:Disculpe...<KEY><W><C>
+=49 30
++msg:4:0:Sí, ¿en qué puedo<BR>ayudarla?<KEY><W><C>
+=3 1
++msg:1:1:¿Busca algo? Si le parece,<BR>podríamos ayudarla<BR>nosotras.<KEY><W><C>
+=83 3
++msg:4:0:Ah, no... Es que me<BR>parece que me perdí.<KEY>
++msg:4:0:¿Dónde estaré exactamente?<KEY><W><C>
+=88 15
++msg:1:1:...Este... Eso de<BR>"dónde"...<KEY><W><C>
+=3 1
++msg:0:2:Esta mazmorra cambia<BR>de forma cada vez<BR>que uno entra.<KEY>
++msg:0:2:Ni siquiera nosotras<BR>sabemos con exactitud<BR>dónde...<KEY><W><C>
+=107 23
++msg:4:0:¡Ay, vaya! ¿Esto es<BR>una mazmorra?<KEY><W><C>
+=131 29
++msg:0:2:...¿Cómo dice?<KEY><W><C>
+=161 3
++msg:4:0:Qué raro. Si yo iba<BR>de la taberna a casa.<KEY><W><C>
+=165 15
++msg:1:1:Guau... A su manera,<BR>es impresionante.<KEY><W><C>
++msg:0:2:¡¿Cómo pudo perderse<BR>tanto como para llegar<BR>hasta aquí?!<KEY><W><C>
+=182 2
++msg:4:0:Pues la verdad, yo tampoco<BR>tengo la menor idea...<KEY><W><C>
+=185 3
++msg:1:1:...Ah, ya veo.<KEY><W><C>
+=189 3
++msg:4:0:¿Y ahora qué voy<BR>a hacer...?<KEY><W><C>
+=193 2
++msg:0:2:Veamos... Para salir<BR>de aquí,<KEY>
++msg:0:2:¿por qué no busca uno<BR>de los portales que hay<BR>cada pocos pisos?<KEY><W><C>
+=197 2
++msg:4:0:Ay, muchas gracias...<BR>Qué hada tan amable.<KEY><W><C>
+=200 2
++msg:0:2:Ah, de nada... Tenga<BR>cuidado.<KEY><W><C>
+=203 2
++msg:4:0:Bueno, con su permisooo...<KEY><W><C>
+=206 6
++msg:0:2:...<KEY><W><C>
+=165 1
++msg:1:1:Qué señora tan curiosa,<BR>¿no?<KEY><W><C>
+=215 8

@@ -1,0 +1,55 @@
+@data/enemy.txt
+1 38 11	Fluido de limo
+1 50 10	Espada mellada
+2 38 11	Fluido de limo
+3 38 11	Fluido de limo
+4 38 11	Fluido de limo
+5 38 11	Fluido de limo
+6 38 11	Piedra de limo
+7 39 8	Ala de murciélago
+8 39 8	Ala de murciélago
+9 39 8	Ala de murciélago
+10 39 8	Ala de murciélago
+11 39 11	Espiral repelente
+12 39 11	Espiral repelente
+13 39 11	Espiral repelente
+14 39 12	Hongo expansivo
+15 39 12	Hongo expansivo
+16 39 13	Hierba pestilente
+17 39 8	Castaña espinosa
+18 39 9	Aleta de tiburón
+19 39 7	Aceite rojo
+20 39 11	Hielo perpetuo
+21 39 14	Carbón ritual
+22 39 18	Base antiparálisis
+23 39 8	Bola de pelo
+24 40 16	Escama ígnea
+25 40 5	Pedernal
+26 40 5	Pedernal
+27 40 9	Carga de pólvora
+28 40 9	Carga de pólvora
+29 40 14	Calentador natural
+30 40 14	Calentador natural
+31 40 13	Cristal de hielo
+32 40 12	Cristal de vacío
+33 40 13	Cristal de tierra
+34 40 11	Cristal de viento
+35 40 12	Cristal de fuego
+36 40 14	Cristal de veneno
+37 40 17	Gema de parálisis
+38 40 10	Lágrima espectral
+39 40 10	Lágrima espectral
+40 44 11	Hígado de limo
+41 44 12	Grano de café
+42 44 12	Brote carnívoro
+43 44 16	Cristal de sombra
+44 44 4	Cola larga
+45 44 11	Corazón peludo
+46 44 10	Gran colmillo
+47 44 9	Tornillo enorme
+48 44 9	Tornillo enorme
+49 44 17	Coraza de insecto
+50 44 11	Caparazón duro
+51 44 11	Caparazón duro
+52 44 10	Piedra de medusa
+53 44 10	Piedra de medusa

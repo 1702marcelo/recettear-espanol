@@ -1,0 +1,38 @@
+@iv/iv15_5.ivt
+=1 19
++msg:2:17:¡Buaaa, buaaa!<KEY><W><C>
+=21 14
++msg:1:1:...¿Qué te pasó?<KEY><W><C>
+=36 2
++msg:2:17:Es que... mi muñequita...<KEY><W><C>
+=39 2
++msg:1:1:Ah... Se le descosió<BR>el hombro.<KEY><W><C>
+=19 1
++msg:2:17:Y era mi favorita...<KEY><W><C>
+=44 22
++msg:1:1:¡Ya sé! Préstamela<BR>un ratito.<KEY><W><C>
+=67 3
++msg:2:17:Sí, toma...<KEY><W><C>
+=3 1
++msg:1:1:Creo que en el bolsillo<BR>tengo hilo y aguja...<KEY><W><C>
+=74 6
++msg:1:1:A ver, ¿qué tal así?<KEY><W><C>
+=81 3
++msg:2:17:¡Vivaaa! ¡Muchas gracias!<KEY><W><C>
+=85 2
++msg:1:1:De nada.<KEY><W><C>
+=88 9
++msg:2:17:¡Adióóós!<KEY><W><C>
+=98 10
++msg:3:2:Además de las<BR>manualidades, se te da<BR>bien la costura.<KEY><W><C>
+=110 2
++msg:1:1:¿Y tú, Tear? ¿No haces<BR>estas cosas tú misma?<KEY><W><C>
+=113 2
++msg:3:2:...<KEY><W><C>
+=116 2
++msg:1:1:...¿Mmm?<KEY><W><C>
+=119 2
++msg:3:2:Bueno... ¿Adónde vamos<BR>ahora?<KEY><W><C>
+=122 15
++msg:1:1:...No se te da muy bien,<BR>¿verdad?<KEY><W><C>
+=138 6

@@ -1,0 +1,17 @@
+@iv/iv14_12.ivt
+=1 24
++msg:1:1:¡La taberna siempre está<BR>llena! ¡Qué buen negocio!<KEY><C><W>
+=26 3
++msg:0:2:Sí... Sobre todo<BR>con tantos aventureros<BR>en la ciudad.<KEY><C><W>
+=30 3
++msg:1:1:Pero... ¿Y si un día<BR>desaparecen las mazmorras<KEY>
++msg:1:1:y dejan de venir<BR>aventureros?<KEY><C><W>
+=36 2
++msg:0:2:Seguramente iría<BR>decayendo.<KEY>
++msg:0:2:La taberna y casi todas<BR>las tiendas tendrían<BR>que cerrar.<KEY>
++msg:0:2:Naturalmente, Recettear<BR>también...<KEY><C><W>
+=4 1
++msg:1:1:...¿Llegará un día<BR>en que pase algo así?<KEY><C><W>
+=26 1
++msg:0:2:Quién sabe...<KEY><C><W>
+=49 6

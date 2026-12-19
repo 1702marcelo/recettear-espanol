@@ -1,0 +1,22 @@
+@iv/iv18_8.ivt
+=1 14
++msg:4:13:Ay...<KEY><W><C>
+=16 19
++msg:1:1:Hola. La veo un poquito<BR>decaída.<KEY><W><C>
+=36 2
++msg:4:13:Últimamente me canso<BR>por cualquier cosa.<BR>¿Será la edad?<KEY><W><C>
+=40 2
++msg:0:2:Cuando esté cansada,<BR>pruebe a comer algo dulce.<KEY>
++msg:0:2:El azúcar estimula<BR>el sistema parasimpático<BR>y ayuda a relajarse.<KEY><W><C>
+=44 2
++msg:4:13:Ay, qué complicado<BR>suena eso.<KEY><W><C>
+=47 2
++msg:1:1:E-en fin, que le vendría<BR>bien comer algo dulce.<KEY>
++msg:1:1:En nuestra tienda<BR>tenemos caramelos,<BR>duraznos en almíbar<KEY>
++msg:1:1:y toda clase de cosas<BR>dulces.<KEY><W><C>
+=52 2
++msg:4:13:A ver... ¿Y si me<BR>voy a comer un pastel<BR>de chocolate?<KEY>
++msg:4:13:¡Gracias por el consejo!<KEY><W><C>
+=56 19
++msg:1:1:Qué suerte... Pastel...<KEY><W><C>
+=76 6

@@ -1,0 +1,41 @@
+@iv/iv3_4.ivt
+=1 28
++msg:0:2:¡Ay...!<KEY><W><C>
+=30 10
++msg:2:4:Pero mira nada más, qué<BR>linda tienda tienen.<KEY><W><C>
+=3 1
++msg:0:2:...<KEY><W><C>
+=43 3
++msg:2:4:¿Te parece que esa es cara<BR>de recibir a una clienta?<KEY>
+=35 1
++msg:2:4:Lo primero es poner<BR>una sonrisa, ¿no?<KEY><W><C>
+=50 2
++msg:0:2:Así lo hago con los<BR>clientes normales.<KEY>
+=9 1
++msg:0:2:Pero usted nos atacó,<BR>¿recuerda?<KEY>
++msg:0:2:¿Quién en su sano<BR>juicio la recibiría<BR>con una sonrisa?<KEY><W><C>
+=56 2
++msg:2:4:Mmm...<KEY>
+=35 1
++msg:2:4:Esa de ahí.<KEY><W><C>
+=61 15
++msg:1:1:¡Ahhh! ¡Bienvenida,<BR>Charme!<KEY>
++msg:1:1:¡Qué alegría que haya<BR>venido!<KEY><W><C>
+=78 2
++msg:2:4:Me quedé con la<BR>curiosidad. Está muy<BR>linda la tienda.<KEY><W><C>
+=3 1
++msg:1:1:¡Muchas gracias! Tómese<BR>todo el tiempo que quiera.<KEY><W><C>
+=84 6
++msg:0:2:...<KEY><W><C>
+=91 2
++msg:2:4:...¿Ves?<KEY><W><C>
+=94 2
++msg:0:2:Cierto, se me olvidaba...<KEY><W><C>
+=97 3
++msg:2:4:Qué buena chica es<BR>Recette...<KEY>
++msg:2:4:¿No te parece, Tear?<KEY><W><C>
+=102 2
++msg:0:2:N-no hace falta que me<BR>lo diga usted...<KEY><W><C>
+=105 5
++msg:2:4:Je, je... Sabía que esto<BR>iba a ser divertido.<KEY><W><C>
+=111 4

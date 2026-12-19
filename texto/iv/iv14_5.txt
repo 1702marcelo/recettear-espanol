@@ -1,0 +1,15 @@
+@iv/iv14_5.ivt
+=1 21
++msg:1:1:La plaza al atardecer da<BR>un poquito de tristeza,<BR>¿no?<KEY>
++msg:1:1:Te da la sensación<BR>de que ya tienes que<BR>volver a casa...<KEY><C><W>
+=24 1
++msg:0:2:¿Eso te parece?<KEY><C><W>
+=26 2
++msg:1:1:Sí.<KEY>
++msg:1:1:...Y cuando hueles<BR>el curry que preparan<BR>para cenar, más todavía.<KEY><C><W>
+=30 2
++msg:0:2:No tengo recuerdos así,<BR>de modo que me cuesta<BR>entenderlo.<KEY>
++msg:0:2:En todo caso, hoy<BR>cenaremos gachas de arroz<BR>con sal.<KEY><C><W>
+=35 15
++msg:1:1:Mmm... Creo que eso me da<BR>todavía más tristeza...<KEY><C><W>
+=51 6

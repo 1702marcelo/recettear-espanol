@@ -1,0 +1,28 @@
+@iv/iv17_37.ivt
+=1 21
++msg:1:1:Aunque no podemos beber,<BR>acabamos viniendo a la<BR>taberna sin querer.<KEY>
+=23 1
++msg:1:1:¿Será esto... amor?<KEY><W><C>
+=21 1
++msg:0:2:No tengo la menor idea<BR>de a qué te refieres.<KEY>
+=27 1
++msg:0:2:Pero si pasas mucho tiempo<BR>en la taberna, acabarás<BR>como aquellas dos.<KEY><W><C>
+=30 21
++msg:2:4:A veeer, lo que quiero<BR>decir es que...<KEY>
++msg:2:4:la abeja en shochu no le<BR>gana al cangrejo volcánico<BR>en vino de arroz.<KEY>
+=54 1
++msg:2:4:...Pero no hay frasco<BR>donde quepa un cangrejo<BR>volcánico entero.<KEY><W><C>
+=21 1
++msg:3:8:Ay, Charme, qué cosas<BR>dice...<KEY>
++msg:3:8:Habla con tanta calma<BR>de cosas que no tienen<BR>el menor sentido.<KEY><W><C>
+=4 1
+=61 1
++msg:2:4:...Lo que no entiendo<BR>es cómo aguantas tanto<BR>el alcohol.<KEY>
++msg:2:4:Si debes de haber bebido<BR>tanto como yooo...<KEY><W><C>
+=64 2
++msg:3:8:Je, je, je. Cosas que una<BR>dama debe saber hacer.<KEY><W><C>
+=67 3
++msg:2:4:¡Ya verás! ¡Seguimos<BR>hasta el final! ¡Te voy<BR>a tumbar como sea!<KEY><W><C>
+=72 3
++msg:3:8:Ay, ¿qué voy a hacer<BR>con usted? Qué mujer<BR>tan difícil...<KEY><W><C>
+=76 8

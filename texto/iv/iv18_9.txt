@@ -1,0 +1,24 @@
+@iv/iv18_9.ivt
+=1 30
++msg:4:19:¡Recetteeee!<KEY><W><C>
+=32 2
++msg:1:1:¿Qué pasa, Alouette?<BR>Vienes toda alterada...<KEY><W><C>
+=29 1
++msg:4:19:¡Esa historia de los<BR>pescadores de pan de nuez<BR>era mentira!<KEY><W><C>
+=37 3
++msg:1:1:¡¿Qué?! ¡Imposible!<KEY>
+=41 1
++msg:1:1:Los pescadores de pan<BR>de nuez salen a alta<BR>mar al amanecer<KEY>
++msg:1:1:y arriesgan la vida<BR>luchando con panes<BR>de nuez salvajes.<KEY>
+=44 1
++msg:1:1:¿No te parece una aventura<BR>de ensueño?<KEY><W><C>
+=29 1
++msg:4:19:¡Me has hecho pasar una<BR>vergüenza espantosa!<KEY>
+=48 1
++msg:4:19:¿Qué hice yo para merecer<BR>semejante trato?<KEY><W><C>
+=50 15
++msg:3:20:Ay, ay...<KEY>
++msg:3:20:La culpa es tuya<BR>por creerte semejante<BR>historia.<KEY><W><C>
+=67 15
++msg:1:1:...Qué raro. Si me lo<BR>contó mi papá...<KEY><W><C>
+=83 8

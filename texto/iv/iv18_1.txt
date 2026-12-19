@@ -1,0 +1,64 @@
+@iv/iv18_1.ivt
+=1 14
++msg:4:17:...A ver...<KEY><W><C>
+=16 22
++msg:4:17:¡Ah, ahí está! ¡Holaaaa!<KEY><W><C>
+=39 19
++msg:1:1:Hola.<KEY><W><C>
+=59 2
++msg:4:17:Oye, oye, ¡te voy a dar<BR>las gracias!<KEY><W><C>
+=62 2
++msg:1:1:...¿Las gracias?<KEY><W><C>
+=14 1
++msg:4:17:¡Sí! Por lo de mi muñeca<BR>y por encontrar lo<BR>que perdí.<KEY><W><C>
+=67 2
++msg:1:1:P-pero no hacía falta,<BR>¿verdad, Tear?<KEY><W><C>
+=70 1
++msg:0:2:Dices eso, pero no puedes<BR>ocultar esa sonrisa.<KEY><W><C>
+=72 1
++msg:1:1:Je, je, ¿tú crees?<KEY><W><C>
+=74 2
++msg:4:17:Bueno, voy a empezar.<BR>No se muevan, ¿eh?<KEY><W><C>
+=77 2
++msg:0:2:¿Eh?<KEY><W><C>
+=80 2
++msg:1:1:¿Por qué?<KEY><W><C>
+=59 2
++msg:4:17:Les voy a hacer un retrato<BR>a las dos.<KEY><W><C>
+=67 2
++msg:1:1:¿De veras? ¡Qué ilusión!<KEY><W><C>
+=89 8
++msg:1:1:Este... ¿Ya está?<KEY><W><C>
+=14 1
++msg:4:17:Todavía nooo.<KEY><W><C>
+=100 21
++msg:1:1:...¿Ya podemos movernos?<KEY><W><C>
+=122 2
++msg:4:17:Falta... un poquito...<KEY><W><C>
+=125 8
++msg:4:17:...<KEY>
+=37 1
++msg:4:17:¡Terminé!<KEY><W><C>
+=136 2
++msg:1:1:...Ufff. Qué cansado es<BR>ser modelo, ¿eh?<KEY>
++msg:1:1:¡A ver, a ver!<KEY><W><C>
+=140 2
++msg:4:17:¡Sí, miren!<KEY><W><C>
+=143 7
++msg:1:1:¡Guau! ¿Esta soy yo? Me da<BR>un poquito de vergüenza...<KEY><W><C>
+=44 1
++msg:0:2:Disculpa... ¿Y yo?<KEY><W><C>
+=59 2
++msg:4:17:El hada está... ¡Mira,<BR>aquí!<KEY><W><C>
+=156 23
++msg:0:2:¡¿Qué?! ¿Eso no es<BR>una libélula?<KEY><W><C>
++msg:1:1:Ja, ja, ja... ¡Qué<BR>bien te quedó!<KEY><W><C>
+=181 3
++msg:4:17:Je, je, je.<KEY><W><C>
+=4 1
++msg:1:1:¡Gracias! Me encanta<BR>este dibujo.<KEY><W><C>
+=14 1
++msg:4:17:¡Qué bueno!<KEY><W><C>
+=189 10
++msg:0:2:...¿Tanto me parezco<BR>a una libélula?<KEY><W><C>
+=200 2

@@ -1,0 +1,26 @@
+@iv/iv0_6.ivt
+=1 23
++msg:3:2:Buenos días.<KEY><W><C>
+=25 3
++msg:1:1:¡Buenos díaaas!<KEY><W><C>
+=29 2
++msg:3:2:...Por cierto.<KEY>
++msg:3:2:¿Recuerdas que hoy<BR>vence la cuota?<KEY><W><C>
+=33 23
++msg:1:1:¡¿Quééé?! ¿Era hoy?<KEY><W><C>
+=57 16
++msg:3:2:...<KEY><W><C>
+=74 3
++msg:1:1:A ver... Creo que...<KEY>
++msg:1:1:Se mira en el calendario<BR>del menú de pausa, ¿no?<KEY><W><C>
+=29 2
++msg:3:2:Así es... Como esta es<BR>la primera cuota,<KEY>
++msg:3:2:he fijado una cantidad<BR>bastante modesta.<KEY>
++msg:3:2:Pero tengo previsto<BR>aumentarla cada semana,<KEY>
++msg:3:2:así que tenlo presente,<BR>por favor.<KEY>
++msg:3:2:Cobraré la cuota de esta<BR>semana al finalizar<BR>el día de hoy.<KEY>
+=8 1
++msg:3:2:Confío en que hoy también<BR>te esforzarás al máximo.<KEY><W><C>
+=89 3
++msg:1:1:¡Sííí!<KEY><W><C>
+=93 6

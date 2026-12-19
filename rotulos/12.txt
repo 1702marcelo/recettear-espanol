@@ -1,0 +1,112 @@
+@ ivent/end_ss01
+p 145 224 159 16 eee1b2 2
+p 145 240 163 18 eee1b2 2
+p 145 258 151 19 eee1b2 2
+t 143 224 170 18 foto 14.6,font,l Ve a lavarte la cara y
+t 143 242 170 18 foto 14.6,font,l baja enseguida a la
+t 143 260 149 18 foto 14.6,font,l tienda, por favor.
+keepalpha 0 0 400 300
+@ ivent/end_ss02
+p 43 29 19 9 152034
+t 42 29 21 9 fotodia 7 Día
+p 36 266 23 9 6c451b
+t 35 265 26 11 fotonv 6 Merc.
+p 89 224 105 17 eee1b2 2
+t 87 224 170 18 foto 14.6,font,l ...Lo vendí.
+keepalpha 0 0 400 300
+@ ivent/end_ss03
+p 171 224 185 16 eee1b2 2
+p 171 240 185 18 eee1b2 2
+p 171 258 151 19 eee1b2 2
+t 169 224 167 18 foto 14.6,font,l ¡Disculpe! ¡El aventurero
+t 169 242 167 18 foto 14.6,font,l con cara de muerto
+t 169 260 149 18 foto 14.6,font,l de hambre!
+keepalpha 0 0 400 300
+@ ivent/end_ss04
+p 79 224 160 16 eee1b2 2
+p 79 240 160 18 eee1b2 2
+p 79 258 151 19 eee1b2 2
+t 77 224 170 18 foto 14.6,font,l Ese tesoro me lo
+t 77 242 170 18 foto 14.6,font,l quedo yo.
+keepalpha 0 0 400 300
+@ ivent/end_ss05
+p 43 29 19 9 152034
+t 42 29 21 9 fotodia 7 Día
+p 79 224 171 16 eee1b2 2
+p 79 240 171 18 eee1b2 2
+p 79 258 151 19 eee1b2 2
+t 77 224 170 18 foto 14.6,font,l Y tú, no molestes tanto
+t 77 242 170 18 foto 14.6,font,l a la dueña.
+keepalpha 0 0 400 300
+@ ivent/end_ss06
+p 70 224 169 16 eee1b2 2
+p 70 240 169 18 eee1b2 2
+p 70 258 151 19 eee1b2 2
+t 68 224 170 18 foto 14.6,font,l Me llamo Elan. Supongo
+t 68 242 170 18 foto 14.6,font,l que se me puede llamar
+t 68 260 149 18 foto 14.6,font,l «aventurero».
+keepalpha 0 0 400 300
+@ ivent/end_ss07
+p 248 224 28 16 eee1b3 2
+t 213 219 98 45 foto 20 ¡¡!!
+keepalpha 0 0 400 300
+@ ivent/end_ss08
+p 94 224 186 16 eee1b2 2
+p 94 240 186 18 eee1b2 2
+p 94 258 151 19 eee1b2 2
+t 92 224 170 18 foto 14.6,font,l ¡No le permito que
+t 92 242 170 18 foto 14.6,font,l menosprecie todo
+t 92 260 149 18 foto 14.6,font,l lo que hace Tear!
+keepalpha 0 0 400 300
+@ ivent/end_ss09
+p 43 29 19 9 152034
+t 42 29 21 9 fotodia 7 Día
+p 125 224 155 16 eee1b2 2
+p 125 240 155 18 eee1b2 2
+p 125 258 151 19 eee1b2 2
+t 123 224 170 18 foto 14.6,font,l ¿P-pero qué dices?
+t 123 242 170 18 foto 14.6,font,l ¡Es que el enemigo es
+t 123 260 149 18 foto 14.6,font,l demasiado perspicaz!
+keepalpha 0 0 400 300
+@ ivent/end_ss10
+p 43 29 19 9 152034
+t 42 29 21 9 fotodia 7 Día
+p 83 226 123 17 eee1b2 2
+t 81 226 170 18 foto 14.6,font,l ...Sí.
+keepalpha 0 0 400 300
+@ ivent/end_ss11
+p 151 199 31 18 f0e1b7 1
+t 151 198 31 20 fotonom 12 ¿?
+p 82 224 179 16 eee1b2 2
+p 82 240 179 18 eee1b2 2
+p 82 258 151 19 eee1b2 2
+t 80 224 170 18 foto 14.6,font,l ¿Se imaginan qué maravilla
+t 80 242 170 18 foto 14.6,font,l tener un cuadro así de
+t 80 260 149 18 foto 14.6,font,l bonito en casa?
+keepalpha 0 0 400 300
+@ ivent/end_ss12
+p 89 224 175 16 eee1b2 2
+p 89 240 175 18 eee1b2 2
+p 89 258 151 19 eee1b2 2
+t 87 224 170 18 foto 14.6,font,l Y, lo más importante,
+t 87 242 170 18 foto 14.6,font,l te conocí a ti, Tear...
+keepalpha 0 0 400 300
+@ ivent/end_ss13
+p 178 61 52 19 dcf5de
+t 178 61 52 17 fotopago 6,gap=8 RECIBO|DE COBRO
+q 102 88 113 31 dcf5de 103 90 118 90 123 109 120 109 117 103 111 96
+p 116 93 10 8 dcf5de
+p 121 95 14 15 dcf5de
+p 138 93 58 18 dcf5de
+t 141 91 56 20 fotopago 11 IMPORTE
+tinta 5 131 47 37 e5ba91 d48a65 eabf98
+tinta 118 131 145 37 e5ba91 d48a65 eabf98
+tinta 359 131 29 37 e5ba91 d48a65 eabf98
+t 163 158 83 10 fotopagob 6 Financiera TERME
+t 358 130 31 18 fotopagob 6 TERME
+p 125 224 160 16 eee1b2 2
+p 125 240 160 18 eee1b2 2
+p 125 258 151 19 eee1b2 2
+t 123 224 170 18 foto 14.6,font,l Con esto, la deuda queda
+t 123 242 170 18 foto 14.6,font,l saldada por completo.
+keepalpha 0 0 400 300

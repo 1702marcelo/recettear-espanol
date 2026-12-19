@@ -1,0 +1,1157 @@
+@data/enemylist.txt
+3 6 14	Calentador natural
+4 6 14	Calentador natural
+5 6 16	Escama ígnea
+6 6 16	Escama ígnea
+9 12 11	Fluido de limo
+9 24 10	Espada mellada
+11 12 11	Fluido de limo
+11 24 10	Espada mellada
+12 12 11	Fluido de limo
+12 24 7	Ropa de diario
+14 12 11	Fluido de limo
+14 24 14	Pulsera de madera
+15 12 11	Fluido de limo
+15 24 11	Coraza improvisada
+16 10 8	Castaña espinosa
+16 19 9	Espada fina
+18 12 11	Fluido de limo
+18 24 8	Gorro de lana
+19 12 11	Fluido de limo
+19 24 13	Armadura de cuero
+20 13 8	Castaña espinosa
+20 22 9	Espada fina
+21 12 18	Base antiparálisis
+21 31 14	Sandalias holgadas
+24 17 11	Hígado de limo
+24 29 11	Piedra de limo
+27 14 14	Carbón ritual
+27 29 4	Cola larga
+31 10 18	Entre copas
+31 29 16	Bufanda tejida
+33 12 11	Fluido de limo
+33 24 12	Pan de nuez
+34 12 11	Fluido de limo
+34 24 12	Pan de nuez
+35 9 12	Hongo expansivo
+35 22 5	Caramelo
+36 5 8	Bola de pelo
+36 14 17	Collar de semillas
+37 12 11	Espiral repelente
+37 24 5	Tarro de miel
+38 10 8	Castaña espinosa
+38 19 15	Tintero
+39 12 18	Base antiparálisis
+39 31 9	Aleta de tiburón
+41 12 11	Fluido de limo
+41 24 12	Pan de nuez
+42 12 11	Fluido de limo
+42 24 12	Pan de nuez
+43 9 12	Hongo expansivo
+43 22 5	Caramelo
+44 11 12	Hongo expansivo
+44 24 5	Caramelo
+45 5 8	Bola de pelo
+45 14 7	Frutos secos
+46 12 11	Espiral repelente
+46 24 5	Tarro de miel
+47 13 8	Castaña espinosa
+47 22 14	Carbón ritual
+48 12 18	Base antiparálisis
+48 31 9	Aleta de tiburón
+49 12 18	Base antiparálisis
+49 31 7	Aceite rojo
+51 12 11	Fluido de limo
+51 24 12	Pan de nuez
+52 12 11	Fluido de limo
+52 24 12	Pan de nuez
+53 9 12	Hongo expansivo
+53 22 5	Caramelo
+54 11 12	Hongo expansivo
+54 24 5	Caramelo
+55 5 8	Bola de pelo
+55 14 7	Frutos secos
+56 12 11	Espiral repelente
+56 24 5	Tarro de miel
+57 10 8	Castaña espinosa
+57 19 15	Tintero
+58 13 8	Castaña espinosa
+58 22 14	Carbón ritual
+59 12 18	Base antiparálisis
+59 31 9	Aleta de tiburón
+60 12 18	Base antiparálisis
+60 31 7	Aceite rojo
+61 12 8	Ala de murciélago
+61 21 7	Abanico de aleta
+62 14 10	Palillo de dientes
+62 25 13	Cristal de hielo
+65 16 12	Grano de café
+65 29 11	Corazón peludo
+69 9 11	Caparazón duro
+69 21 17	Coraza de insecto
+72 12 11	Fluido de limo
+72 24 12	Pan de nuez
+73 14 8	Ala de murciélago
+73 23 7	Abanico de aleta
+74 12 18	Base antiparálisis
+74 31 11	Hielo perpetuo
+75 9 9	Carga de pólvora
+75 19 14	Calentador natural
+76 14 10	Palillo de dientes
+76 25 13	Cristal de hielo
+78 7 11	Caparazón duro
+78 19 11	Piedra robusta
+81 20 11	Hígado de limo
+81 32 11	Piedra de limo
+84 12 12	¡Traigan dulces!
+84 25 13	Pulsera prodigiosa
+89 12 11	Fluido de limo
+89 24 12	Pan de nuez
+90 10 8	Castaña espinosa
+90 19 15	Tintero
+91 13 8	Castaña espinosa
+91 22 14	Carbón ritual
+92 12 8	Ala de murciélago
+92 21 7	Abanico de aleta
+93 12 11	Espiral repelente
+93 24 5	Tarro de miel
+94 12 18	Base antiparálisis
+94 31 7	Aceite rojo
+95 14 10	Palillo de dientes
+95 25 13	Cristal de hielo
+96 9 9	Carga de pólvora
+96 19 14	Calentador natural
+98 12 11	Fluido de limo
+98 24 12	Pan de nuez
+99 12 11	Fluido de limo
+99 24 12	Pan de nuez
+100 12 8	Ala de murciélago
+100 21 7	Abanico de aleta
+101 12 11	Espiral repelente
+101 24 5	Tarro de miel
+102 13 8	Castaña espinosa
+102 22 14	Carbón ritual
+103 12 18	Base antiparálisis
+103 31 7	Aceite rojo
+104 12 18	Base antiparálisis
+104 31 11	Hielo perpetuo
+105 14 10	Palillo de dientes
+105 25 13	Cristal de hielo
+106 10 13	Hierba pestilente
+106 24 9	Semilla medicinal
+108 12 11	Fluido de limo
+108 24 12	Pan de nuez
+109 12 11	Fluido de limo
+109 24 12	Pan de nuez
+110 12 8	Ala de murciélago
+110 21 7	Abanico de aleta
+111 14 10	Palillo de dientes
+111 25 13	Cristal de hielo
+112 12 18	Base antiparálisis
+112 31 11	Hielo perpetuo
+113 12 18	Base antiparálisis
+113 31 11	Anillo purificador
+115 12 11	Fluido de limo
+115 24 12	Pan de nuez
+116 12 11	Fluido de limo
+116 24 12	Pan de nuez
+117 12 8	Ala de murciélago
+117 21 7	Abanico de aleta
+118 14 10	Palillo de dientes
+118 25 13	Cristal de hielo
+119 14 10	Palillo de dientes
+119 25 12	Cristal de vacío
+120 12 18	Base antiparálisis
+120 31 11	Hielo perpetuo
+121 12 18	Base antiparálisis
+121 31 11	Anillo purificador
+123 12 11	Fluido de limo
+123 24 12	Pan de nuez
+124 12 8	Ala de murciélago
+124 21 7	Abanico de aleta
+125 14 8	Ala de murciélago
+125 23 7	Abanico de aleta
+126 9 9	Carga de pólvora
+126 19 14	Calentador natural
+127 14 10	Palillo de dientes
+127 25 13	Cristal de hielo
+128 10 13	Hierba pestilente
+128 24 9	Semilla medicinal
+129 14 10	Palillo de dientes
+129 25 12	Cristal de vacío
+130 12 18	Base antiparálisis
+130 31 11	Hielo perpetuo
+131 12 18	Base antiparálisis
+131 31 11	Anillo purificador
+133 12 11	Fluido de limo
+133 24 12	Pan de nuez
+134 9 12	Hongo expansivo
+134 22 5	Caramelo
+135 11 12	Hongo expansivo
+135 24 5	Caramelo
+136 12 8	Ala de murciélago
+136 21 7	Abanico de aleta
+137 14 8	Ala de murciélago
+137 23 7	Abanico de aleta
+138 5 8	Bola de pelo
+138 14 7	Frutos secos
+139 9 9	Carga de pólvora
+139 19 14	Calentador natural
+140 14 10	Palillo de dientes
+140 25 13	Cristal de hielo
+141 10 13	Hierba pestilente
+141 24 9	Semilla medicinal
+142 14 10	Palillo de dientes
+142 25 12	Cristal de vacío
+143 12 18	Base antiparálisis
+143 31 11	Hielo perpetuo
+144 12 18	Base antiparálisis
+144 31 11	Anillo purificador
+147 18 12	Brote carnívoro
+147 31 13	Base medicinal
+152 9 10	Piedra de medusa
+152 20 12	Arroz con mariscos
+152 33 15	Sushi de lujo
+155 18 12	Grano de café
+155 31 11	Corazón peludo
+161 17 9	Tornillo enorme
+161 27 11	Piedra robusta
+166 12 11	Fluido de limo
+166 24 12	Pan de nuez
+167 14 8	Ala de murciélago
+167 23 7	Abanico de aleta
+168 14 11	Espiral repelente
+168 26 5	Tarro de miel
+169 12 18	Base antiparálisis
+169 31 9	Aleta de tiburón
+170 9 9	Carga de pólvora
+170 19 14	Calentador natural
+171 16 10	Palillo de dientes
+171 27 11	Cristal de viento
+173 9 15	Anillo meditativo
+173 25 10	Elixir de Susanoo
+179 12 11	Fluido de limo
+179 24 12	Pan de nuez
+180 12 11	Fluido de limo
+180 24 12	Pan de nuez
+181 12 11	Fluido de limo
+181 24 12	Pan de nuez
+182 12 11	Fluido de limo
+182 24 12	Pan de nuez
+183 16 11	Fluido de limo
+183 28 9	Tostada con huevo
+184 16 11	Fluido de limo
+184 28 11	Piedra de limo
+186 10 11	Caparazón duro
+186 22 17	Coraza de insecto
+189 16 16	Cristal de sombra
+189 33 11	Cuerno de guiverno
+189 45 10	Cuerno negro
+196 9 15	Anillo meditativo
+196 25 10	Elixir de Susanoo
+203 12 11	Fluido de limo
+203 24 12	Pan de nuez
+204 12 11	Fluido de limo
+204 24 12	Pan de nuez
+205 12 11	Fluido de limo
+205 24 12	Pan de nuez
+206 14 8	Ala de murciélago
+206 23 7	Abanico de aleta
+207 14 10	Palillo de dientes
+207 25 13	Cristal de hielo
+208 14 10	Palillo de dientes
+208 25 12	Cristal de vacío
+209 12 11	Talismán rasgado
+209 24 10	Lágrima espectral
+210 12 18	Base antiparálisis
+210 31 9	Aleta de tiburón
+212 12 11	Fluido de limo
+212 24 12	Pan de nuez
+213 12 11	Fluido de limo
+213 24 12	Pan de nuez
+214 14 8	Ala de murciélago
+214 23 7	Abanico de aleta
+215 14 10	Palillo de dientes
+215 25 12	Cristal de vacío
+216 16 10	Palillo de dientes
+216 27 13	Cristal de tierra
+217 12 11	Talismán rasgado
+217 24 10	Lágrima espectral
+218 12 11	Talismán rasgado
+218 24 10	Lágrima espectral
+219 12 18	Base antiparálisis
+219 31 7	Aceite rojo
+220 10 5	Pedernal
+220 16 10	Piedra blanda
+222 12 11	Fluido de limo
+222 24 12	Pan de nuez
+223 12 11	Fluido de limo
+223 24 12	Pan de nuez
+224 14 8	Ala de murciélago
+224 23 7	Abanico de aleta
+225 14 8	Ala de murciélago
+225 23 7	Abanico de aleta
+226 16 10	Palillo de dientes
+226 27 13	Cristal de tierra
+227 16 10	Palillo de dientes
+227 27 11	Cristal de viento
+228 12 11	Talismán rasgado
+228 24 10	Lágrima espectral
+229 12 11	Talismán rasgado
+229 24 10	Lágrima espectral
+230 12 18	Base antiparálisis
+230 31 7	Aceite rojo
+231 12 18	Base antiparálisis
+231 31 11	Hielo perpetuo
+232 10 5	Pedernal
+232 16 10	Piedra blanda
+234 16 11	Fluido de limo
+234 28 9	Tostada con huevo
+235 14 8	Ala de murciélago
+235 23 7	Abanico de aleta
+236 14 8	Ala de murciélago
+236 23 7	Abanico de aleta
+237 14 10	Palillo de dientes
+237 25 12	Cristal de vacío
+238 16 10	Palillo de dientes
+238 27 13	Cristal de tierra
+239 16 10	Palillo de dientes
+239 27 11	Cristal de viento
+240 12 11	Talismán rasgado
+240 24 10	Lágrima espectral
+241 12 11	Talismán rasgado
+241 24 10	Lágrima espectral
+242 12 18	Base antiparálisis
+242 31 7	Aceite rojo
+243 12 18	Base antiparálisis
+243 31 11	Hielo perpetuo
+244 12 11	Anillo roto
+244 24 14	Cristal de veneno
+245 10 5	Pedernal
+245 16 10	Piedra blanda
+247 12 11	Fluido de limo
+247 24 12	Pan de nuez
+248 12 11	Fluido de limo
+248 24 12	Pan de nuez
+249 16 11	Fluido de limo
+249 28 9	Tostada con huevo
+250 14 10	Palillo de dientes
+250 25 13	Cristal de hielo
+251 14 10	Palillo de dientes
+251 25 12	Cristal de vacío
+252 16 10	Palillo de dientes
+252 27 13	Cristal de tierra
+253 16 10	Palillo de dientes
+253 27 11	Cristal de viento
+254 12 11	Talismán rasgado
+254 24 10	Lágrima espectral
+255 12 11	Talismán rasgado
+255 24 10	Lágrima espectral
+256 12 18	Base antiparálisis
+256 31 9	Aleta de tiburón
+257 12 18	Base antiparálisis
+257 31 7	Aceite rojo
+258 12 18	Base antiparálisis
+258 31 11	Hielo perpetuo
+259 12 18	Base antiparálisis
+259 31 11	Anillo purificador
+261 10 8	Castaña espinosa
+261 19 15	Tintero
+262 13 8	Castaña espinosa
+262 22 14	Carbón ritual
+263 13 8	Castaña espinosa
+263 22 15	Tintero
+264 14 10	Palillo de dientes
+264 25 13	Cristal de hielo
+265 14 10	Palillo de dientes
+265 25 12	Cristal de vacío
+266 16 10	Palillo de dientes
+266 27 13	Cristal de tierra
+267 16 10	Palillo de dientes
+267 27 11	Cristal de viento
+268 14 10	Palillo de dientes
+268 25 12	Cristal de fuego
+269 12 11	Talismán rasgado
+269 24 10	Lágrima espectral
+270 12 11	Talismán rasgado
+270 24 10	Lágrima espectral
+271 12 18	Base antiparálisis
+271 31 7	Aceite rojo
+272 12 18	Base antiparálisis
+272 31 11	Hielo perpetuo
+273 12 18	Base antiparálisis
+273 31 11	Anillo purificador
+274 16 18	Base antiparálisis
+274 35 12	Anillo misterioso
+275 12 11	Anillo roto
+275 24 14	Cristal de veneno
+276 14 11	Anillo roto
+276 26 17	Gema de parálisis
+279 20 12	Brote carnívoro
+279 33 13	Base medicinal
+284 16 4	Cola larga
+284 21 10	Gran colmillo
+288 17 12	Grano de café
+288 30 11	Corazón peludo
+294 10 11	Caparazón duro
+294 22 17	Coraza de insecto
+297 19 11	Hígado de limo
+297 31 11	Piedra de limo
+305 9 9	Carga de pólvora
+305 19 14	Calentador natural
+306 9 9	Carga de pólvora
+306 19 14	Calentador natural
+307 9 9	Carga de pólvora
+307 19 14	Calentador natural
+308 10 9	Carga de pólvora
+308 20 14	Calentador natural
+310 19 12	Brote carnívoro
+310 32 13	Base medicinal
+315 10 10	Piedra de medusa
+315 21 12	Arroz con mariscos
+315 34 15	Sushi de lujo
+318 12 11	Fluido de limo
+318 24 12	Pan de nuez
+319 14 11	Espiral repelente
+319 26 5	Tarro de miel
+320 14 10	Palillo de dientes
+320 25 12	Cristal de fuego
+321 12 18	Base antiparálisis
+321 31 7	Aceite rojo
+322 9 9	Carga de pólvora
+322 19 14	Calentador natural
+324 9 9	Tornillo enorme
+324 19 10	Cuerno negro
+324 30 9	Cuerno dorado
+326 17 10	Palillo de dientes
+326 28 16	Cristal de sombra
+326 45 11	Cuerno de guiverno
+333 14 4	Cola larga
+333 19 10	Gran colmillo
+337 12 11	Anillo roto
+337 24 14	Cristal de veneno
+338 14 11	Anillo roto
+338 26 17	Gema de parálisis
+339 12 11	Talismán rasgado
+339 24 10	Lágrima espectral
+340 12 11	Talismán rasgado
+340 24 10	Lágrima espectral
+342 16 9	Tornillo enorme
+342 26 11	Piedra robusta
+347 12 11	Fluido de limo
+347 24 12	Pan de nuez
+348 12 8	Ala de murciélago
+348 21 7	Abanico de aleta
+349 12 11	Espiral repelente
+349 24 5	Tarro de miel
+350 12 18	Base antiparálisis
+350 31 11	Anillo purificador
+351 9 9	Carga de pólvora
+351 19 14	Calentador natural
+352 16 10	Palillo de dientes
+352 27 13	Cristal de tierra
+353 10 5	Pedernal
+353 16 10	Piedra blanda
+354 14 11	Anillo roto
+354 26 17	Gema de parálisis
+359 12 18	Base antiparálisis
+359 31 9	Aleta de tiburón
+360 12 18	Base antiparálisis
+360 31 7	Aceite rojo
+361 12 18	Base antiparálisis
+361 31 11	Hielo perpetuo
+362 12 18	Base antiparálisis
+362 31 11	Anillo purificador
+363 16 18	Base antiparálisis
+363 35 12	Anillo misterioso
+365 9 11	Caparazón duro
+365 21 11	Piedra robusta
+371 14 10	Palillo de dientes
+371 25 13	Cristal de hielo
+372 14 10	Palillo de dientes
+372 25 12	Cristal de vacío
+373 16 10	Palillo de dientes
+373 27 13	Cristal de tierra
+374 16 10	Palillo de dientes
+374 27 11	Cristal de viento
+375 14 10	Palillo de dientes
+375 25 12	Cristal de fuego
+377 16 9	Tornillo enorme
+377 26 10	Cuerno negro
+377 37 9	Cuerno dorado
+386 12 11	Fluido de limo
+386 24 12	Pan de nuez
+387 12 11	Fluido de limo
+387 24 12	Pan de nuez
+388 12 8	Ala de murciélago
+388 21 7	Abanico de aleta
+389 12 11	Espiral repelente
+389 24 5	Tarro de miel
+390 5 8	Bola de pelo
+390 14 7	Frutos secos
+391 15 18	Base antiparálisis
+391 34 9	Aleta de tiburón
+392 9 12	Hongo expansivo
+392 22 5	Caramelo
+393 11 12	Hongo expansivo
+393 24 5	Caramelo
+394 10 13	Hierba pestilente
+394 24 9	Semilla medicinal
+395 10 8	Castaña espinosa
+395 19 15	Tintero
+396 13 8	Castaña espinosa
+396 22 14	Carbón ritual
+397 13 8	Castaña espinosa
+397 22 15	Tintero
+398 10 5	Pedernal
+398 16 10	Piedra blanda
+399 9 9	Carga de pólvora
+399 19 14	Calentador natural
+400 14 10	Palillo de dientes
+400 25 13	Cristal de hielo
+401 12 11	Anillo roto
+401 24 14	Cristal de veneno
+402 12 11	Talismán rasgado
+402 24 10	Lágrima espectral
+404 12 11	Fluido de limo
+404 24 12	Pan de nuez
+405 12 11	Fluido de limo
+405 24 12	Pan de nuez
+406 12 11	Fluido de limo
+406 24 12	Pan de nuez
+407 16 11	Fluido de limo
+407 28 9	Tostada con huevo
+408 12 8	Ala de murciélago
+408 21 7	Abanico de aleta
+409 14 8	Ala de murciélago
+409 23 7	Abanico de aleta
+410 12 11	Espiral repelente
+410 24 5	Tarro de miel
+411 14 11	Espiral repelente
+411 26 5	Tarro de miel
+412 5 8	Bola de pelo
+412 14 7	Frutos secos
+413 12 18	Base antiparálisis
+413 31 9	Aleta de tiburón
+414 12 18	Base antiparálisis
+414 31 7	Aceite rojo
+415 9 12	Hongo expansivo
+415 22 5	Caramelo
+416 11 12	Hongo expansivo
+416 24 5	Caramelo
+417 10 13	Hierba pestilente
+417 24 9	Semilla medicinal
+418 13 13	Hierba pestilente
+418 27 9	Semilla medicinal
+419 10 8	Castaña espinosa
+419 19 15	Tintero
+420 13 8	Castaña espinosa
+420 22 14	Carbón ritual
+421 13 8	Castaña espinosa
+421 22 15	Tintero
+422 10 5	Pedernal
+422 16 10	Piedra blanda
+423 9 9	Carga de pólvora
+423 19 14	Calentador natural
+424 14 10	Palillo de dientes
+424 25 13	Cristal de hielo
+425 12 11	Anillo roto
+425 24 14	Cristal de veneno
+426 12 11	Talismán rasgado
+426 24 10	Lágrima espectral
+428 12 8	Ala de murciélago
+428 21 7	Abanico de aleta
+429 14 8	Ala de murciélago
+429 23 7	Abanico de aleta
+430 12 11	Espiral repelente
+430 24 5	Tarro de miel
+431 14 11	Espiral repelente
+431 26 5	Tarro de miel
+432 14 11	Espiral repelente
+432 26 5	Tarro de miel
+433 5 8	Bola de pelo
+433 14 7	Frutos secos
+434 15 18	Base antiparálisis
+434 34 9	Aleta de tiburón
+435 12 18	Base antiparálisis
+435 31 7	Aceite rojo
+436 15 18	Base antiparálisis
+436 34 11	Hielo perpetuo
+437 9 12	Hongo expansivo
+437 22 5	Caramelo
+438 11 12	Hongo expansivo
+438 24 5	Caramelo
+439 10 13	Hierba pestilente
+439 24 9	Semilla medicinal
+440 13 13	Hierba pestilente
+440 27 9	Semilla medicinal
+441 10 8	Castaña espinosa
+441 19 15	Tintero
+442 13 8	Castaña espinosa
+442 22 14	Carbón ritual
+443 13 8	Castaña espinosa
+443 22 15	Tintero
+444 10 5	Pedernal
+444 16 10	Piedra blanda
+445 9 9	Carga de pólvora
+445 19 14	Calentador natural
+446 9 9	Carga de pólvora
+446 19 14	Calentador natural
+447 14 10	Palillo de dientes
+447 25 13	Cristal de hielo
+448 14 10	Palillo de dientes
+448 25 12	Cristal de vacío
+449 12 11	Anillo roto
+449 24 14	Cristal de veneno
+450 12 11	Talismán rasgado
+450 24 10	Lágrima espectral
+451 14 11	Anillo roto
+451 26 17	Gema de parálisis
+453 12 8	Ala de murciélago
+453 21 7	Abanico de aleta
+454 14 8	Ala de murciélago
+454 23 7	Abanico de aleta
+455 12 11	Espiral repelente
+455 24 5	Tarro de miel
+456 14 11	Espiral repelente
+456 26 5	Tarro de miel
+457 14 11	Espiral repelente
+457 26 5	Tarro de miel
+458 5 8	Bola de pelo
+458 14 7	Frutos secos
+459 15 18	Base antiparálisis
+459 34 9	Aleta de tiburón
+460 12 18	Base antiparálisis
+460 31 7	Aceite rojo
+461 15 18	Base antiparálisis
+461 34 11	Hielo perpetuo
+462 9 12	Hongo expansivo
+462 22 5	Caramelo
+463 11 12	Hongo expansivo
+463 24 5	Caramelo
+464 10 13	Hierba pestilente
+464 24 9	Semilla medicinal
+465 13 13	Hierba pestilente
+465 27 9	Semilla medicinal
+466 10 8	Castaña espinosa
+466 19 15	Tintero
+467 13 8	Castaña espinosa
+467 22 14	Carbón ritual
+468 13 8	Castaña espinosa
+468 22 15	Tintero
+469 10 5	Pedernal
+469 16 10	Piedra blanda
+470 9 9	Carga de pólvora
+470 19 14	Calentador natural
+471 9 9	Carga de pólvora
+471 19 14	Calentador natural
+472 14 10	Palillo de dientes
+472 25 13	Cristal de hielo
+473 14 10	Palillo de dientes
+473 25 12	Cristal de vacío
+474 12 11	Anillo roto
+474 24 14	Cristal de veneno
+475 12 11	Talismán rasgado
+475 24 10	Lágrima espectral
+476 14 11	Anillo roto
+476 26 17	Gema de parálisis
+478 14 8	Ala de murciélago
+478 23 7	Abanico de aleta
+479 14 8	Ala de murciélago
+479 23 7	Abanico de aleta
+480 12 11	Espiral repelente
+480 24 5	Tarro de miel
+481 14 11	Espiral repelente
+481 26 5	Tarro de miel
+482 14 11	Espiral repelente
+482 26 5	Tarro de miel
+483 5 8	Bola de pelo
+483 14 7	Frutos secos
+484 15 18	Base antiparálisis
+484 34 9	Aleta de tiburón
+485 12 18	Base antiparálisis
+485 31 7	Aceite rojo
+486 15 18	Base antiparálisis
+486 34 11	Hielo perpetuo
+487 15 18	Base antiparálisis
+487 34 11	Anillo purificador
+488 10 12	Hongo expansivo
+488 23 5	Caramelo
+489 13 12	Hongo expansivo
+489 26 5	Caramelo
+490 10 13	Hierba pestilente
+490 24 9	Semilla medicinal
+491 13 13	Hierba pestilente
+491 27 9	Semilla medicinal
+492 10 8	Castaña espinosa
+492 19 15	Tintero
+493 13 8	Castaña espinosa
+493 22 14	Carbón ritual
+494 13 8	Castaña espinosa
+494 22 15	Tintero
+495 10 5	Pedernal
+495 16 10	Piedra blanda
+496 9 9	Carga de pólvora
+496 19 14	Calentador natural
+497 9 9	Carga de pólvora
+497 19 14	Calentador natural
+498 14 10	Palillo de dientes
+498 25 13	Cristal de hielo
+499 14 10	Palillo de dientes
+499 25 12	Cristal de vacío
+500 16 10	Palillo de dientes
+500 27 13	Cristal de tierra
+501 16 10	Palillo de dientes
+501 27 11	Cristal de viento
+502 12 11	Anillo roto
+502 24 14	Cristal de veneno
+503 12 11	Talismán rasgado
+503 24 10	Lágrima espectral
+504 14 11	Anillo roto
+504 26 17	Gema de parálisis
+506 14 8	Ala de murciélago
+506 23 7	Abanico de aleta
+507 14 8	Ala de murciélago
+507 23 7	Abanico de aleta
+508 12 11	Espiral repelente
+508 24 5	Tarro de miel
+509 14 11	Espiral repelente
+509 26 5	Tarro de miel
+510 14 11	Espiral repelente
+510 26 5	Tarro de miel
+511 5 8	Bola de pelo
+511 14 7	Frutos secos
+512 15 18	Base antiparálisis
+512 34 9	Aleta de tiburón
+513 12 18	Base antiparálisis
+513 31 7	Aceite rojo
+514 15 18	Base antiparálisis
+514 34 11	Hielo perpetuo
+515 15 18	Base antiparálisis
+515 34 11	Anillo purificador
+516 10 12	Hongo expansivo
+516 23 5	Caramelo
+517 13 12	Hongo expansivo
+517 26 5	Caramelo
+518 10 13	Hierba pestilente
+518 24 9	Semilla medicinal
+519 13 13	Hierba pestilente
+519 27 9	Semilla medicinal
+520 10 8	Castaña espinosa
+520 19 15	Tintero
+521 13 8	Castaña espinosa
+521 22 14	Carbón ritual
+522 13 8	Castaña espinosa
+522 22 15	Tintero
+523 10 5	Pedernal
+523 16 10	Piedra blanda
+524 9 9	Carga de pólvora
+524 19 14	Calentador natural
+525 9 9	Carga de pólvora
+525 19 14	Calentador natural
+526 14 10	Palillo de dientes
+526 25 13	Cristal de hielo
+527 14 10	Palillo de dientes
+527 25 12	Cristal de vacío
+528 16 10	Palillo de dientes
+528 27 13	Cristal de tierra
+529 16 10	Palillo de dientes
+529 27 11	Cristal de viento
+530 12 11	Anillo roto
+530 24 14	Cristal de veneno
+531 12 11	Talismán rasgado
+531 24 10	Lágrima espectral
+532 14 11	Anillo roto
+532 26 17	Gema de parálisis
+534 17 11	Fluido de limo
+534 29 11	Piedra de limo
+535 10 12	Hongo expansivo
+535 23 5	Caramelo
+536 14 11	Espiral repelente
+536 26 5	Tarro de miel
+537 13 8	Castaña espinosa
+537 22 15	Tintero
+538 12 18	Base antiparálisis
+538 31 9	Aleta de tiburón
+539 15 18	Base antiparálisis
+539 34 9	Aleta de tiburón
+540 12 18	Base antiparálisis
+540 31 7	Aceite rojo
+541 15 18	Base antiparálisis
+541 34 7	Aceite rojo
+542 12 18	Base antiparálisis
+542 31 11	Hielo perpetuo
+543 15 18	Base antiparálisis
+543 34 11	Hielo perpetuo
+544 12 18	Base antiparálisis
+544 31 11	Anillo purificador
+545 15 18	Base antiparálisis
+545 34 11	Anillo purificador
+546 14 10	Palillo de dientes
+546 25 12	Cristal de fuego
+547 10 5	Pedernal
+547 16 10	Piedra blanda
+548 10 5	Pedernal
+548 16 10	Piedra blanda
+551 12 11	Fluido de limo
+551 24 12	Pan de nuez
+552 12 11	Fluido de limo
+552 24 12	Pan de nuez
+553 12 11	Fluido de limo
+553 24 12	Pan de nuez
+554 16 11	Fluido de limo
+554 28 9	Tostada con huevo
+555 12 8	Ala de murciélago
+555 21 7	Abanico de aleta
+556 14 8	Ala de murciélago
+556 23 7	Abanico de aleta
+557 12 11	Espiral repelente
+557 24 5	Tarro de miel
+558 14 11	Espiral repelente
+558 26 5	Tarro de miel
+560 12 18	Base antiparálisis
+560 31 9	Aleta de tiburón
+561 12 18	Base antiparálisis
+561 31 7	Aceite rojo
+562 9 12	Hongo expansivo
+562 22 5	Caramelo
+563 11 12	Hongo expansivo
+563 24 5	Caramelo
+564 10 13	Hierba pestilente
+564 24 9	Semilla medicinal
+565 13 13	Hierba pestilente
+565 27 9	Semilla medicinal
+566 10 8	Castaña espinosa
+566 19 15	Tintero
+567 13 8	Castaña espinosa
+567 22 14	Carbón ritual
+568 13 8	Castaña espinosa
+568 22 15	Tintero
+569 10 5	Pedernal
+569 16 10	Piedra blanda
+570 9 9	Carga de pólvora
+570 19 14	Calentador natural
+571 14 10	Palillo de dientes
+571 25 13	Cristal de hielo
+571 39 12	Emblema de agua
+572 12 11	Anillo roto
+572 24 14	Cristal de veneno
+573 12 11	Talismán rasgado
+573 24 10	Lágrima espectral
+575 12 8	Ala de murciélago
+575 21 7	Abanico de aleta
+576 14 8	Ala de murciélago
+576 23 7	Abanico de aleta
+577 12 11	Espiral repelente
+577 24 5	Tarro de miel
+578 14 11	Espiral repelente
+578 26 5	Tarro de miel
+579 14 11	Espiral repelente
+579 26 5	Tarro de miel
+581 15 18	Base antiparálisis
+581 34 9	Aleta de tiburón
+582 12 18	Base antiparálisis
+582 31 7	Aceite rojo
+583 15 18	Base antiparálisis
+583 34 11	Hielo perpetuo
+584 9 12	Hongo expansivo
+584 22 5	Caramelo
+585 11 12	Hongo expansivo
+585 24 5	Caramelo
+586 10 13	Hierba pestilente
+586 24 9	Semilla medicinal
+587 13 13	Hierba pestilente
+587 27 9	Semilla medicinal
+588 10 8	Castaña espinosa
+588 19 15	Tintero
+589 13 8	Castaña espinosa
+589 22 14	Carbón ritual
+590 13 8	Castaña espinosa
+590 22 15	Tintero
+591 10 5	Pedernal
+591 16 10	Piedra blanda
+592 9 9	Carga de pólvora
+592 19 14	Calentador natural
+593 9 9	Carga de pólvora
+593 19 14	Calentador natural
+594 14 10	Palillo de dientes
+594 25 13	Cristal de hielo
+594 39 12	Emblema de agua
+595 14 10	Palillo de dientes
+595 25 12	Cristal de vacío
+595 38 11	Emblema de comida
+596 12 10	Palillo de dientes
+596 23 14	Cristal de veneno
+596 38 12	Emblema de tierra
+597 12 11	Talismán rasgado
+597 24 10	Lágrima espectral
+598 14 10	Palillo de dientes
+598 25 17	Gema de parálisis
+598 43 12	Emblema de tierra
+600 12 8	Ala de murciélago
+600 21 7	Abanico de aleta
+601 14 8	Ala de murciélago
+601 23 7	Abanico de aleta
+602 12 11	Espiral repelente
+602 24 5	Tarro de miel
+603 14 11	Espiral repelente
+603 26 5	Tarro de miel
+604 14 11	Espiral repelente
+604 26 5	Tarro de miel
+606 15 18	Base antiparálisis
+606 34 9	Aleta de tiburón
+607 12 18	Base antiparálisis
+607 31 7	Aceite rojo
+608 15 18	Base antiparálisis
+608 34 11	Hielo perpetuo
+609 9 12	Hongo expansivo
+609 22 5	Caramelo
+610 11 12	Hongo expansivo
+610 24 5	Caramelo
+611 10 13	Hierba pestilente
+611 24 9	Semilla medicinal
+612 13 13	Hierba pestilente
+612 27 9	Semilla medicinal
+613 10 8	Castaña espinosa
+613 19 15	Tintero
+614 13 8	Castaña espinosa
+614 22 14	Carbón ritual
+615 13 8	Castaña espinosa
+615 22 15	Tintero
+616 10 5	Pedernal
+616 16 10	Piedra blanda
+617 9 9	Carga de pólvora
+617 19 14	Calentador natural
+618 9 9	Carga de pólvora
+618 19 14	Calentador natural
+619 14 10	Palillo de dientes
+619 25 13	Cristal de hielo
+619 39 12	Emblema de agua
+620 14 10	Palillo de dientes
+620 25 12	Cristal de vacío
+620 38 11	Emblema de comida
+621 12 10	Palillo de dientes
+621 23 14	Cristal de veneno
+621 38 12	Emblema de tierra
+622 12 11	Talismán rasgado
+622 24 10	Lágrima espectral
+623 14 10	Palillo de dientes
+623 25 17	Gema de parálisis
+623 43 12	Emblema de tierra
+625 14 8	Ala de murciélago
+625 23 7	Abanico de aleta
+626 14 8	Ala de murciélago
+626 23 7	Abanico de aleta
+627 12 11	Espiral repelente
+627 24 5	Tarro de miel
+628 14 11	Espiral repelente
+628 26 5	Tarro de miel
+629 14 11	Espiral repelente
+629 26 5	Tarro de miel
+631 15 18	Base antiparálisis
+631 34 9	Aleta de tiburón
+632 12 18	Base antiparálisis
+632 31 7	Aceite rojo
+633 15 18	Base antiparálisis
+633 34 11	Hielo perpetuo
+634 15 18	Base antiparálisis
+634 34 11	Anillo purificador
+635 10 12	Hongo expansivo
+635 23 5	Caramelo
+636 13 12	Hongo expansivo
+636 26 5	Caramelo
+637 10 13	Hierba pestilente
+637 24 9	Semilla medicinal
+638 13 13	Hierba pestilente
+638 27 9	Semilla medicinal
+639 10 8	Castaña espinosa
+639 19 15	Tintero
+640 13 8	Castaña espinosa
+640 22 14	Carbón ritual
+641 13 8	Castaña espinosa
+641 22 15	Tintero
+642 10 5	Pedernal
+642 16 10	Piedra blanda
+643 9 9	Carga de pólvora
+643 19 14	Calentador natural
+644 9 9	Carga de pólvora
+644 19 14	Calentador natural
+645 14 10	Palillo de dientes
+645 25 13	Cristal de hielo
+645 39 12	Emblema de agua
+646 14 10	Palillo de dientes
+646 25 12	Cristal de vacío
+646 38 11	Emblema de comida
+647 16 10	Palillo de dientes
+647 27 13	Cristal de tierra
+647 41 11	Emblema de dinero
+648 16 10	Palillo de dientes
+648 27 11	Cristal de viento
+648 39 11	Emblema de viento
+649 12 10	Palillo de dientes
+649 23 14	Cristal de veneno
+649 38 12	Emblema de tierra
+650 12 11	Talismán rasgado
+650 24 10	Lágrima espectral
+651 14 10	Palillo de dientes
+651 25 17	Gema de parálisis
+651 43 12	Emblema de tierra
+653 14 8	Ala de murciélago
+653 23 7	Abanico de aleta
+654 14 8	Ala de murciélago
+654 23 7	Abanico de aleta
+655 12 11	Espiral repelente
+655 24 5	Tarro de miel
+656 14 11	Espiral repelente
+656 26 5	Tarro de miel
+657 14 11	Espiral repelente
+657 26 5	Tarro de miel
+659 15 18	Base antiparálisis
+659 34 9	Aleta de tiburón
+660 12 18	Base antiparálisis
+660 31 7	Aceite rojo
+661 15 18	Base antiparálisis
+661 34 11	Hielo perpetuo
+662 15 18	Base antiparálisis
+662 34 11	Anillo purificador
+663 10 12	Hongo expansivo
+663 23 5	Caramelo
+664 13 12	Hongo expansivo
+664 26 5	Caramelo
+665 10 13	Hierba pestilente
+665 24 9	Semilla medicinal
+666 13 13	Hierba pestilente
+666 27 9	Semilla medicinal
+667 10 8	Castaña espinosa
+667 19 15	Tintero
+668 13 8	Castaña espinosa
+668 22 14	Carbón ritual
+669 13 8	Castaña espinosa
+669 22 15	Tintero
+670 10 5	Pedernal
+670 16 10	Piedra blanda
+671 9 9	Carga de pólvora
+671 19 14	Calentador natural
+672 9 9	Carga de pólvora
+672 19 14	Calentador natural
+673 14 10	Palillo de dientes
+673 25 13	Cristal de hielo
+673 39 12	Emblema de agua
+674 14 10	Palillo de dientes
+674 25 12	Cristal de vacío
+674 38 11	Emblema de comida
+675 16 10	Palillo de dientes
+675 27 13	Cristal de tierra
+675 41 11	Emblema de dinero
+676 16 10	Palillo de dientes
+676 27 11	Cristal de viento
+676 39 11	Emblema de viento
+677 12 10	Palillo de dientes
+677 23 14	Cristal de veneno
+677 38 12	Emblema de tierra
+678 12 11	Talismán rasgado
+678 24 10	Lágrima espectral
+679 14 10	Palillo de dientes
+679 25 17	Gema de parálisis
+679 43 12	Emblema de tierra
+681 17 11	Fluido de limo
+681 29 11	Piedra de limo
+682 10 12	Hongo expansivo
+682 23 5	Caramelo
+683 14 11	Espiral repelente
+683 26 5	Tarro de miel
+684 13 8	Castaña espinosa
+684 22 15	Tintero
+685 12 18	Base antiparálisis
+685 31 9	Aleta de tiburón
+686 15 18	Base antiparálisis
+686 34 9	Aleta de tiburón
+687 12 18	Base antiparálisis
+687 31 7	Aceite rojo
+688 15 18	Base antiparálisis
+688 34 7	Aceite rojo
+689 12 18	Base antiparálisis
+689 31 11	Hielo perpetuo
+690 15 18	Base antiparálisis
+690 34 11	Hielo perpetuo
+691 12 18	Base antiparálisis
+691 31 11	Anillo purificador
+692 15 18	Base antiparálisis
+692 34 11	Anillo purificador
+693 9 9	Carga de pólvora
+693 19 14	Calentador natural
+694 14 10	Palillo de dientes
+694 25 12	Cristal de fuego
+694 38 12	Emblema de fuego
+695 16 10	Palillo de dientes
+695 27 13	Cristal de tierra
+695 41 11	Emblema de dinero
+696 14 10	Palillo de dientes
+696 25 17	Gema de parálisis
+696 43 12	Emblema de tierra
+697 12 11	Talismán rasgado
+697 24 10	Lágrima espectral
+698 10 5	Pedernal
+698 16 10	Piedra blanda
+699 10 5	Pedernal
+699 16 10	Piedra blanda
+701 17 11	Hígado de limo
+701 29 11	Piedra de limo
+704 14 4	Cola larga
+704 19 15	Bufanda de Sariel
+708 10 9	Doble filo
+708 20 14	Dimensión
+710 16 12	Grano de café
+710 29 15	Capucha sombría
+714 9 11	Caparazón duro
+714 21 17	Coraza de insecto
+717 7 11	Caparazón duro
+717 19 16	Collar del mal
+720 19 11	Hígado de limo
+720 31 11	Piedra de limo
+723 12 9	Arco maestro
+723 22 12	Arco del abismo
+728 17 12	Brote carnívoro
+728 30 13	Base medicinal
+733 9 10	Piedra de medusa
+733 20 14	Peto del lamento
+736 18 12	Grano de café
+736 31 15	Abrigo de Fausto
+742 17 9	Tornillo enorme
+742 27 11	Asura
+747 9 15	Anillo meditativo
+747 25 16	Ala de dracozombi
+753 11 11	Caparazón duro
+753 23 17	Coraza de insecto
+756 16 16	Cristal de sombra
+756 33 11	Cuerno de guiverno
+756 45 10	Cuerno negro
+763 9 15	Anillo meditativo
+763 25 13	Garra del caído
+770 19 12	Brote carnívoro
+770 32 13	Base medicinal
+775 16 4	Cola larga
+775 21 13	Escudo de ogro
+779 18 12	Grano de café
+779 31 12	Necronomicón
+785 11 11	Caparazón duro
+785 23 17	Coraza de insecto
+788 19 11	Hígado de limo
+788 31 11	Piedra de limo
+795 19 12	Brote carnívoro
+795 32 13	Talismán oscuro
+800 10 10	Piedra de medusa
+800 21 15	Pulsera de Nevan
+803 9 9	Tornillo enorme
+803 19 10	Filo del soberano
+805 18 16	Cristal de sombra
+805 35 11	Cuerno de guiverno
+805 47 10	Cuerno negro
+812 14 4	Cola larga
+812 19 14	Lanza infernal
+816 16 9	Tornillo enorme
+816 26 13	Dios y demonio
+821 9 11	Caparazón duro
+821 21 12	Bishamón
+827 16 9	Tornillo enorme
+827 26 12	Pandora

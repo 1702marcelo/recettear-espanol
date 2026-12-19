@@ -1,0 +1,86 @@
+@ xfile/jutan/shop_jutan_umi.bmp
+tinta 56 6 156 61 fcfaf7 000000 9c9e9a
+tinta 62 6 146 63 fcfaf7 70615b dbd9db
+q 53 1 166 71 fdfbf8 54 57 64 47 62 30 77 21 88 8 94 3 118 6 143 18 151 6 207 6 215 14 208 35 211 65 131 68 117 57 99 51 93 65 55 66
+t 54 1 161 38 pesca 24,fit,arc=175,p=28,dy=-3 GRAN
+t 50 34 169 36 pesca 23,fit,p=12 PESCA
+o 150 71 63 65 ef0805 d91000
+t 154 75 56 55 viva 15,tilt=-12 ¡Viva!
+@ xfile/jihanki/03jihanki.bmp
+p 137 340 52 25 0d0c09 2
+p 397 340 52 25 0d0c09 2
+t 136 339 54 27 led 12.5 EN VENTA
+t 396 339 54 27 led 12.5 EN VENTA
+@ xfile/jihanki/jihanki.bmp
+p 48 36 63 5 e7d70c
+p 183 36 63 5 e7d70c
+t 48 36 63 5 exped 4 INSERTE MONEDAS
+t 183 36 63 5 exped 4 INSERTE MONEDAS
+@ xfile/jihanki/02jihanki.bmp
+p 57 176 7 40 d6d6d6
+t 57 175 7 42 expedv 4.3,tilt=90,p=-16 DEVOLUCIÓN
+@ xfile/shop/shop_tana_02.bmp
+p 71 119 73 12 fffbf2 4
+t 65 118 84 15 placa 8 Hierbas y más
+@ xfile/shop/shop_etc.bmp
+p 14 4 30 9 153924
+p 51 4 7 46 163919
+p 116 20 7 31 4c2d18
+p 116 79 7 20 131a31
+p 85 74 17 6 a7bdc7
+t 13 4 32 9 tomo 5 Magia
+t 51 5 7 44 tomo 4.5,p=-16,tilt=90 Magia
+t 116 19 7 33 tomo 4.5,p=-10,tilt=90 Historia
+t 115 78 8 22 fotodia 5,p=-5,tilt=90 Árbol
+t 84 73 20 8 planta 5 Árbol
+@ xfile/city/kusa_01.bmp
+p 0 0 16 16 80c269
+t 0 0 16 16 bosque 7,fit,p=0.6 Hierba
+@ xfile/city/kusa_02.bmp
+p 0 0 16 16 448aca
+t 0 0 16 16 bosque 7,fit,p=0.6 Hierba
+@ xfile/city/tree_01.bmp
+p 0 0 16 16 81c36a
+t 0 0 16 16 bosque 7,fit,p=0.6 Árbol
+@ xfile/city/tree_02.bmp
+p 0 0 16 16 ea68a2
+t 0 0 16 16 bosque 7,fit,p=0.6 Árbol
+@ xfile/iseki/kusa_01.bmp
+p 0 0 16 16 80c269
+t 0 0 16 16 bosque 7,fit,p=0.6 Hierba
+@ xfile/iseki/kusa_02.bmp
+p 0 0 16 16 448aca
+t 0 0 16 16 bosque 7,fit,p=0.6 Hierba
+@ xfile/iseki/tree_01.bmp
+p 0 0 16 16 81c36a
+t 0 0 16 16 bosque 7,fit,p=0.6 Árbol
+@ xfile/iseki/tree_02.bmp
+p 0 0 16 16 ea68a2
+t 0 0 16 16 bosque 7,fit,p=0.6 Árbol
+@ xfile/mori_dun/kusa_01.bmp
+p 0 0 16 16 80c269
+t 0 0 16 16 bosque 7,fit,p=0.6 Hierba
+@ xfile/mori_dun/kusa_02.bmp
+p 0 0 16 16 448aca
+t 0 0 16 16 bosque 7,fit,p=0.6 Hierba
+@ xfile/mori_dun/tree_01.bmp
+p 0 0 16 16 81c36a
+t 0 0 16 16 bosque 7,fit,p=0.6 Árbol
+@ xfile/mori_dun/tree_02.bmp
+p 0 0 16 16 ea68a2
+t 0 0 16 16 bosque 7,fit,p=0.6 Árbol
+@ xfile/mori_dun/ishi_01.bmp
+p 0 0 16 16 ffff00
+t 0 0 16 16 pr 7,fit,p=0.6 Roca
+@ xfile/mori_dun/takara_01.bmp
+p 0 0 16 16 ea68a2
+t 0 0 16 16 bosque 7,fit,p=0.6 Cofre
+@ xfile/mori_dun/taru_01.bmp
+p 0 0 16 16 b28850
+t 0 0 16 16 bosque 7,fit,p=0.6 Barril
+@ xfile/turibasi/kusa_01.bmp
+p 0 0 16 16 80c269
+t 0 0 16 16 bosque 7,fit,p=0.6 Hierba
+@ xfile/uturikomi00/m_tourou.bmp
+p 0 0 16 16 a40000
+t 0 0 16 16 bosque 7,fit,p=0.6 Farol

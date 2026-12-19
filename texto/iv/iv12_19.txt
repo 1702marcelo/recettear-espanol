@@ -1,0 +1,49 @@
+@iv/iv12_19.ivt
+=1 28
++msg:1:1:...Arma.<KEY><W><C>
+=30 2
++msg:1:1:Qué alivio... Vuelves<BR>a ser tú.<KEY><W><C>
+=33 1
++msg:4:10:La sobrecarga del combate<BR>interrumpió la conexión<BR>por un momento.<KEY><W><C>
+=36 2
++msg:1:1:¡Esa es la Arma<BR>que conozco!<KEY><W><C>
+=33 1
++msg:4:10:Aprovecharé para sellar<BR>este lugar e impedir<BR>nuevas intrusiones.<KEY><W><C>
+=42 3
++msg:0:2:¡Espere! Pero entonces...<KEY><W><C>
+=33 1
++msg:4:10:Tranquila. Solo quedará<BR>bloqueado el control<BR>externo.<KEY>
++msg:4:10:La generación de mazmorras<BR>seguirá funcionando...<KEY>
++msg:4:10:La ciudad y el sustento<BR>de los aventureros no se<BR>verán afectados.<KEY><W><C>
+=28 1
++msg:0:2:¡No me refiero a eso!<KEY>
+=52 1
++msg:0:2:Si sella este lugar,<BR>usted también quedará...<KEY><W><C>
+=54 1
++msg:1:1:¿Eh?<KEY><W><C>
+=33 1
++msg:4:10:...<KEY><W><C>
+=58 2
++msg:1:1:No irás a... ¡No! ¡Vuelve<BR>con nosotras!<KEY><W><C>
+=61 3
++msg:4:10:Son muy amables...<KEY><W><C>
+=65 3
++msg:1:1:¿Arma?<KEY><W><C>
+=33 1
++msg:4:10:Ahora que he conocido<BR>su bondad,<KEY>
++msg:4:10:ya no puedo ser<BR>imparcial al controlar<BR>las mazmorras.<KEY>
++msg:4:10:Por eso, voy a<BR>desvincularme del control<BR>de las mazmorras.<KEY>
++msg:4:10:Antes me daba miedo<BR>hacerlo... Ahora<BR>estoy bien.<KEY>
++msg:4:10:Encontré un lugar donde<BR>me aceptan como un ser<BR>único. Como Arma.<KEY><W><C>
+=76 2
++msg:1:1:Eso quiere decir...<KEY><W><C>
+=33 1
++msg:4:10:Perderé casi todo mi poder<BR>sobre las mazmorras,<BR>pero...<KEY>
++msg:4:10:quiero estar con ustedes.<KEY>
++msg:4:10:Ir de compras...<BR>es divertido.<KEY><W><C>
+=28 1
++msg:1:1:Arma...<KEY><W><C>
+=85 3
++msg:1:1:¡Sí! ¡Volvamos juntas<BR>a casa!<KEY>
++msg:1:1:A nuestra tienda...<BR>A Recettear.<KEY><W><C>
+=90 10

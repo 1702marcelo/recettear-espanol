@@ -1,0 +1,19 @@
+@iv/iv4_5.ivt
+=1 23
++msg:1:1:¿Seguro que ya estás bien?<KEY><W><C>
+=25 2
++msg:2:6:¡Sí! ¡Gracias a ustedes<BR>estoy como nueva!<KEY><W><C>
+=28 2
++msg:1:1:Ah, cuánto me alegro...<KEY><W><C>
+=32 11
++msg:0:2:¿Te quedarás en la ciudad<BR>buscando a tu hermana?<KEY><W><C>
+=44 2
++msg:2:6:Sí... Creo que sí.<KEY>
++msg:2:6:A lo mejor mi hermana<BR>también me está<BR>buscando...<KEY><W><C>
+=48 2
++msg:1:1:Ojalá la encuentres<BR>pronto.<KEY>
+=29 1
++msg:1:1:¡Y ven a jugar a casa<BR>cuando quieras!<KEY><W><C>
+=25 2
++msg:2:6:¡Gracias, Recette!<KEY><W><C>
+=56 8

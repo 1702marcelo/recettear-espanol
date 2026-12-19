@@ -1,0 +1,45 @@
+@iv/iv17_39.ivt
+=1 29
++msg:2:20:Como siempre, ustedes<BR>dos juntitas.<KEY><W><C>
+=31 1
++msg:1:1:Ah, Prime... ¿De paseo?<KEY><W><C>
+=33 2
++msg:2:20:Sí, algo así.<KEY><W><C>
+=36 2
++msg:2:20:...Oye, alumna modelo.<KEY><W><C>
+=39 2
++msg:0:2:¿Me habla a mí, verdad?<BR>No creo merecer semejante<BR>título.<KEY><W><C>
+=42 2
++msg:2:20:Para mí, todas las que<BR>tienen el visto bueno<BR>del pueblo de las hadas<KEY>
++msg:2:20:son alumnas modelo.<BR>Tooodas.<KEY><W><C>
+=47 2
++msg:0:2:...¿Y usted?<KEY><W><C>
+=50 2
++msg:2:20:Yo soy un caso especial.<KEY>
++msg:2:20:Como hada fui un desastre.<BR>Huí al mundo de los<BR>humanos y me desplomé.<KEY>
++msg:2:20:Y ahí me encontró<BR>y me salvó el padre<BR>de la señorita.<KEY>
++msg:2:20:Buscaba a alguien<BR>que aguantara el genio<BR>de su hijita, parece.<KEY>
++msg:2:20:La señorita tendría<BR>unos cuatro años en ese<BR>entonces.<KEY><W><C>
+=58 2
++msg:1:1:Conque pasó todo eso...<KEY><W><C>
+=61 2
++msg:2:20:A mí no me ata nada<BR>al pueblo de las hadas.<KEY>
++msg:2:20:¡Entre ellas y la<BR>señorita, elijo a la<BR>señorita sin pensarlo!<KEY>
++msg:2:20:Algún día, ustedes dos...<KEY><W><C>
+=67 2
++msg:2:20:...En fin, sería meterme<BR>donde no me llaman.<KEY>
++msg:2:20:Es algo que tienen<BR>que decidir ustedes.<KEY><W><C>
+=47 2
++msg:0:2:¿A qué se refiere...?<KEY><W><C>
+=74 2
++msg:2:20:Uy, si tardo mucho se va<BR>a preocupar la señorita.<KEY>
+=24 1
++msg:2:20:¡Hasta otra! Sigan siendo<BR>buenas amigas suyas, ¿eh?<KEY><W><C>
+=79 5
++msg:0:2:...<KEY>
++msg:0:2:Un hada libre... ¿eh?<KEY>
+=85 1
++msg:0:2:Quizá sienta un poco<BR>de envidia de ella.<KEY><W><C>
+=58 2
++msg:1:1:Tear...<KEY><W><C>
+=90 8

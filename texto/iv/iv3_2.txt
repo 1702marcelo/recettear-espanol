@@ -1,0 +1,14 @@
+@iv/iv3_2.ivt
+=1 27
++msg:2:4:Soy Charme, la ladrona.<KEY><W><C>
+=29 1
++msg:1:0:¡¿Una ladrona?!<KEY><W><C>
+=31 2
++msg:2:4:Ese tesoro me lo quedo yo.<KEY><W><C>
+=29 1
++msg:1:0:¡No lo permitiré!<KEY><W><C>
+=37 2
++msg:2:4:...En ese caso,<KEY>
+=40 1
++msg:2:4:tendré que quitárselo<BR>a la fuerza.<KEY><W><C>
+=42 8

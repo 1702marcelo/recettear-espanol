@@ -1,0 +1,38 @@
+@iv/iv2_11.ivt
+=1 14
++msg:1:1:¡Oye, Tear! ¿Qué es eso<BR>que apareció ahí?<KEY><W><C>
+=16 10
++msg:0:2:Ah, ¿eso?<KEY>
++msg:0:2:Es la "puerta a<BR>cualquier..."<KEY><W><C>
+=28 14
++msg:0:2:Perdón... Se llama<BR>"portal de regreso".<KEY>
+=21 1
++msg:0:2:Si lo cruzas, volverás a<BR>la ciudad en un instante.<KEY>
++msg:0:2:Esta vez apareció al<BR>completar la mazmorra,<KEY>
++msg:0:2:pero lo habitual es<BR>encontrarlos por el<BR>camino.<KEY>
++msg:0:2:Según tengo entendido,<BR>aparecen en pisos<BR>múltiplos de cinco.<KEY><W><C>
+=48 2
++msg:1:1:Pero... Si volvemos<BR>por una de esas puertas<BR>a medio camino,<KEY>
++msg:1:1:¿la próxima vez toca<BR>empezar la mazmorra<BR>desde el principio?<KEY><W><C>
+=3 1
++msg:0:2:No, no necesariamente.<KEY>
++msg:0:2:En ese caso, podrás<BR>reanudar la exploración<BR>en ese mismo piso.<KEY>
++msg:0:2:En cambio, si no<BR>vuelves por el portal,<BR>empezarás de cero.<KEY><W><C>
+=13 1
++msg:1:1:Entonces, ¿conviene volver<BR>a la ciudad en cuanto<BR>vea una puerta?<KEY><W><C>
+=58 3
++msg:0:2:Sí, si quieres ir<BR>a lo seguro, es lo más<BR>aconsejable.<KEY>
+=21 1
++msg:0:2:Eso sí, cada vez<BR>que vuelves a la ciudad<BR>pasa el tiempo.<KEY>
++msg:0:2:Además, se acaba el<BR>contrato con el aventurero<BR>y debes renovarlo.<KEY>
++msg:0:2:Si tienes prisa,<BR>quizá te convenga pasar<BR>de largo y seguir.<KEY>
++msg:0:2:Puedes volver a reponer<BR>fuerzas o seguir adelante.<BR>Tú decides.<KEY><W><C>
+=13 1
++msg:1:1:Ya veo. Bueno, por ahora<BR>solo nos queda volver<BR>por la puerta.<KEY><W><C>
+=3 1
++msg:0:2:Sí... Y una cosa más.<KEY>
+=72 1
++msg:0:2:Procura decir "portal"<BR>en vez de "puerta".<BR>Por favor.<KEY><W><C>
+=75 15
++msg:1:1:...Sí.<KEY><W><C>
+=91 6

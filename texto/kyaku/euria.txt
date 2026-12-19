@@ -1,0 +1,58 @@
+@kyaku/euria.txt
+=1 34
++msg00:04:s01:¡Galería Euria, para darle<BR>color a su vida!
++msg00:01:s00:¿No sería maravilloso<BR>tener un cuadro así<BR>en casa?
++msg00:04:s14:Le traigo una pintura<BR>preciosa. ¡Una inversión<BR>inmejorable!
++msg00:04:s19:¡Hoy es su día de suerte!<C>Solo por hoy podrá<BR>llevarse esta ganga,<BR>¿lo sabía?
++msg00:01:s01:¿Le interesa la pintura?
++msg00:01:s15:¿Le gustaría ver un<BR>artículo maravilloso?
++msg00:01:s22:No le quitaré tiempo.<BR>Con echarle un vistazo<BR>basta...
++msg00:04:s02:Le traigo una fabulosa<BR>oferta en exclusiva<BR>para usted.
++msg00:01:s02:Con este artículo le<BR>garantizo que no se<BR>arrepentirá.
++msg00:04:s14:Atraiga la buena fortuna<BR>con una hermosa pintura.
++msg00:02:s04:Su tienda está llena<BR>de malas vibraciones.<C>¡Con esto, en cambio,<BR>su negocio prosperará en<BR>un abrir y cerrar de ojos!
++msg00:04:s14:¡Galería Euria al habla!<BR>¡Resolvemos todos sus<BR>problemas de un plumazo!
++msg01:00:sno:¡Hoy vengo a vender!
++msg02:00:sno:No estoy buscando nada,<BR>gracias.
++msg03:02:s17:A ese precio, imposible.
++msg03:02:s17:Su alto precio es<BR>precisamente lo que le<BR>da valor.
++msg03:03:s06:Lo siento, yo también<BR>tengo un negocio.
++msg03:03:s06:Pero ¿cuánto está<BR>dispuesta a pagar?
++msg03:03:s06:¿Y si dejamos de jugar y<BR>nos decidimos de una vez?
++msg03:00:s17:Quizá no sepa apreciar<BR>su valor,<C>pero le aseguro que es<BR>un artículo excelente.
++msg03:09:s16:Mmm...<C>¿Será que aún no comprende<BR>lo maravilloso que es<BR>este artículo?
++msg03:01:s16:¿Le explico otra vez<BR>las maravillas de este<BR>producto?
++msg03:01:s02:Le aseguro que lo que<BR>vale esto no se puede<BR>medir en dinero.
++msg03:04:s19:¡Estoy convencida de<BR>que estaban destinados<BR>a encontrarse!
++msg03:02:s16:Si no lo compra ahora,<BR>seguro que después se<BR>arrepentirá.
++msg03:01:s21:Divídalo por días. Por lo<BR>que cuesta un café diario,<BR>¡es una ganga!
++msg04:00:sno:Disculpe, no me interesa<BR>comprar.
++msg05:00:sno:Hoy solo vine a ofrecerle<BR>mis productos.
++msg06:00:sno:No, gracias. Hoy no<BR>voy a comprar.
++msg07:08:s11:¡Aaaah, qué pérdida<BR>de tiempo! ¡¿Y ahora quién<BR>me lo devuelve?!
++msg07:06:s10:Ni yo tengo tanto tiempo<BR>libre como para seguir<BR>con esto.
++msg07:08:s09:Tch, no hay forma<BR>de que pique.
++msg07:09:s18:¿No estará confundiendo<BR>esto con una estafa?
++msg08:00:sno:No busco nada, gracias.
++msg09:00:sno:No se preocupe. Hoy no<BR>vine de compras.
++msg10:00:sno:Me temo que no voy<BR>a comprar nada.
++msg11:08:s24:¡Bah, muerta de hambre!
++msg11:06:s24:Al fin y al cabo, es mucho<BR>pedirle a una pobretona.
++msg11:08:s24:¡No vuelvo nunca más!
++msg11:08:s09:Tch, no hay forma<BR>de que pique.
++msg11:06:s12:¿Es que no piensas<BR>comprar?
++msg11:08:s11:¡A mí, con una oferta<BR>tan insultante!
++msg11:09:s18:¿No estará confundiendo<BR>esto con una estafa?
++msg12:00:sno:¡Yo soy la que vende aquí!
++msg13:04:s08:Je, je... ¡Gracias<BR>por su compra!
++msg13:07:s07:Je, je. Pan comido,<BR>pan comido...
++msg13:07:s07:¡Qué manera de forrarme!
++msg13:04:s08:¡Gracias por su compra!<BR>¡Por eso me encanta<BR>este negocio!
++msg13:04:s07:Je, je... La incauta<BR>cayó redondita.
++msg13:07:s08:¡Mira qué buena presa<BR>encontré!
++msg13:05:s04:Así que de verdad hay<BR>gente que compra esto.
++msg15:00:sno:Quiero <D1><BR><S>.<C><DA> paso a<BR>comprar. Tenlo todo listo.
++msg16:00:sno:¿Ya preparaste mi pedido<BR>de <S>?
++msg16:00:sno:¡Oye! Vengo por mi pedido<BR>de <S>.
++msg17:03:sno:Vaya, no sirves para nada.
++msg18:02:sno:¡Cuando tienes un encargo<BR>debes abrir la tienda!<BR>En fin, olvídalo.

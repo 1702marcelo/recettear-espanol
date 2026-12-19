@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Recettear en español · Manual de la tienda</title>
+<style>
+:root {
+ color-scheme:light; --papel:#fffaf0; --fondo:#eee3ca; --tinta:#302117; --suave:#735035;
+ --titulo:#762d20; --noche:#21372f; --oro:#ffda92; --borde:#d5bd8e; --enlace:#0d564c;
+ --sombra:0 18px 52px #4c2b1115; --nota:#faefd2; --tecla:#fffef5; --foco:#9e3317;
+}
+* { box-sizing:border-box }
+html { line-height:1.65; font-family:"Segoe UI",system-ui,sans-serif; font-size:112.5%; color:var(--tinta); background:var(--fondo); }
+body { max-width:66rem; margin:0 auto; background:var(--papel); box-shadow:var(--sombra); }
+h1,h2,h3,.logo { font-family:Georgia,"Times New Roman",serif; line-height:1.16; letter-spacing:-.018em; text-wrap:balance; }
+h1 { font-size:clamp(2rem,5.4vw,3.75rem); margin:.32em 0; }
+h2 { color:var(--titulo); font-size:clamp(1.62rem,4vw,2.38rem); margin:.35rem 0 1rem; }
+h3 { font-size:1.35rem; margin:1.75rem 0 .4rem; color:var(--enlace); }
+h4 { margin:1em 0 .1em; }
+p { margin:.55rem 0 1rem; }
+p,ul,ol,dl { max-width:72ch; }
+a { color:var(--enlace); text-decoration-thickness:.08em; text-underline-offset:.19em; }
+a:hover { text-decoration-thickness:.16em; }
+a:focus-visible, [tabindex]:focus-visible { outline:.2rem solid var(--foco); outline-offset:.27rem; }
+a.saltar { position:absolute; left:.5rem; top:-12rem; padding:.6rem 1rem; background:var(--papel); }
+a.saltar:focus { top:.5rem; z-index:10; }
+[id] { scroll-margin-top:1.1rem; }
+header { background:var(--noche); color:#fff8e8; padding:clamp(1.25rem,5vw,3.5rem) clamp(1.2rem,6vw,5rem);
+ border-bottom:.28rem double #d1a94d; display:flex; gap:2rem; align-items:center; justify-content:space-between; }
+header p:last-child { margin:0; }
+header a { color:var(--oro); }
+.logo { font-size:1.6rem; letter-spacing:.045em; font-weight:bold; color:var(--oro); margin:0; }
+.portada { width:min(35%,18rem); border:2px solid var(--oro); border-radius:50% 50% .55rem .55rem; overflow:hidden; }
+.portada img { display:block; width:100%; height:auto; }
+.indice, section, footer { padding:clamp(1.25rem,4vw,2.8rem) clamp(1.2rem,7vw,5.9rem); }
+.indice { background:var(--nota); border-bottom:1px solid var(--borde); }
+.indice h2 { font-size:1.6rem; }
+.indice ol { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,21rem),1fr)); column-gap:2rem; max-width:none; margin:0; padding-left:1.6rem; }
+li { margin:.35rem 0; padding-left:.15rem; }
+li::marker { color:var(--titulo); font-weight:700; }
+.indice a { font-weight:650; display:inline-block; padding:.12rem 0; }
+section { display:flow-root; border-bottom:1px solid var(--borde); }
+section p.capitulo { font-size:.83rem; text-transform:uppercase; color:var(--suave); letter-spacing:.12em; font-weight:bold; margin:0; }
+section .volver { font-size:.9rem; margin:1.5rem 0 0; clear:both; }
+dd { margin:0 0 .92rem; }
+dt { color:var(--titulo); font-weight:700; }
+table { width:100%; border-collapse:collapse; margin:1rem 0; font-size:.96rem; }
+caption { text-align:left; font-weight:700; margin-bottom:.5rem; }
+th,td { border:1px solid var(--borde); padding:.55rem .75rem; text-align:left; vertical-align:top; }
+thead th { background:var(--noche); color:#fff8e8; }
+tbody th { color:var(--titulo); min-width:5.5rem; }
+tbody tr:nth-child(even) { background:var(--nota); }
+kbd { display:inline-block; padding:.03rem .45rem; border:1px solid var(--borde); border-bottom-width:3px;
+ border-radius:.29rem; font:600 .96em "Segoe UI",system-ui,sans-serif; background:var(--tecla); }
+code { font: .95em Consolas,monospace; overflow-wrap:anywhere; }
+.nota { padding:.9rem 1.1rem; background:var(--nota); border-left:.28rem solid var(--titulo); margin:1.3rem 0; }
+.nota p { margin:.18rem 0; }
+.relato { font:1.16rem/1.67 Georgia,serif; }
+.relato p { max-width:63ch; }
+figure { width:min(100%,35rem); margin:1.4rem 0 1.8rem; break-inside:avoid; }
+figure img { display:block; width:100%; height:auto; border-radius:.45rem; box-shadow:0 2px 6px #321a0830; }
+figcaption { font-size:.92rem; color:var(--suave); padding-top:.5rem; }
+.retrato { width:7rem; height:auto; float:right; margin:0 .6rem .75rem 1rem; border:1px solid var(--borde); border-radius:.4rem; }
+.personaje { display:flow-root; }
+.personaje p:last-child { margin-bottom:0; }
+.mapa { display:grid; grid-template-columns:repeat(3,1fr); grid-template-areas:". iglesia aven" "tab . ." "merc plaza gremio" ". tienda ."; gap:.45rem;
+ padding:1.2rem; margin:1.3rem 0; background:var(--nota); border-radius:.5rem; border:1px solid var(--borde); text-align:center; align-items:center; }
+.mapa span { padding:.42rem; border:1px solid var(--borde); border-radius:.4rem; background:var(--papel); font-weight:600; }
+.mapa .base { color:white; background:var(--noche); }
+footer { color:var(--suave); font-size:.92rem; }
+@media(max-width:43rem) {
+ header { display:block; }
+ .portada { display:none; }
+ .mapa { display:none; }
+ table { font-size:.89rem; }
+ th,td { padding:.45rem .32rem; overflow-wrap:anywhere; }
+ tbody th { min-width:3.6rem; }
+ .retrato { width:5rem; }
+}
+@media(prefers-color-scheme:dark) {
+ :root { color-scheme:dark; --papel:#241f1a; --fondo:#141411; --tinta:#fff3de; --suave:#e3c899; --titulo:#ffbd89;
+ --borde:#866e4a; --enlace:#98e2d1; --nota:#352b21; --tecla:#362f24; --foco:#f8da91; }
+}
+@media print {
+ :root { color-scheme:light; --papel:white; --tinta:black; --suave:#302118; --enlace:#164037; --titulo:#662312; --nota:white; --fondo:white; }
+ html { font-size:11pt; }
+ header, .logo, .mapa .base, thead th { color:black; background:white; }
+ body { box-shadow:none; }
+ .saltar,.volver { display:none; }
+ header,.indice,section,footer { padding:1rem .5rem; }
+ section { break-before:page; }
+ h1,h2,h3,h4,dt,caption { break-after:avoid; }
+ tr,figure,.nota { break-inside:avoid; }
+ figure { max-width:24rem; }
+}
+</style>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header>
+<div>
+<p class="logo">RECETTEAR</p>
+<h1>Manual de la tienda</h1>
+<p>Cómo llenar los estantes, cerrar un trato y volver de la mazmorra con la mochila llena.</p>
+</div>
+<!--portada-->
+</header>
+<nav id="indice" class="indice" aria-label="Índice del manual">
+<h2>Índice</h2>
+<ol>
+<li><a href="#welcome">Bienvenido a Recettear</a></li>
+<li><a href="#cotrol">Controles, pausa y partidas</a></li>
+<li><a href="#story">La niña y el hada</a></li>
+<li><a href="#nagare">El día a día de la tienda</a></li>
+<li><a href="#shop">Exponer, comprar y vender</a></li>
+<li><a href="#town">Recorrido por Heartsease</a></li>
+<li><a href="#dungeon">Explorar las mazmorras</a></li>
+<li><a href="#install">Inicio y configuración</a></li>
+<li><a href="#suport">Ayuda y créditos</a></li>
+</ol>
+</nav>
+<main id="contenido">
+<section id="welcome" aria-labelledby="t-welcome">
+<p class="capitulo">Capítulo 1</p>
+<h2 id="t-welcome">Bienvenido a Recettear</h2>
+<p>En lo alto de una colina hay una pequeña tienda de objetos. La atienden Recette, una niña a la que le ha caído encima la deuda de su padre, y Tear, un hada que sabe llevar las cuentas. Adivina a quién le toca ponerse detrás del mostrador.</p>
+<p>Controlas a Recette. Elige qué poner en las mesas, recibe a los clientes y negocia con ellos. Si todo va bien, tendrás dinero para pagar la próxima cuota y, con el tiempo, para ampliar la tienda.</p>
+<!--foto-tienda-->
+<h3>Un buen cliente también puede ser un buen compañero</h3>
+<p>Las mazmorras atraen aventureros de todas partes. Hoy le vendes una espada a uno de ellos. Mañana, si lo contratas, puede que salga a explorar contigo llevando esa misma espada. Y lo que traigan de vuelta podrá llenar los estantes de Recettear.</p>
+<div class="nota"><p><strong>Para empezar</strong>, abre <code>Jugar.cmd</code> en la carpeta del parche y elige <strong>Nueva partida</strong>. Usa las flechas para moverte, <kbd>Z</kbd> para aceptar, <kbd>X</kbd> para volver y <kbd>Esc</kbd> para abrir la pausa. Si cambiaste las teclas, consulta tu configuración.</p></div>
+<p>En este manual, cada capítulo tiene un encabezado de nivel dos. Puedes usar la lista de encabezados de tu lector de pantalla o buscar una palabra con <kbd>Ctrl</kbd> + <kbd>F</kbd>. Las ilustraciones son opcionales. Toda la información necesaria se explica también en el texto.</p>
+<p class="volver"><a href="#indice">Volver al índice</a></p>
+</section>
+
+<section id="cotrol" aria-labelledby="t-cotrol">
+<p class="capitulo">Capítulo 2</p>
+<h2 id="t-cotrol">Controles, pausa y partidas</h2>
+<p>El juego identifica cada acción por un número de botón. La posición física de ese botón depende del mando. Con el teclado, las cuatro acciones principales están juntas en la fila inferior de letras.</p>
+<table>
+<caption>Asignación inicial del teclado y equivalencias del mando</caption>
+<thead><tr><th scope="col">Tecla</th><th scope="col">Mando</th><th scope="col">Función</th></tr></thead>
+<tbody>
+<tr><th scope="row">Flechas</th><td>Cruceta o palanca</td><td>Moverse, elegir una opción o cambiar una cifra.</td></tr>
+<tr><th scope="row"><kbd>Z</kbd></th><td>Botón 1</td><td>Aceptar, hablar, interactuar y avanzar el diálogo. En una mazmorra, atacar.</td></tr>
+<tr><th scope="row"><kbd>X</kbd></th><td>Botón 2</td><td>Cancelar o volver. En una mazmorra, usar la habilidad seleccionada.</td></tr>
+<tr><th scope="row"><kbd>C</kbd></th><td>Botón 3</td><td>Ver los detalles de un objeto, acelerar una escena o cambiar de habilidad.</td></tr>
+<tr><th scope="row"><kbd>V</kbd></th><td>Botón 4</td><td>Cambiar la cámara de la tienda o retroceder una página. En las mazmorras no se usa.</td></tr>
+<tr><th scope="row"><kbd>Esc</kbd></th><td>Botón 5</td><td>Abrir la pausa durante la partida. En una escena, <kbd>Esc</kbd> permite pedir que se salte.</td></tr>
+</tbody>
+</table>
+<p>El botón de pausa suele corresponder a Inicio en el mando. Aunque cambies la asignación de pausa, <kbd>Esc</kbd> sigue disponible. Para cambiar teclas, botones o atajos de habilidades, consulta <a href="#controles">Configuración de los controles</a>.</p>
+<h3>Empezar o continuar</h3>
+<p>En la pantalla de título elige <strong>Nueva partida</strong> para empezar o <strong>Cargar</strong> para retomar una partida. Hay cien espacios de guardado. Baja por la lista con la flecha hacia abajo o con el mando, elige el que quieras y confirma con el botón 1.</p>
+<h3>Menú de pausa</h3>
+<p>El calendario te ayuda a localizar el día de hoy y el próximo vencimiento. Algunas opciones cambian según dónde estés.</p>
+<dl>
+<dt>Estado</dt><dd>Muestra las características de los aventureros que puedes contratar. Pulsa el botón 1 sobre uno de ellos para consultar sus controles y habilidades.</dd>
+<dt>Objetos</dt><dd>Revisa el inventario. El botón 3 abre los detalles. En una mazmorra puedes consumir alimentos y tirar lo que no quieras conservar. Dentro de la tienda no puedes usar ni tirar objetos.</dd>
+<dt>Equipo</dt><dd>En una expedición, elige qué armas y protecciones llevará el aventurero.</dd>
+<dt>Enciclopedia</dt><dd>Consulta los objetos que has conseguido. El botón 3 abre la ficha y los botones 1 y 4 pasan de página.</dd>
+<dt>Opciones</dt><dd>Ajusta la música, los efectos, las voces y la velocidad del texto. Desde la pantalla de título también existe una opción para borrar todos los datos. Esa acción es irreversible.</dd>
+<dt>Guardar</dt><dd>Elige un espacio y pulsa el botón 1. Si ya hay una partida, confirmar la sobrescritura la reemplaza. Usa otro espacio para conservar la anterior.</dd>
+<dt>Salir</dt><dd>Vuelve a la pantalla de título. Guarda antes de irte.</dd>
+</dl>
+<div class="nota"><p><strong>Si guardas dentro de una mazmorra</strong>, la partida conserva el estado que tenía justo antes de entrar. Para guardar los objetos recogidos, vuelve a salvo y guarda de nuevo.</p></div>
+<h3>Menú de la ventana</h3>
+<p>En modo ventana, <strong>Archivo</strong> permite volver al título o salir del programa. En <strong>Ver</strong>, la opción <strong>Conservar proporciones</strong> mantiene la relación de cuatro a tres y <strong>Escala</strong> cambia el tamaño. En <strong>Ayuda</strong>, abre <strong>Acerca de…</strong> para ver la versión y los créditos.</p>
+<p class="volver"><a href="#indice">Volver al índice</a></p>
+</section>
+
+<section id="story" aria-labelledby="t-story">
+<p class="capitulo">Capítulo 3</p>
+<h2 id="t-story">La niña y el hada</h2>
+<div class="relato">
+<h3>La niña</h3>
+<p>Hoy también estaba sola. ¿Cuántos meses hacía ya que se había ido papá?</p>
+<p>Hasta se había acostumbrado a cocinar para una sola persona. Al principio siempre le sobraban ingredientes y le daba pena desperdiciarlos. Una vez que le tomó la mano, preparar una sola porción resultó de lo más fácil.</p>
+<p>Pero… comer sola le quitaba el sabor a la comida.</p>
+<p>Un día tras otro hacía como si no supiera qué nombre darle a lo que sentía. Soledad. Tal vez, sin darse cuenta, ya empezaba a desear que le pasara algo tan extraordinario que la hiciera olvidarse de ella…</p>
+<h3>El hada</h3>
+<p>El hada cumplía con su trabajo con la serenidad de siempre. Día tras día, sin decir una palabra, se ocupaba de cuanto le encargaban.</p>
+<p>Hablar con cortesía era lo más elemental. «Qué bien lo hace para ser un hada». Jamás daría pie a un comentario semejante. No podía permitir que la trataran de forma especial por ser un hada. Había decidido vivir entre los humanos y esa era la responsabilidad que había asumido.</p>
+<p>Haría un trabajo impecable. Ahora y siempre.</p>
+<p>Por eso, cuando aceptó aquel encargo, no sintió nada fuera de lo común. Bastaría con cumplirlo con la misma serenidad de siempre.</p>
+<p>Eso creía…</p>
+<h3>Recettear</h3>
+<p>Y entonces llamaron a la puerta.</p>
+<p>¿Qué les depararía a las dos aquel encuentro?</p>
+</div>
+<h3>Quién es quién</h3>
+<div class="personaje">
+<!--retrato-recette-->
+<h4>Recette Lemongrass</h4>
+<p>De la noche a la mañana, la protagonista de esta historia tiene que hacerse cargo de la deuda de su padre. Decide abrir una tienda de objetos para reunir el dinero. Alegre, despreocupada y optimista hasta la médula.</p>
+<p>Voz de Kei Minatsuki.</p>
+</div>
+<div class="personaje">
+<!--retrato-tear-->
+<h4>Tear</h4>
+<p>Una cobradora de deudas con alas. Va a casa de Recette a cobrar y acaba proponiéndole abrir una tienda para devolver el dinero. Previsora y muy competente, se encarga también de enseñarle a llevar el negocio.</p>
+<p>Voz de Kaeru Hotarubi.</p>
+</div>
+<h4>Los vecinos</h4>
+<p>Gente que hace su vida en la ciudad. Para la tienda, son unos clientes habituales de lo más valiosos.</p>
+<p class="volver"><a href="#indice">Volver al índice</a></p>
+</section>
+
+<section id="nagare" aria-labelledby="t-nagare">
+<p class="capitulo">Capítulo 4</p>
+<h2 id="t-nagare">El día a día de la tienda</h2>
+<p>Una vez que Tear pone orden en el horario, cada día se divide en cuatro turnos. Son, en orden, la mañana, el mediodía, la tarde y la noche. Al terminar la noche toca dormir.</p>
+<table>
+<caption>Cuánto tiempo consume cada actividad</caption>
+<thead><tr><th scope="col">Actividad</th><th scope="col">Turnos</th></tr></thead>
+<tbody>
+<tr><th scope="row">Preparar la tienda o hablar con Tear</th><td>Ninguno.</td></tr>
+<tr><th scope="row">Abrir la tienda</th><td>Uno por cada sesión de ventas.</td></tr>
+<tr><th scope="row">Salir a la ciudad</th><td>Uno cuando regresas a la tienda. Aprovecha para visitar varios lugares antes de volver.</td></tr>
+<tr><th scope="row">Ir a una mazmorra</th><td>Dos. Si sales por la mañana, vuelves por la tarde. Si sales por la tarde, vuelves a la hora de dormir. De noche ya no puedes ir.</td></tr>
+</tbody>
+</table>
+<h3>De los estantes al cierre de caja</h3>
+<ol>
+<li><strong>Comprueba las existencias.</strong> Si tienes mercancía, ponla en las mesas. Si te falta, compra en la ciudad o sal a explorar una mazmorra.</li>
+<li><strong>Abre la tienda.</strong> Atiende a los clientes y negocia el precio de cada objeto.</li>
+<li><strong>Haz una pausa de vez en cuando.</strong> Sal a dar una vuelta por la ciudad. Nunca se sabe con quién te puedes encontrar.</li>
+<li><strong>Revisa las cuentas.</strong> Al final del día, Tear te presenta el informe de resultados y su evaluación de tu trabajo.</li>
+<li><strong>Paga la cuota.</strong> Repite el ciclo hasta saldar la deuda. Cada semana sube el importe que debes reunir.</li>
+</ol>
+<h3>Cuando se acerca el vencimiento</h3>
+<p>Abre la pausa y revisa en el calendario el día y el importe del próximo pago. Se paga en pix. El valor de los objetos que tienes en la tienda no entra en la cuenta hasta que los vendes.</p>
+<div class="nota"><p><strong>Si te falta dinero al vencer la cuota</strong>, termina la partida. Al volver a intentarlo desde el día 2 conservas los objetos y los niveles que alcanzaste, incluidos los de los aventureros. Tendrás más mercancía y las expediciones te resultarán más fáciles.</p></div>
+<!--foto-recibo-->
+<p>Tal vez hasta descubras algo que la primera vez se te pasó por alto. Como dice el refrán, «vísteme despacio, que tengo prisa».</p>
+<p class="volver"><a href="#indice">Volver al índice</a></p>
+</section>
+
+<section id="shop" aria-labelledby="t-shop">
+<p class="capitulo">Capítulo 5</p>
+<h2 id="t-shop">Exponer, comprar y vender</h2>
+<p>En la tienda puedes acomodar los objetos, pedirle consejo a Tear y abrir las puertas para recibir a la clientela. Cuanto mayor sea tu nivel mercantil, más cosas podrás hacer.</p>
+<h3>Orientarse en el local</h3>
+<p>Con la vista inicial, el reloj, el dinero y el día están arriba a la izquierda. Debajo, en la esquina inferior izquierda, está la barra de nivel mercantil. Hay mesas para exponer mercancía junto a la vidriera y en el centro. El mostrador está en primer plano y la salida queda a la derecha. Tear se mueve por la tienda mientras limpia.</p>
+<h3>Llenar o vaciar una mesa</h3>
+<ol>
+<li>Sitúa a Recette frente al lugar donde quieras poner el artículo.</li>
+<li>Pulsa el <strong>botón 1</strong>. Recorre las categorías y elige uno de los objetos que tengas.</li>
+<li>Confirma con el mismo botón. Si prefieres dejar libre ese espacio, elige <strong>Nada</strong>.</li>
+</ol>
+<!--foto-objetos-->
+<p>Para consultar un artículo expuesto, acércate y pulsa el <strong>botón 3</strong>. La ficha muestra el tipo de objeto, sus efectos, el precio base y los precios de venta más alto y más bajo que has conseguido.</p>
+<dl>
+<dt>Ataque · ATQ</dt><dd>Determina la fuerza de los ataques físicos.</dd>
+<dt>Defensa · DEF</dt><dd>Reduce el daño de los ataques físicos.</dd>
+<dt>Magia · MAG</dt><dd>Determina la potencia de los ataques mágicos.</dd>
+<dt>Defensa mágica · DMAG o Def. M.</dt><dd>Reduce el daño que recibes de la magia.</dd>
+</dl>
+<h3>Abrir la tienda</h3>
+<p>Colócate en la entrada del mostrador y pulsa el botón 1. Al principio apenas podrás hacer más que elegir <strong>Abrir tienda</strong>. Con la experiencia llegarán nuevas opciones, como cambiar el piso, las paredes o la distribución de las mesas.</p>
+<!--foto-paredes-->
+<h3>Cómo acordar el precio</h3>
+<p>Cuando llegue el cliente, dale la bienvenida y fíjate en el artículo que te muestra. El precio que aparece al principio es el precio base. El botón 3 permite consultar los detalles durante la negociación.</p>
+<dl>
+<dt>¿Cuánto le cobro?</dt>
+<dd>El cliente quiere comprar. Sube la cifra con la flecha hacia arriba. Procura vender por encima del precio base, pero recuerda que pedir demasiado puede hacer que el cliente se marche.</dd>
+<dt>¿Cuánto le ofrezco?</dt>
+<dd>El cliente viene a venderte algo. Te conviene comprar por debajo del precio base. Si ofreces demasiado poco, quizá se vaya sin venderte nada.</dd>
+<dt>Si el cliente regatea</dt>
+<dd>Ajusta el precio y vuelve a proponérselo. Algunos regatean por probar suerte y aceptan si mantienes el precio. Los clientes más fieles suelen darte más oportunidades.</dd>
+</dl>
+<!--foto-venta-->
+<p>Si alguien viene con una idea, pero aún no ha elegido un artículo, tendrás que recomendarle uno que se ajuste a lo que busca. Si acepta tu sugerencia, negocia el precio como en una venta normal.</p>
+<h3>Pregúntale a Tear</h3>
+<p>Acércate al hada y pulsa el botón 1 para hablar con ella.</p>
+<dl>
+<dt>Ambiente del local</dt><dd>Tear sitúa el ambiente de tu tienda en dos ejes. Arriba está lo sagrado y abajo lo siniestro. A la izquierda está lo llamativo y a la derecha lo sencillo. El ambiente influye en la clase de clientes que te visitan.</dd>
+<dt>Nivel mercantil</dt><dd>Sube al comprar y vender en la tienda. Aquí puedes ver qué posibilidades se abren en cada nivel.</dd>
+<dt>Clases de Tear</dt><dd>Repasa las lecciones de comercio y practica cómo vender, comprar o recomendar un artículo.</dd>
+</dl>
+<p class="volver"><a href="#indice">Volver al índice</a></p>
+</section>
+
+<section id="town" aria-labelledby="t-town">
+<p class="capitulo">Capítulo 6</p>
+<h2 id="t-town">Recorrido por Heartsease</h2>
+<p>Para estar en mitad del campo, Heartsease es una ciudad bastante grande. Por aquí, si alguien dice que va «a la ciudad», ya sabes de cuál habla. Las mazmorras que administra tienen la curiosa costumbre de cambiar de forma cada vez que alguien entra.</p>
+<p>Los aventureros llegan de todas partes para explorarlas. Donde hay aventureros hacen falta tiendas, y ahí es donde entran Recette y Tear.</p>
+<!--foto-plaza-->
+<div class="mapa" aria-hidden="true">
+<span style="grid-area:iglesia">Iglesia</span><span style="grid-area:aven">Gremio de Aventureros</span>
+<span style="grid-area:tab">Taberna</span><span style="grid-area:merc">Mercado</span>
+<span style="grid-area:plaza">Plaza</span><span style="grid-area:gremio">Gremio de Mercaderes</span>
+<span class="base" style="grid-area:tienda">Recettear</span>
+</div>
+<h3>Lugares y horarios</h3>
+<dl>
+<dt>Recettear · abajo, en el centro</dt><dd>Tu tienda, en la colina que domina la ciudad. Es el punto de partida de tus actividades.</dd>
+<dt>Plaza · en el centro, junto a la fuente</dt><dd>Aquí vienen los vecinos a descansar. De vez en cuando hay algún aventurero sin mucha suerte mirando las nubes.</dd>
+<dt>Gremio de Mercaderes · a la derecha de la plaza</dt><dd>Un lugar para surtir la tienda y aprender los pormenores del oficio. Vendrás a menudo.</dd>
+<dt>Mercado · a la izquierda de la plaza</dt><dd>Vende alimentos y artículos de uso diario. Gracias a su acuerdo con el gremio, los comerciantes inscritos pueden comprar a precio mayorista. Cierra de noche.</dd>
+<dt>Taberna · arriba del mercado</dt><dd>Siempre animada, con aventureros y vecinos. Abre solo por la tarde y por la noche.</dd>
+<dt>Iglesia · arriba de la plaza, hacia la izquierda</dt><dd>Lugar de reunión de los fieles. Cierra de noche.</dd>
+<dt>Gremio de Aventureros · arriba a la derecha</dt><dd>Contrata allí a un aventurero para salir a explorar. Cierra por la noche y descansa un día a la semana.</dd>
+</dl>
+<p class="volver"><a href="#indice">Volver al índice</a></p>
+</section>
+
+<section id="dungeon" aria-labelledby="t-dungeon">
+<p class="capitulo">Capítulo 7</p>
+<h2 id="t-dungeon">Explorar las mazmorras</h2>
+<h3>Antes de salir</h3>
+<ol>
+<li><strong>Contrata a un aventurero.</strong> La historia te llevará al Gremio de Aventureros. Una vez que se habiliten las expediciones, elige a quién contratar y revisa cuánto cobra. Más adelante podrás contar con otros aventureros.</li>
+<li><strong>Prepara el equipaje.</strong> Elige hasta quince objetos para llevar desde la tienda. Puedes prestar un arma o una armadura al aventurero y equipársela dentro de la mazmorra. Deja sitio para los hallazgos.</li>
+<li><strong>Elige el destino.</strong> Selecciona una mazmorra y el piso de inicio. Si en una expedición anterior volviste por un portal de regreso, es posible que ya puedas empezar en un piso intermedio.</li>
+</ol>
+<h3>Dentro de la mazmorra</h3>
+<p>Ahora controlas al aventurero. Recette y Tear lo siguen, protegidas por una barrera mágica. Los monstruos no las ven. Ellas tampoco pueden atacar ni recoger objetos. De eso se ocupa el aventurero.</p>
+<p>El mapa cambia cada vez que entras. Busca cofres y localiza el círculo mágico de cada piso. Ponte encima para pasar al siguiente.</p>
+<table>
+<caption>Controles de exploración</caption>
+<thead><tr><th scope="col">Tecla inicial</th><th scope="col">Acción</th></tr></thead>
+<tbody>
+<tr><th scope="row">Flechas</th><td>Mover al aventurero y orientar sus ataques.</td></tr>
+<tr><th scope="row"><kbd>Z</kbd> · 1</th><td>Atacar. Cada aventurero tiene su propia técnica.</td></tr>
+<tr><th scope="row"><kbd>X</kbd> · 2</th><td>Usar la habilidad seleccionada. Consume puntos de habilidad.</td></tr>
+<tr><th scope="row"><kbd>C</kbd> · 3</th><td>Elegir otra habilidad. Solo funciona cuando el aventurero conoce más de una.</td></tr>
+<tr><th scope="row"><kbd>V</kbd> · 4</th><td>Sin función en la exploración.</td></tr>
+<tr><th scope="row"><kbd>Esc</kbd> · 5</th><td>Abrir la pausa para revisar el equipo, los objetos o el estado.</td></tr>
+</tbody>
+</table>
+<h3>Cómo leer la pantalla</h3>
+<p>Abajo a la izquierda están el retrato, el nivel, el progreso de experiencia y el icono de la habilidad seleccionada. La barra superior muestra los puntos de vida (PV) y la inferior los puntos de habilidad (PH). El minimapa, el nombre de la mazmorra y el piso aparecen abajo a la derecha.</p>
+<dl>
+<dt>PH</dt><dd>Las habilidades consumen PH. A un aventurero con poca energía le viene de maravilla comer algo dulce. Lee la ficha del alimento para ver qué recupera.</dd>
+<dt>Piedras mágicas</dt><dd>Al derrotar a un enemigo aparecen piedras mágicas. Recógelas para ganar experiencia. Al llenar el indicador, el aventurero sube de nivel.</dd>
+<dt>Racha</dt><dd>Si derrotas a varios enemigos del mismo tipo seguidos, cada uno soltará más piedras mágicas. La racha se reinicia al pasar al siguiente piso.</dd>
+</dl>
+<!--foto-mazmorra-->
+<h3>Los objetos que encuentres</h3>
+<p>De vez en cuando, un enemigo derrotado deja caer un artículo. Algunos son un misterio al principio. Conforme suba tu nivel mercantil, aprenderás a identificarlos.</p>
+<p>Una cifra como <strong>+2</strong> indica una mejora. Si aparece en un arma o una protección, aumenta sus atributos. En un alimento puede multiplicar su efecto de recuperación. Si empleas materiales mejorados en una fusión, el objeto resultante será más potente.</p>
+<h3>El camino de vuelta</h3>
+<p>Si completas la mazmorra o regresas a salvo por un portal, conservas todo lo que quepa en la mochila. Los portales suelen aparecer cada cinco pisos. Volver por uno te permite reponer fuerzas y reanudar la aventura más adelante, pero el tiempo pasa y tendrás que contratar de nuevo al aventurero.</p>
+<div class="nota"><p><strong>Si los PV llegan a cero</strong>, Recette y Tear sacan al aventurero de allí y vuelves al mapa de la ciudad. Al principio puedes rescatar un solo objeto entre lo que llevaste y lo que encontraste. Pierdes el resto. Con más nivel mercantil podrás salvar más objetos.</p></div>
+<p>Recuerda que guardar dentro de la mazmorra registra el estado previo a la entrada. Consulta <a href="#cotrol">Controles, pausa y partidas</a> si necesitas repasar el procedimiento.</p>
+<p class="volver"><a href="#indice">Volver al índice</a></p>
+</section>
+
+<section id="install" aria-labelledby="t-install">
+<p class="capitulo">Capítulo 8</p>
+<h2 id="t-install">Inicio y configuración</h2>
+<p>Esta adaptación corresponde a la edición de Recettear para Windows distribuida en inglés por Steam. El parche toma de esa edición los archivos que el juego necesita para ejecutarse y utiliza el japonés como fuente de la traducción.</p>
+<h3>Abrir el juego</h3>
+<p>Con Steam abierto, ejecuta <code>Jugar.cmd</code> desde la carpeta del parche cada vez que quieras jugar. El comando inicia Recettear a través de Steam y traduce las etiquetas de los menús de esa sesión. Si entraste desde la biblioteca de Steam, también puedes abrir <code>Jugar.cmd</code> con Recettear ya en la pantalla de título. Mantén el idioma de la instalación en inglés. Seleccionar japonés puede hacer que Steam cambie los archivos sobre los que se aplica el parche.</p>
+<p>Para ajustar el juego antes de empezar, elige el configurador al iniciarlo o abre <code>custom.exe</code> en la carpeta de Recettear. Cuando termines, pulsa <strong>Guardar y salir</strong>. <strong>Cancelar</strong> descarta los cambios y <strong>Restablecer</strong> recupera los ajustes iniciales.</p>
+<h3>Pantalla y fluidez</h3>
+<dl>
+<dt>Completa o Ventana</dt><dd>Elige entre ocupar toda la pantalla o jugar en una ventana. En el segundo caso, <strong>Recordar posición</strong> permite recuperar la ubicación de la ventana la próxima vez.</dd>
+<dt>Límite de FPS</dt><dd>Indica cuántos fotogramas por segundo intenta mostrar el juego. Si el equipo puede con 60, adelante. Si le cuesta, prueba con 20. ¿Y 30? En términos de curry, sería el punto medio de picante.</dd>
+<dt>Resolución</dt><dd>Elige el tamaño de la imagen. Una resolución más baja puede mejorar el rendimiento.</dd>
+<dt>Mostrar FPS</dt><dd>Activa un contador en la esquina inferior derecha para comprobar si el juego pierde fluidez.</dd>
+</dl>
+<h3 id="controles">Configuración de los controles</h3>
+<p>En <strong>Controles</strong>, elige <strong>Teclado</strong> o <strong>Mando</strong> y pulsa las teclas o botones que correspondan a cada acción. Usa <strong>Borrar asignación</strong> para dejar una función libre si te faltan botones, por ejemplo, para la cámara. En <strong>Atajos de habilidades</strong> puedes asignar accesos directos para cinco habilidades.</p>
+<h3>Si el juego va lento</h3>
+<p>Prueba los ajustes que correspondan a la zona donde notes el problema. Es más fácil saber cuál te ayuda si cambias uno por vez.</p>
+<dl>
+<dt>Mazmorras</dt>
+<dd><strong>Ocultar árboles del fondo</strong> reduce los elementos que se dibujan en los bosques. <strong>Modelos sencillos</strong> simplifica los escenarios, en especial el de la primera prueba. <strong>Sin iluminación de mapas</strong> reduce el cálculo de luces. <strong>Sin niebla</strong> elimina la bruma de las zonas lejanas.</dd>
+<dt>Tienda</dt>
+<dd><strong>Sin iluminación</strong> reduce el trabajo al dibujar el interior. <strong>Ocultar gente en la calle</strong> hace que dejen de verse los peatones al otro lado de la vidriera.</dd>
+<dt>Ajustes generales</dt>
+<dd><strong>Luces sencillas</strong> quita los haces de luz. <strong>Texturas de baja resolución</strong> reduce el detalle de las superficies. <strong>Sin mipmaps</strong> puede hacer que el fondo se vea más nítido, aunque también puede producir parpadeos. <strong>Sin efectos de pantalla</strong> simplifica el fondo del menú de pausa. También puedes probar el <strong>Modo de bajo consumo</strong>.</dd>
+</dl>
+<h3>Quitar el parche o desinstalar el juego</h3>
+<p>Si solo quieres recuperar el idioma original, cierra el juego y el configurador y ejecuta <code>Restaurar.cmd</code> desde la carpeta del parche. Para desinstalar el juego completo, guarda una copia de tus partidas, restaura el original y desinstala Recettear desde la biblioteca de Steam.</p>
+<p class="volver"><a href="#indice">Volver al índice</a></p>
+</section>
+
+<section id="suport" aria-labelledby="t-suport">
+<p class="capitulo">Capítulo 9</p>
+<h2 id="t-suport">Ayuda y créditos</h2>
+<h3>Las partidas</h3>
+<p>En la carpeta del juego, los archivos <code>save.dat</code> y <code>_save.dat</code> guardan tus partidas. Si quieres hacer una copia de seguridad, cierra el juego y copia ambos archivos a otra carpeta. La configuración se guarda en <code>recet.ini</code>.</p>
+<p>Si vienes de la demo de Steam, el manual de esa edición explica cómo importar los datos. Guarda primero una copia de las partidas de la versión completa. Con el juego cerrado, copia los dos archivos de la demo a la carpeta de la versión completa. Al reemplazarlos se pierden las partidas anteriores de esa carpeta.</p>
+<h3>Si no arranca</h3>
+<p>Comprueba que Steam esté abierto y vuelve a probar con <code>Jugar.cmd</code>. Si el problema empezó después de instalar el parche, restaura el original y comprueba si también ocurre en la versión sin traducir. Después de una actualización, comprueba que la versión del parche sigue siendo compatible antes de volver a instalarlo.</p>
+<p>El manual japonés de la época pedía DirectX 8.1 o posterior, una tarjeta Direct3D con 64 MB de memoria de video capaz de mostrar 640 por 480 píxeles en 65 536 colores y 256 MB de memoria del sistema. Recomendaba un Pentium 4 a 1,7 GHz o superior. Son las especificaciones históricas del juego. Steam y el instalador del parche tienen sus propios requisitos.</p>
+<p>Para informar de un fallo de traducción, anota el texto, la escena, el personaje y los pasos que seguiste. Para un problema técnico, añade la versión de Windows, el procesador, la memoria, la tarjeta gráfica y la versión del controlador. Puedes consultar el <a href="https://github.com/1702marcelo/recettear-espanol">repositorio del parche en GitHub</a>.</p>
+<h3>EasyGameStation</h3>
+<dl>
+<dt>Dirección, guion, escenarios y gráficos de personajes</dt><dd>BS Muracha</dd>
+<dt>Programación</dt><dd>Thor</dd>
+<dt>Diseño de personajes</dt><dd>Jun Saiku</dd>
+<dt>Asistencia de guion</dt><dd>Kohri Amakuchi</dd>
+<dt>Sonido y música</dt><dd>Equipo m_box, con Araibear, Sarumotto y Niya</dd>
+<dt>Tema principal</dt><dd>«Recettear», interpretado por Sora Yuizuki</dd>
+<dt>Voces</dt><dd>Kei Minatsuki, Kaeru Hotarubi, Sakato, Aonoi, Eru Takanashi, Nanako Suzuki, Soushi Hishikata, Michinobu Yukida, mi-a e Ishidamao</dd>
+</dl>
+<h3>Carpe Fulgur · Edición en inglés</h3>
+<dl>
+<dt>Dirección y edición</dt><dd>Andrew Dice</dd>
+<dt>Traducción al inglés</dt><dd>Robin Light-Williams</dd>
+<dt>Diseño de interfaz</dt><dd>Nicholas Carson</dd>
+</dl>
+<p class="volver"><a href="#indice">Volver al índice</a></p>
+</section>
+</main>
+<footer><p>Recettear · Traducido por Tacamine · Manual de la traducción no oficial. Adaptado del manual japonés de EasyGameStation con las indicaciones técnicas de la edición de Steam.</p></footer>
+</body>
+</html>

@@ -1,0 +1,18 @@
+@iv/iv12_14.ivt
+=1 26
++msg:4:27:Como ven, las piedras<BR>mágicas pueden absorber<BR>hadas...<KEY><W><C>
+=29 1
++msg:1:1:¡¡Tear!!<KEY><W><C>
+=31 2
++msg:4:27:Años de investigar cómo<BR>sacar partido de las hadas<BR>me enseñaron eso.<KEY><W><C>
+=29 1
++msg:1:1:¡¿Qué?!<KEY><W><C>
+=38 2
++msg:4:27:Hace un momento absorbió<BR>también a un hada<BR>llamada Prime...<KEY>
++msg:4:27:Diría que ya tiene<BR>una cantidad de magia<BR>considerable.<KEY><W><C>
+=43 2
++msg:5:19:Grrr...<KEY><W><C>
+=26 1
++msg:4:27:Con dos hadas que<BR>suministren polvo y magia<BR>sin parar a la piedra,<KEY>
++msg:4:27:se pueden hacer maravillas<BR>como esta.<KEY><W><C>
+=49 6

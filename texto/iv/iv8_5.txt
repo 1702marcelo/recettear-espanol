@@ -1,0 +1,15 @@
+@iv/iv8_5.ivt
+=1 21
++msg:1:1:Ah...<KEY><W><C>
+=3 1
++msg:0:2:¡Por fin llegó el día!<KEY><W><C>
+=25 2
++msg:1:1:...Qué largo se me hizooo.<KEY><W><C>
+=28 2
++msg:0:2:Sí, de veras...<KEY><W><C>
++msg:1:1:¿Será que ganamos, Tear?<KEY><W><C>
++msg:0:2:¡Una victoria aplastante!<KEY><W><C>
+=33 10
++msg:4:8:Disculpen... Veo que me<BR>reciben con muchísimo<BR>entusiasmo.<KEY>
++msg:4:8:...¿A qué se deberá?<KEY><W><C>
+=45 11

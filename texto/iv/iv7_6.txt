@@ -1,0 +1,11 @@
+@iv/iv7_6.ivt
+=1 22
++msg:0:2:Así que esta es<BR>la entrada...<KEY>
++msg:0:2:En efecto, parece<BR>que está sellada.<KEY><W><C>
+=2 1
++msg:1:1:Mmm... ¿Qué estará<BR>pasando...?<KEY><W><C>
+=27 17
++msg:0:2:¡¿Eh?!<KEY><W><C>
+=45 2
++msg:1:1:¡Ay! ¿Qué pasa? ¿Qué pasa?<KEY><W><C>
+=48 6

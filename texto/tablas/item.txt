@@ -1,0 +1,1265 @@
+@data/item.txt
+#L 0207	Hace poco se descubrió que es un bastón de gran poder mágico. Para dar golpes también sigue sirviendo.
+#L 0215	Bastón supremo de fusión milagrosa. Al alzarlo tiembla la tierra, susurran los árboles y huyen los perros.
+#L 0306	Para conquistar su corazón. Usa las flechas especiales o se lo atravesarás con una fuerza tremenda.
+#L 0404	Su hoja, más grande de lo habitual, mejora la estocada. En su belleza se nota el esmero del artesano.
+#L 0502	Tan resistente que hasta la mano que lleva dentro está a salvo de los golpes. Un clásico del aventurero.
+#L 0504	Te llena de fuerza, aunque no para alzar rocas enormes. Lo pintaron de rojo para que pareciera más fuerte.
+#L 0505	Cabe esperar cierto poder sagrado de la plata. Pero un golpe con él te hará llorar tres días y tres noches.
+#L 0610	Garra oscura que devora las almas de sus víctimas. Aunque quizá el alma que devore sea la de su dueño...
+#L 0611	Del dragón que vive en pleno infierno. Aumenta la fuerza de ataque y, por algún misterio, todo lo demás.
+#L 0614	Su inmenso poder lo condenó a ser un ángel caído. En esta garra, tristeza y desesperación piden venganza.
+#L 0703	Dispara discos afilados de siete colores. Quizá guarden datos cruciales del pasado. No hay cómo leerlos.
+#L 0704	Convierte todo en un mar de fuego. Útil para acampar, aunque cuesta regularlo. Cuidado con la cena.
+#L 0713	Cañón rotativo de fijación automática. Detecta blancos más deprisa que quien lo usa y no deja ángulos muertos.
+#L 1002	Su corte facilita el ejercicio. Muchos lo usan en casa y algunos hasta salen con él. Todo es acostumbrarse.
+#L 1008	Tradicional traje de chico duro. Te da firmeza y hace que solo tú salgas en las fotos como en un manga serio.
+#L 1009	Premio de un torneo de destreza aventurera. El torneo ya no existe, pero todos quieren que vuelva el chaleco.
+#L 1015	Prenda suprema de fusión milagrosa. Cuesta creer que algo tan fino proteja tanto. ¡Y se puede lavar entera!
+#L 1107	Tejida con pelo de una bestia sagrada. Suave al tacto, se endurece más que el hierro si percibe peligro.
+#L 1109	Vestidura de luz con la bendición divina. Una de las pocas que se conocen está en el palacio de Occidente.
+#L 1205	Muy resistente y pesada, como corresponde a un combate real. El artesano asegura que es para todos.
+#L 1209	De unas ruinas. La superficie de un blanco lechoso es tan lisa que no se raya jamás. Toda una obra de arte.
+#L 1215	Coraza suprema de fusión milagrosa. Su aura desborda tanta vida que las flores brotan a tu alrededor.
+#L 1301	Un clásico aventurero hecho con cuero de calidad. Sin esto, el guerrero se arriesga a una herida seria.
+#L 1310	Hasta ahora se creía que solo existía en los cuentos. Comprueba en carne propia su defensa impenetrable.
+#L 1312	Varios gremios colaboraron para conquistar mazmorras. ¡Ahora con postal del gremio de diseñadores!
+#L 1314	Armadura con rostro que domina a su portador. Ahora duerme. El reino guarda bajo sello algunas variantes.
+#L 1404	Con flores para alegrar a las aventureras. Curiosamente, la flor es más resistente que la pulsera.
+#L 1407	Envuelta en un cordón que un hada trenzó con cariño. Hasta un corazón pequeño puede hacer milagros.
+#L 1412	Un poder capaz de cambiar el destino. Absorbe la fuerza de su dueño para volverse todavía más eficaz.
+#L 1502	Se ve por toda la ciudad. Eso dice mucho de la confianza que inspira. Un clásico de todos los tiempos.
+#L 1513	Escudo sagrado del caballero dorado. También existe con una franja roja, pero dicen que el azul es mejor.
+#L 1515	Escudo supremo de fusión milagrosa. Hace que el rival se sienta impotente. No, no alude a esa otra zona.
+#L 1611	De unas ruinas, con un par de orejas felinas. El método empleado es tan especial que imitarla no sirve.
+#L 1702	Hierro tosco pero fiable. Cuidado al moverte de golpe, que con lo que pesa te vas a torcer el cuello.
+#L 1704	De hierro forjado, mucho más resistente que uno común. Hasta por motivos prácticos vale la pena soñar con él.
+#L 1709	Lo hallaron en un templo subterráneo, sobre una estatua de paladín. De haber sido otra, tendría otro nombre.
+#L 1710	Hasta hace poco se creía que su brillo dorado era puro cuento. Así de ciegos nos deja tenerlo tan cerca.
+#L 1713	El caballero dorado subió solo a la torre de los demonios. Para bajar lo ayudó la sacerdotisa que salvó.
+#L 1715	Casco supremo de fusión milagrosa. Su majestuosa silueta es digna de quien reina sobre todos los demás.
+#L 2003	Pequeño y bonito, encanta a muchas mujeres. En cierta época del año los hombres lo compran para regalar.
+#L 2004	Pese a su aspecto siniestro, te protege del mal. Lo más extraño es que con el tiempo hasta parece bonito.
+#L 2006	Roca forjada en el calor eterno. Dicen que las llamas que alberga traen la bendición del espíritu del fuego.
+#L 2104	Lleva una piedra mágica tan impresionante que uno espera que en cualquier momento ocurra algo extraño.
+#L 2108	Piedras de espíritus de vivos colores. Si te las comes por descuido, se alborotarán dentro de tu panza.
+#L 2109	Hecho del anillo de un dios maligno. Su aura siniestra envuelve a quien se lo pone y a todo lo que lo rodea.
+#L 2208	Antes fue una bandera para celebrar la pesca abundante. El júbilo de los pescadores te da ánimo y empuje.
+#L 2404	Tengan pies o no las sirenas, se entiende que aguantan el agua. Bueno, la de la lluvia por lo menos.
+#L 2410	Un antiguo hechizo permitía caminar por el aire. Agotada la magia, al andar solo se mueven las plumas.
+#L 2411	Clavos ocultos te mantienen firme hasta en el hielo. Para estudiantes que no quieran patinar en el examen.
+#L 2413	A una diosa se le cayeron del cielo por descuido. Debió de perder muchos pares, aparecen por todo el mundo.
+#L 3014	Cristal transparente para peces de colores. Al llenarla de agua, la superficie brilla como las estrellas.
+#L 3021	Precioso adorno de vidrio. Es tan delicado que parece romperse con solo tocarlo. Trátalo con cariño.
+#L 3023	Recuerdo típico del reino del norte. Hay una versión espantosa con una persona en la boca en vez de un pez.
+#L 3027	Figura de cerámica tan alta como tú. Tiene tanta gracia que hasta la ponen a la entrada de las tiendas.
+#L 3029	Si quemas incienso antes de acostarte, tendrás sueños de todo tipo. Los buenos cuestan más de encontrar.
+#L 3031	Mira por el tubo y te sentirás dentro de un arcoíris. Dicen que contiene piedras mágicas de muchos colores.
+#L 3033	Su autor aseguró haber visto un dragón de verdad. No sabemos si creerle. Actualmente está desaparecido.
+#L 3104	Un manjar de lujo bien conocido. Hay que prepararlo en tantos pasos que tal como está no se puede comer.
+#L 3108	Tardó años en formarse en el interior de una medusa. Mira dentro y verás correr destellos eléctricos.
+#L 3112	Parece sangre, pero es aceite. Como no arde muy bien, apenas se le ha dado uso fuera de las lámparas.
+#L 3123	Puedes usarlo tal cual, pero una aleta que se pliega y despliega así de bien tiene que servir para algo más.
+#L 3126	Maduró dentro de un monstruo junto a otros frutos. Dicen que el café que se prepara con él es insuperable.
+#L 3127	Una piedra del elemento fuego. Al golpearla saltan tantas chispas que encender una fogata es muy fácil.
+#L 3131	Agua desinfectante concentrada. Solo un experto sabe diluirla bien. Por el olor, que no la abra un novato.
+#L 3137	Prueba de que el dragón dorado, la más fabulosa de las leyendas, existió de verdad. ¡El mundo se asombrará!
+#L 3147	De un monstruo más duro que el hierro. Si la dejas por ahí, alguien se la llevará para prensar encurtidos.
+#L 3202	Tercera entrega de la serie del célebre cocinero. Esta vez se juega el pellejo cocinando hongos venenosos.
+#L 3206	Crónica real de dos hermanas que viajan por el mundo. Entre otras cosas, casi se las come un dragón.
+#L 3210	Copia del grimorio prohibido que invoca demonios. Los magos de palacio guardan el original bajo siete llaves.
+#L 3213	Historia de cuatro héroes alados que surcaban el cielo a voluntad. Al principio eran tres. Luego se sumó uno.
+#L 3214	Sigue a un héroe hasta que desaparece gritando en un volcán. Incluye una selección de sus peores frases.
+#L 3218	Una historia de amor agridulce. Inspirada en un rey de carne y hueso que llegó al trono gracias a sus penas.
+#L 3219	Rincones secretos a un paso de casa. Hasta incluye cuevas de bestias gigantes. Encanta a los aventureros.
+#L 3221	Explica cómo llevarse bien con los gatos. El autor los adora. Dicen que tiene las manos llenas de arañazos.
+#L 3226	En esta entrega Couteau acepta el desafío de dominar el baile tradicional de los dragones voladores.
+#L 3230	Revista local. Grandes tiendas recién llegadas, mazmorras limpias y duelo de siete almuerzos sencillos.
+#L 4009	Un muchacho de las minas la puso de moda. Los entendidos parten la tostada a medias y la comparten.
+#L 4011	Manzanas de temporada y mucha mantequilla. Especialidad de la abuela Emmy, de 72 años. Muchos la llevan entera.
+#L 4012	El jugo de la carne y la salsa agridulce empapan cada grano. Un plato muy popular para comer sin ceremonia.
+#L 4014	Jamón curado con una salsa de mayonesa espectacular. Un almuerzo que pide a gritos salir al aire libre.
+#L 4015	Carne y verduras a fuego lento con un toque final de especias secretas. Pica, pero la cuchara no se detiene.
+#L 4020	Arroz de lujo con una generosa selección de mariscos frescos. Tan bien presentado que da pena comérselo.
+#L 4024	Muchos creen que todo está en la cantidad. El sabor de este guiso es igual de grande. Solo verlo da alegría.
+#L 4028	Manzana agridulce cubierta de caramelo. Todo un clásico en los puestos de desfiles y fiestas de la cosecha.
+#L 4034	Crema de castaña y castañas en almíbar. Tan moderado en azúcar que hasta gusta a los que evitan el dulce.
+#L 4035	Del menú secreto de un local famoso. Su salsa engancha. Es tan grande que mejor no comérsela a la fuerza.
+#L 4036	No lo subestimes. Es una comida completa en miniatura, con ingredientes de primera y, claro, un juguete.
+#L 5113	De complejos motivos, viene de un gran país de Oriente. Por cierto, dicen que sus princesas son hermanas.
+#L 5404	Dicen que esta obra expresa la alegría de vivir junto al mar. Ahora que lo dices, algo de arte sí tiene.
+36 1 19	Espadas#(Equipo)
+37 5 5	Espada
+37 102 22	Espada sin identificar.
+38 7 22	Espada mellada+Espadas melladas
+38 122 93	Quién sabe de dónde salió. Tiene el filo#hecho pedazos, pero algo es algo.
+39 7 20	Espada fina+Espadas finas
+39 122 85	Espada larga de hoja delgada, ligera y fácil#de manejar. Ideal para quien empieza.
+40 7 24	Espada de hierro+Espadas de hierro
+40 122 80	Una gran espada de hierro. Lo mínimo que debe#llevar quien se haga llamar espadachín.
+41 7 26	Espada ostentosa+Espadas ostentosas
+41 122 98	Su adorno intimida al rival. No te hagas#ilusiones, corta menos de lo que parece.
+42 7 30	Hoja de caballero+Hojas de caballero
+42 122 96	Irradia justicia. Hasta lleva los sagrados deberes#del caballero grabados en la empuñadura.
+43 7 28	Espada de los Diez+Espadas de los Diez
+43 122 84	Mandoble de Erde el Rompecastillos, uno#de los diez héroes de la gran guerra de antaño.
+44 7 28	Espada de cristal+Espadas de cristal
+44 122 102	La hoja es transparente de punta a punta.#Un poder cristalizado impide que se melle.
+45 7 20	Exterminadora G+Exterminadoras G
+45 122 109	Un rey esperó diez años por esta espada contra#las cucarachas. Ellas no perdieron el tiempo.
+46 7 24	Cortatunes+Cortatunes
+46 122 100	Sable para partir de un tajo al atún balístico#intercontinental. Su filo no conoce la duda.
+47 8 20	Sable de arco+Sables de arco
+47 122 93	Al empuñar esta espada antigua, sus extraños#signos brillan y el aire zumba en tus oídos.
+49 8 22	Excalibur+Excalibur
+49 122 97	Dice "Quien me saque será un héroe". Nadie pudo#sacar la barra de hierro que había a su lado.
+50 8 26	Rompealmas+Rompealmas
+50 122 96	Dicen que parte en dos tanto el cuerpo como el#alma. Todo aquel que vive de la espada la desea.
+51 8 32	Espada legendaria+Espadas legendarias
+51 122 97	Casi nadie ha llegado a verla en persona,#pero todos saben cómo es. Así de legendaria es.
+52 8 21	Filo del soberano+Filos del soberano
+52 122 100	Su poder le dio a un guerrero todo el continente.#Su misteriosa muerte... ¿fue casualidad?
+53 8 30	Cielo y Tierra+Cielo y Tierra
+53 122 97	Espada suprema nacida de una fusión milagrosa.#Su poder prohibido invade el terreno de los dioses.
+57 1 20	Dagas#(Equipo)
+58 5 6	Daga
+58 103 23	Daga sin identificar.
+59 7 26	Daga vieja+Dagas viejas
+59 122 64	Tan usada que tiene rayones por todas partes.#Para practicar con armas blancas basta y sobra.
+60 7 32	Daga artesanal+Dagas artesanales
+60 128 99	Pequeña, de buen filo y difícil de mellar.#También es excelente para limpiar pescado.
+61 7 28	Daga de ladrón+Dagas de ladrón
+61 126 102	Ligera y de buen agarre. Una herramienta#de confianza hasta para ladrones principiantes.
+62 7 30	Navaja multiusos+Navajas multiusos
+62 127 89	Caza, combate, cocina, campamento...#Esta navaja está lista para lo que le echen.
+63 7 20	Filo agudo+Filos agudos
+63 122 102	Al crearla volvieron a lo esencial. Corta.#Ten mucho cuidado o te harás daño de verdad.
+64 7 24	Cincel de escultor+Cinceles de escultor
+64 123 91	Fue de un célebre escultor. Corta la piedra#como mantequilla. Ideal para aprender un oficio.
+65 7 20	Doble filo+Dobles filos
+65 122 82	Un afilador se pasó la vida puliéndola. Toda ella#es filo, así que hasta empuñarla tiene su riesgo.
+66 7 26	Daga cortatunes+Dagas cortatunes
+66 125 98	En su día fue un sable enorme. De tanto#usarlo y afilarlo, acabó así de corto.
+67 7 28	Serpentina+Serpentina
+67 126 94	Su forma permite apuntar al cuello desde cualquier#postura. Hace falta una mente igual de flexible.
+68 8 18	Atu+Atu
+68 125 92	Ni siquiera se sabe si está hecha de metal.#De su filo temible, en cambio, nadie tiene dudas.
+70 8 24	Colmillo de dragón+Colmillos de dragón
+70 124 99	El colmillo que todo lo tritura. Cuentan que el#dragón sigue vivo y aún le falta ese diente.
+71 8 22	Daga invisible+Dagas invisibles
+71 123 95	Hoja transparente como el agua. Apenas se le ve#la punta y, al blandirla, ni siquiera eso.
+72 8 30	Hoja de asesino+Hojas de asesino
+72 127 94	Hecha con un único fin, eliminar al objetivo. ¿Cuántas#muertes habrá presenciado su filo impecable?
+73 8 30	Dimensión+Dimensión
+73 127 104	Arma oculta de magia prohibida. Al cortar el aire#abre las puertas del inframundo, que todo lo tragan.
+74 8 32	Paranoia+Paranoia
+74 128 111	Daga suprema nacida de una fusión milagrosa. Reduce#todo a la nada. Hasta la luz y el sonido corta.
+78 1 19	Varas#(Equipo)
+79 5 5	Bastón
+79 108 22	Bastón sin identificar.
+80 7 24	Vara de disciplina+Varas de disciplina
+80 129 79	Parece un palo cualquiera, pero proviene#de un lugar sagrado de probada eficacia. Es duro.
+81 7 34	Bastón de mago+Bastones de mago
+81 134 67	Hecho a mano, con mucha paciencia, por un mago#de verdad. También sirve de recuerdo.
+82 7 24	Varita mágica+Varitas mágicas
+82 129 94	Para sentirse toda una chica mágica. También#la pueden usar los niños. No te hará mayor de golpe.
+83 7 26	Gran sacudidor+Grandes sacudidores
+83 130 91	Para quitar el polvo al futón. Después de tantos#años al servicio de un gran mago, adquirió magia.
+84 7 28	Bastón aromático+Bastones aromáticos
+84 131 89	Su madera perfumada te relaja al lanzar hechizos.#De paso, ahuyenta a los mosquitos.
+85 7 26	Bastón de Caín+Bastones de Caín
+85 130 98	Lo hace a mano el señor Caín, de 90 años. Todo mago#sueña con uno. Ahora viene con número de serie.
+86 7 10	Garrote+Garrotes
+86 122 101	Hace poco descubrieron su gran poder mágico.#Aún sirve para dar golpes, claro.
+87 7 24	Vara de cristal+Varas de cristal
+87 129 94	Con el cristal astillado y todo, su magia supera#a la de casi cualquier vara. Qué gloria debió tener.
+88 7 26	Bastón espiritual+Bastones espirituales
+88 130 93	Los espíritus lo adoran y obra milagros. Ese#calorcito que te envuelve debe de ser obra suya.
+89 8 32	Vara de astrónomo+Varas de astrónomo
+89 133 98	Reúne la energía de estrellas que nacen y mueren.#En su gema se ve girar una nube de polvo.
+91 8 32	Bastón imperial+Bastones imperiales
+91 133 108	Del emperador del reino mágico del fuego, que jamás#sufrió una invasión. Un poder digno de un rey.
+92 8 26	Puerta del Cielo+Puerta del Cielo
+92 130 94	Se dice que es la llave de otro mundo. A juzgar#por la magia que desprende, mejor no abrirlo.
+93 8 34	Vara restaurada+Varas restauradas
+93 134 94	La vara de cristal con todo su poder original.#Su resplandor va más allá de lo bello. Es divino.
+94 8 24	Necronomicón+Necronomicón
+94 128 98	Se llama como el libro prohibido y rivaliza en poder#con el grimorio de los muertos. Todo mago lo ansía.
+95 8 26	Cataclismo+Cataclismo
+95 130 110	Vara de fusión milagrosa. Al alzarla tiembla#la tierra, crujen los árboles y huyen los perros.
+99 1 17	Arcos#(Equipo)
+100 5 3	Arco
+100 106 20	Arco sin identificar.
+101 7 22	Arco de madera+Arcos de madera
+101 126 89	Un clásico entre los arqueros, de madera flexible#del reino del bosque. Por algo hay que empezar.
+102 7 16	Arco largo+Arcos largos
+102 123 75	El siguiente paso para quien ya domina el arco.#Hace falta algo de fuerza para tensarlo.
+103 7 28	Arco de torneo+Arcos de torneo
+103 129 94	Lleva toda clase de ajustes de precisión. Demuestra#que dar en el blanco es más que disparar mucho.
+104 7 26	Arco de flores+Arcos de flores
+104 128 81	Parece salido de un cuento, pero es letal. Ya#se sabe que hasta las flores bonitas tienen espinas.
+105 7 28	Arco del vendaval+Arcos del vendaval
+105 129 93	Sus flechas llaman al viento y viajan con él.#Se dice que en cada una habita un espíritu del aire.
+106 7 24	Arco de Cupido+Arcos de Cupido
+106 127 112	Para conquistar su corazón. Si usas#una flecha común, lo atravesarás de verdad.
+107 7 20	Arco maestro+Arcos maestros
+107 125 99	Obra de una aldea de elfos arqueros. Cuesta#hacerse a él, pero luego no hay comparación.
+108 7 18	Arco de arpa+Arcos de arpa
+108 124 98	Tiene muchas cuerdas. Cada disparo deja#una hermosa nota melancólica que resuena sin fin.
+109 7 20	Partemanzanas+Partemanzanas
+109 123 105	Nadie recuerda qué tenían que ver las manzanas#con esta familia de arqueros. Manzana no incluida.
+110 8 19	Kaus Media+Kaus Media
+110 124 109	Solo se concede a quien ve el blanco como un punto.#Los demás ni siquiera pueden tensarlo.
+112 8 24	Ala de guiverno+Alas de guiverno
+112 127 105	Hecho con alas de dragón de una isla envuelta#en nubes. Aún tiene el poder de dominar el viento.
+113 8 26	Arco de luna+Arcos de luna
+113 128 91	Tan bello como la luna creciente. Las flechas cruzan#la noche en línea recta como estrellas fugaces.
+114 8 24	Arco del lamento+Arcos del lamento
+114 127 101	Parece madera. Por el gemido que emite al disparar,#hay quien cree que es hueso de una bestia enorme.
+115 8 26	Arco del abismo+Arcos del abismo
+115 128 98	Hallado en el confín llamado Fin de Todo. Quizá#deba su negrura a la desesperación que absorbió.
+116 8 32	Flecha mortal+Flecha mortal
+116 131 105	Arco supremo de fusión milagrosa. Sus flechas se#hacen luz y lo que tocan se deshace en partículas.
+120 1 19	Lanzas#(Equipo)
+121 5 5	Lanza
+121 99 22	Lanza sin identificar.
+122 7 26	Vara de tendedero+Varas de tendedero
+122 121 99	No vale cualquier palo largo. Esta vara tiene#la medida justa y muchos la compran para practicar.
+123 7 22	Lanza de hierro+Lanzas de hierro
+123 119 91	Lo mínimo para que te tomen en serio. Con algo#de práctica hasta bajarás caquis de los árboles.
+124 7 30	Lanza de práctica+Lanzas de práctica
+124 123 104	Hecha para aguantar el maltrato del entrenamiento.#¡A cargar sin miedo a equivocarse!
+125 7 25	Lanza de plata+Lanzas de plata
+125 120 99	Su ancha hoja mejora la estocada.#En su belleza se nota el esmero del artesano.
+126 7 30	Naginata magistral+Naginatas magistrales
+126 123 95	Forjada por un viejo maestro. Te endereza la#postura. Si la tratas mal, te sacude como un rayo.
+127 7 22	Enseña del alma+Enseña del alma
+127 119 100	Solo el primero en llegar al incendio puede alzarlo.#Corre el rumor de que ni siquiera es una lanza.
+128 7 34	Alabarda argéntea+Alabardas argénteas
+128 125 92	Estoca, corta y barre con todo.#Brilla como si jamás hubiera pasado por una batalla.
+129 7 24	Arpón ballenero+Arpones balleneros
+129 120 100	Para batirse a solas con G.T., la ballena más feroz#del mundo. Se desconoce si ganó el pescador.
+130 7 25	Tridente sagrado+Tridentes sagrados
+130 120 92	Bendecido por la diosa. Dicen que la cabeza#de su antiguo dueño también tenía tres puntas.
+131 8 20	Lesath+Lesath
+131 121 100	Lanza divina que abre la tierra, los montes#y hasta el mar. Ni hablemos de su pobre objetivo.
+133 8 24	Lanza serpentina+Lanzas serpentinas
+133 120 90	Hoja ondulada de un guerrero invicto.#En el asta se lee "Cuidado con el alcohol".
+134 8 30	Multumura+Multumura
+134 126 102	Lanza prohibida bajo incontables sellos. En la guerra#de dioses y demonios se vetó hasta el final.
+135 8 26	Lanza de Bacura+Lanzas de Bacura
+135 121 101	Hecha con fragmentos de un metal irrompible que, en#teoría, no podía tenerlos. Una niña lleva la espada.
+136 8 30	Lanza infernal+Lanzas infernales
+136 123 99	Arma de los caballeros de la muerte. Es capaz#de conducir al inframundo hasta a los dioses.
+137 8 30	Flores al viento+Flores al viento
+137 123 99	Lanza suprema de fusión milagrosa. Devastadora,#pero tan liviana que luchar con ella parece bailar.
+141 1 19	Guantes#(Equipo)
+142 5 5	Guantelete
+142 103 31	Guantelete sin identificar.
+143 7 28	Guante de cuero+Guantes de cuero
+143 126 97	Varias capas de cuero muy resistente.#Ideal para sacar ollas del fuego. Mejora con el uso.
+144 7 26	Guantelete robusto+Guanteletes robustos
+144 125 94	Resiste tanto que hasta la mano que lleva#dentro está a salvo. Todo un clásico.
+145 7 26	Guante de púas+Guantes de púas
+145 125 96	Las púas de metal dan más fuerza al golpe. Su#llamativo diseño también tiene sus fieles seguidores.
+146 7 24	Guante de poder+Guantes de poder
+146 124 101	Da fuerza, aunque no para alzar peñascos.#Lo pintaron de rojo para que pareciera más fuerte.
+147 7 32	Guante de plata+Guantes de plata
+147 128 101	Algo sagrado tendrá la plata. Un golpe#te hará llorar tres días y tres noches.
+148 7 26	Puño de gigante+Puños de gigante
+148 125 96	Golpea como un gigante. Hecho con huesos de los#últimos de su especie, extinta en el Valle del Viento.
+149 7 30	Guante del campeón+Guantes del campeón
+149 127 92	Lo usó un campeón invicto hasta su muerte. Hay#quien dice que ganaba precisamente por el guante.
+150 7 30	Guantelete blanco+Guanteletes blancos
+150 127 95	Su magia refuerza el brazo y aligera los movimientos.#Hasta puedes dar un delicado masaje de hombros.
+151 7 26	Puño destructor+Puños destructores
+151 125 109	El propulsor da golpes que superan los límites del#cuerpo. Lástima que se desentienda de esos límites.
+152 8 25	Fuerza+Fuerza
+152 124 94	Orgullo de un clan de maestros del combate cuerpo#a cuerpo. Todo por asestar el golpe perfecto.
+154 8 28	Matadragones+Matadragones
+154 126 104	Devastador contra dragones. Contra los demás pierde#eficacia, pero aún supera con creces a uno común.
+155 8 25	Puño de hombre+Puños de hombre
+155 124 100	Siglos de ansias por ser un hombre fuerte dieron#forma a este tosco guantelete. Aún arde de pasión.
+156 8 28	Dedo divino+Dedos divinos
+156 126 97	Lo veneraban en el centro de un templo oculto bajo#tierra. Pese a la profundidad, lo bañaba la luz.
+157 8 28	Dios y demonio+Dios y demonio
+157 126 101	Un dios y un demonio se aniquilaron. Solo quedaron#estos guanteletes. ¿Cuál sería el de cada uno?
+158 8 22	Legión espectral+Legión espectral
+158 123 86	Guantelete supremo de fusión milagrosa. Borra todo#rastro de fatiga. Quien lo lleva lucha como un asura.
+162 1 18	Garras#(Equipo)
+163 5 4	Garra
+163 97 21	Garra sin identificar.
+164 7 20	Garra de águila+Garras de águila
+164 116 99	Guante que imita las afiladas garras de un ave#de presa. ¡El mundo entero en un puño!
+165 7 22	Garra de hierro+Garras de hierro
+165 117 79	Garra afiladísima de hierro. Gracias a sus piezas#pequeñas y ligeras, pesa menos de lo que parece.
+166 7 26	Garra desgarradora+Garras desgarradoras
+166 118 107	Afilada como una espada y hecha para rasgar.#Difícil de usar y de mantener, pero qué bien corta.
+167 7 26	Garra mecánica+Garras mecánicas
+167 119 103	Imita la mano de un androide que sufría al herir.#Qué triste que su filo la haga tan buena arma.
+168 7 16	Garra de gato+Garras de gato
+168 114 94	Una fiera al acecho la inspiró. Las uñas ocultas#salen solo cuando hacen falta. Es hasta bonita.
+169 7 20	Garra hechizada+Garras hechizadas
+169 116 97	Tallada en una piedra mágica. Amplifica#la magia y abre un nuevo abanico de ataques.
+170 7 24	Garra anfibia+Garras anfibias
+170 118 98	De una bestia legendaria tan veloz en tierra como#en el agua. La roja es tan rara que vale el triple.
+171 7 41	Garra sacrílega+Garras sacrílegas
+171 129 92	Fue de un ogro. Al cortar el aire se oye un grito.#¿Será el de sus víctimas o el del propio ogro?
+172 7 30	Garra despierta+Garras despiertas
+172 121 79	Agudiza los sentidos y mejora tu técnica. También#despierta el sexto, ideal para encontrar cosas.
+173 8 22	Devoralmas+Devoralmas
+173 117 105	Devora el alma de sus víctimas. Aunque quizá#el alma que devore sea la de su dueño...
+175 8 34	Garra ígnea+Garras ígneas
+175 123 86	Del dragón que vive en el infierno. Aumenta#el ataque y, por algún misterio, todo lo demás.
+176 8 24	Garra del olvido+Garras del olvido
+176 118 93	Un clan de asesinos la creó con artes antiguas.#Borra hasta el recuerdo de lo que corta.
+177 8 34	Garra oscura+Garras oscuras
+177 123 90	De la mítica materia oscura. En su negrura#se oculta una oscuridad capaz de engullir estrellas.
+178 8 28	Garra del caído+Garras del caído
+178 120 104	Su poder condenó al ángel a la caída. En esta garra,#tristeza y desesperación claman venganza.
+179 8 32	Vida y muerte+Vida y muerte
+179 122 103	Garra suprema de fusión milagrosa. Corta y anula#cualquier cosa, hasta las cadenas del destino.
+183 1 22	Piezas#(Equipo)
+184 5 5	Pieza antigua
+184 95 27	Pieza antigua sin identificar.
+185 7 22	Brazo de boxeo+Brazos de boxeo
+185 115 98	Brazo de gólem hallado en unas ruinas. Al parecer#podía disparar el puño, pero ya no le funciona.
+186 7 22	Brazo martillo+Brazos martillo
+186 115 97	Brazo devastador con una bola de hierro por mano.#Que no, que no les dio pereza hacerle la mano.
+187 7 20	Lanzadiscos+Lanzadiscos
+187 114 106	Dispara discos de siete colores.#Quizá guarden datos del pasado. Nadie sabe leerlos.
+188 7 26	Lanzallamas+Lanzallamas
+188 117 107	Deja un mar de fuego. Útil para acampar,#aunque cuesta regularlo. ¡Ojo con la cena!
+189 7 26	Ametralladora+Ametralladoras
+189 117 93	Antes defendía las ruinas. Barre la zona con balas#de verdad y deja al intruso como un colador.
+190 7 21	Artefacto insólito+Artefactos insólitos
+190 114 99	Módulo de ataque con un aro extraño. Nadie sabe#bien cómo se usa. Parece parte de otra cosa...
+191 7 20	Brazo taladro+Brazos taladro
+191 114 106	Perforaba tan bien que arruinó la obra que debía#construir. Por algún motivo tiene muchos admiradores.
+192 7 26	Lanzachicles+Lanzachicles
+192 117 101	Dispara chicles de colores para los niños.#Un sueño que, a corta distancia, se vuelve pesadilla.
+193 7 28	Cañón de crisis+Cañones de crisis
+193 118 95	Comprime una energía enorme y la libera de golpe.#El calor basta para asar una batata en un segundo.
+194 8 26	Mesías+Mesías
+194 117 107	Arma secreta de asedios y cacerías de colosos. ¿De#verdad hay que destruir tanto para ser un salvador?
+196 8 30	Cañón gravitatorio+Cañones gravitatorios
+196 118 101	Controla la gravedad y dispara un proyectil#que dobla el espacio. Eso sí, pesa una barbaridad.
+197 8 22	Artífice del caos+Artífice del caos
+197 114 96	Transforma la ira, la pena y otros sentimientos en#energía física. El hambre también aporta un poquito.
+198 8 30	Falange+Falange
+198 118 104	Cañón rotativo automático. Ve al enemigo#antes que tú y no deja ángulos muertos.
+199 8 26	Pandora+Pandora
+199 116 106	Caja que jamás debe abrirse. Convierte la materia#en munición y siembra el caos. ¿Quedará esperanza?
+200 8 26	Sin igual+Sin igual
+200 116 102	Arma final prohibida, hecha de piezas de diversas#ruinas. Al disparar solo quedará en pie su dueño.
+207 1 20	Ropa#(Equipo)
+208 5 5	Prenda
+208 100 22	Prenda sin identificar.
+209 7 15	Ropa de diario+Ropa de diario
+209 118 70	Si no tienes que arreglarte, con esto basta.#Gana personalidad con cada lavado.
+210 7 24	Traje deportivo+Trajes deportivos
+210 123 108	Ideal para hacer deporte. Muchos lo usan#en casa y hasta en la calle. Te acostumbras.
+211 7 27	Ropa resistente+Ropa resistente
+211 124 91	Tela gruesa y costuras cuidadas.#Ni tirando con las dos manos vas a romperla.
+212 7 35	Traje aventurero+Trajes aventureros
+212 128 103	Tela resistente y doble refuerzo en los codos,#que tanto se rozan. ¡A rodar por el suelo sin miedo!
+213 7 25	Camisa de seda+Camisas de seda
+213 123 97	Tan suave que muchos duermen con ella. Cuidado#al lavarla, que el hilo de seda es muy valioso.
+214 7 30	Suéter de combate+Suéteres de combate
+214 126 99	Hilos de metal y estilo para salir de paseo.#Eso sí, pesa y podría cargarte los hombros.
+215 7 24	Traje de marinera+Trajes de marinera
+215 123 91	Uniforme de un pueblo que se creía invencible.#Dicen que es para jóvenes. Póntelo sin miedo.
+216 7 28	Uniforme escolar+Uniformes escolares
+216 125 79	Un clásico de los chicos duros. En las fotos#solo tú parecerás de un manga serio.
+217 7 22	Chaleco de gloria+Chalecos de gloria
+217 122 103	Premio de un torneo de aventureros.#Ya no se celebra, pero todos piden el chaleco.
+218 8 28	Perfección+Perfección
+218 125 104	Camisa cortada con el patrón de oro. Inigualable#en libertad de movimiento, absorción y resistencia.
+220 8 28	Vestido gótico+Vestidos góticos
+220 125 98	Elegante y adorable, con falda incluida. Pésimo para#luchar y, aun así, muchos quieren verlo en acción.
+221 8 34	Traje de gala+Trajes de gala
+221 128 104	Para cuando hay que dar la talla. De un combate#impecable al baile más elegante, sé todo un caballero.
+222 8 22	Traje de panda+Trajes de panda
+222 122 104	Inspirado en una bestia sagrada de las montañas.#Su encanto es que nadie diría que protege tanto.
+223 8 26	Vestido de fénix+Vestidos de fénix
+223 124 94	Las plumas del fénix le dan su belleza.#Dicen que quien lo viste alcanza la felicidad eterna.
+224 8 33	Porte majestuoso+Porte majestuoso
+224 127 93	Prenda de fusión milagrosa. Tan fina#y protege tanto... ¡Y se puede lavar entera!
+228 1 18	Túnicas#(Equipo)
+229 5 4	Túnica
+229 98 21	Túnica sin identificar.
+230 7 18	Impermeable+Impermeables
+230 122 106	Capa de tela fina que repele el agua. Como apenas#deja pasar el viento, también conserva el calor.
+231 7 22	Túnica de tela+Túnicas de tela
+231 124 105	La favorita de magos, adivinos y otros intelectuales.#¿Te cuesta moverte? Te equivocaste de talla.
+232 7 22	Túnica gruesa+Túnicas gruesas
+232 124 97	De tela gruesa bien cosida. No pierde la forma#por más que la uses. Se puede lavar entera, claro.
+233 7 20	Abrigo acolchado+Abrigos acolchados
+233 123 99	Del nevado norte, relleno de lana de oveja de nieve.#Tan popular que en invierno casi no se consigue.
+234 7 26	Túnica de mago+Túnicas de mago
+234 125 105	Diseñada por el gremio de magos. Las mangas#y la cintura ajustadas facilitan el movimiento.
+235 7 18	Abrigo de piel+Abrigos de piel
+235 122 94	Lujo en el cuello y los puños. Entre los vecinos#y los aventureros, cada año sube más de precio.
+236 7 36	Túnica de bestia+Túnicas de bestia
+236 131 91	Con pelo de bestia sagrada. Suave, pero ante#el peligro se vuelve más dura que el hierro.
+237 7 22	Abrigo de Santa+Abrigos de Santa
+237 124 95	De rojo y blanco intenso. Lo llevaba un guerrero#legendario que dominó el continente en una noche.
+238 7 35	Hábito bendito+Hábitos benditos
+238 130 106	Manto de luz bendecido por la diosa.#Uno de los pocos está en el palacio de Occidente.
+239 8 24	Abrigo de Goetia+Abrigos de Goetia
+239 125 95	De un legendario maestro de la invocación. Algo#refuerza tu magia. ¿Será su voluntad, que perdura?
+241 8 22	Gabán del puerto+Gabanes del puerto
+241 124 93	Largo, sobrio y melancólico. Póntelo una noche#de niebla en el puerto y serás todo un galán.
+242 8 30	Túnica lunar+Túnicas lunares
+242 128 96	Tejida con seda de insectos que solo se recoge#en luna llena. Rebosa del extraño poder de la luna.
+243 8 18	Túnica de Eos+Túnicas de Eos
+243 122 105	Hecha del manto de plumas de una diosa.#Alza una barrera de luz ante cualquier calamidad.
+244 8 40	Abrigo de Fausto+Abrigos de Fausto
+244 137 106	Túnica oscura obtenida con magia prohibida.#Si no dominas su poder, la maldición te consumirá.
+245 8 29	Desfile espectral+Desfile espectral
+245 130 91	Túnica suprema de fusión milagrosa. Su fuerza#ayudará a forjar la leyenda de un nuevo mago.
+249 1 25	Petos#(Equipo)
+250 5 11	Coraza
+250 106 28	Coraza sin identificar.
+251 7 24	Coraza improvisada+Corazas improvisadas
+251 139 108	Capas de cuero atadas con cordones. Parece poca#cosa, pero detiene ataques sencillos sin problema.
+252 7 36	Coraza de madera+Corazas de madera
+252 145 96	Hecha a mano, práctica y fácil de poner. Cuando#está nueva, tiene un delicioso aroma a madera.
+253 7 34	Peto de tortuga+Petos de tortuga
+253 144 102	De caparazón de tortuga del Gran Desierto. Es tan#duro de trabajar que no hay dos petos iguales.
+254 7 32	Cota de malla+Cotas de malla
+254 143 109	Aros de hierro unidos entre sí. Más ligera que una#armadura de hierro. ¡Sobre la piel da pellizcos!
+255 7 36	Coraza de acero+Corazas de acero
+255 145 104	Fuerte y pesada para el combate real.#El artesano jura que le sirve a cualquiera.
+256 7 34	Peto de caparazón+Petos de caparazón
+256 144 101	Del insecto rey, mucho más duro que la tortuga.#Tan raro como los artesanos capaces de trabajarlo.
+257 7 30	Peto de anuncio+Petos de anuncio
+257 142 109	Placa de metal hallada en las ruinas. Se cuelga#del cuello y dice "¡Solo por... yenes!". Qué misterio.
+258 7 25	Cota de arcoíris+Cotas de arcoíris
+258 139 86	Según la luz y el ángulo, su mineral brilla en siete#colores. Dicen que resiste todo tipo de ataque.
+259 7 36	Coraza blanca+Corazas blancas
+259 145 104	Hallada en las ruinas. Blanca y lisa#como la leche, jamás se raya. Puro arte.
+260 8 30	Belenus+Belenus
+260 142 108	Atrapa la luz desde los tiempos del mito. Pasa un#dedo por encima y verás cómo la luz sigue tu trazo.
+262 8 30	Peto de valquiria+Petos de valquiria
+262 142 89	Lo llevó una mensajera de la diosa que bajó del#cielo. Su aura divina esconde una voluntad de hierro.
+263 8 28	Barrera puntual+Barreras puntuales
+263 141 109	Tecnología antigua. Un punto de luz se mueve solo#hasta donde va a caer el golpe y genera un escudo.
+264 8 38	Peto de quimera+Petos de quimera
+264 146 91	La bestia que invocaron aún vaga por aquí. Este#peto, hecho con su piel, es precioso como una gema.
+265 8 30	Peto del lamento+Petos del lamento
+265 142 104	Tras los Siete Días de Invasión, yacía en sangre.#El blasón del reino caído sigue teñido de rojo.
+266 8 30	Mil flores+Mil flores
+266 142 109	Coraza suprema de fusión milagrosa.#Su aura vital hace brotar flores a tu alrededor.
+270 1 18	Corazas#(Equipo)
+271 5 5	Armadura
+271 115 30	Armadura sin identificar.
+272 7 28	Armadura de cuero+Armaduras de cuero
+272 138 104	Un clásico de cuero fino. Sin él, cualquier#guerrero se arriesga a una herida grave.
+273 7 22	Armadura de hierro+Armaduras de hierro
+273 135 105	Su defensa compensa con creces el peso.#Llévala a diario y hasta te pondrás en forma.
+274 7 26	Armadura de gala+Armaduras de gala
+274 137 105	Para desfiles y ceremonias. Como armadura cumple#de sobra su cometido, aunque es algo vistosa.
+275 7 26	Arnés de caballero+Arneses de caballero
+275 137 96	De los admirados caballeros del reino.#Se nota el esmero del artesano en cada detalle.
+276 7 26	Armadura de plata+Armaduras de plata
+276 137 102	Vale como joya y aún más por el poder sagrado#de la plata. Dale brillo de vez en cuando.
+277 7 32	Arnés de armadillo+Arneses de armadillo
+277 140 85	Gran caparazón inspirado en la bestia que nace#con armadura. Hacerte bolita o no ya depende de ti.
+278 7 28	Armadura Chobham+Armaduras Chobham
+278 138 79	Su moderna combinación de materiales multiplica#la resistencia. La nueva generación de armaduras.
+279 7 28	Armadura antigua+Armaduras antiguas
+279 138 95	Por su forma la tomaron por parte de las ruinas.#Los finos dibujos grabados aumentan su defensa.
+280 7 22	Placa sagrada+Placas sagradas
+280 135 93	Venerada en el templo de unas ruinas subterráneas.#Una luz sagrada la hace brillar desde dentro.
+281 8 30	Guardiana+Guardiana
+281 139 106	Todos creían que solo existía en los cuentos.#Ponte a prueba. ¿Quién va a atravesarla?
+283 8 32	Arnés de leyenda+Arneses de leyenda
+283 140 91	La vestía uno de los guerreros llamados héroes.#Algunas llevan grabada la imagen de un ave sagrada.
+284 8 24	Traje de combate+Trajes de combate
+284 136 106	Varios gremios lo crearon para tomar mazmorras.#¡Con postal del gremio de diseñadores!
+285 8 32	Armadura de Iwato+Armaduras de Iwato
+285 140 105	Del mineral del santuario que sirvió de refugio#a una deidad. Resistencia con aval divino.
+286 8 32	Bishamón+Bishamón
+286 143 106	Armadura con rostro que controla al dueño.#Hoy duerme. El reino selló otras similares.
+287 8 34	Inexpugnable+Inexpugnable
+287 141 99	Armadura suprema de fusión milagrosa. Tan resistente#que ni el impacto de los ataques llega a su dueño.
+291 1 22	Brazaletes#(Equipo)
+292 5 8	Brazalete
+292 120 24	Brazalete sin identificar.
+293 7 30	Pulsera de madera+Pulseras de madera
+293 144 85	De madera dura. Su diseño discreto gusta#a los jóvenes. Lúcela sin presumir.
+294 7 26	Pulsera de hierro+Pulseras de hierro
+294 142 96	Hierro pulido hasta que brilla. Además de ir#a la moda, llevas el brazo bien protegido.
+295 7 30	Brazalete salvaje+Brazaletes salvajes
+295 144 99	Imponente e intimidante. Mira por dónde pisas,#que si te caes se te clavan las púas.
+296 7 36	Pulsera de dama+Pulseras de dama
+296 146 104	Las flores alegran a las aventureras.#Curioso, la flor es más fuerte que la pulsera.
+297 7 30	Pulsera increíble+Pulseras increíbles
+297 144 78	No se sabe por qué, pero con ella te sientes#más fuerte. Increíble el poder de la sugestión.
+298 7 24	Pulsera de fuerza+Pulseras de fuerza
+298 141 96	Por el peso parecía de entrenamiento.#En realidad es de un mineral más duro que el hierro.
+299 7 30	Pulsera de hada+Pulseras de hada
+299 144 100	Un hada trenzó con amor su cordón.#Hasta un corazón pequeño puede hacer milagros.
+300 7 28	Pulsera prodigiosa+Pulseras prodigiosas
+300 143 96	Libera ese 70 % de fuerza que los humanos no suelen#usar. ¿Será otra vez cosa de la sugestión?
+301 7 24	Pulsera solar+Pulseras solares
+301 141 103	De unas ruinas monumentales del desierto. Dicen#que guarda el poder que volvió desértica la región.
+302 8 30	Aureola de ángel+Aureolas de ángel
+302 144 104	La diosa la hizo para proteger a sus ángeles con#un inmenso poder. Hasta sin ropa, estarán a salvo.
+304 8 28	Pulsera real+Pulseras reales
+304 143 102	Trenzada con el pelo de arcoíris de la reina#de las hadas. Prueba de que su pueblo confía en ti.
+305 8 32	Fortuna+Fortuna
+305 145 99	Cambia el destino. Absorbe la fuerza#de su dueño para ser todavía más eficaz.
+306 8 32	Las tres diosas+Las tres diosas
+306 145 105	Tres diosas unieron sus poderes en una pulsera#triple. A juzgar por el estruendo, a veces discuten.
+307 8 32	Pulsera de Nevan+Pulseras de Nevan
+307 145 105	Solo una idea al forjarla. Luchar y vencer. Dicen que#el artesano murió sonriendo al poner fin a su obra.
+308 8 25	Cuatro estaciones+Cuatro estaciones
+308 141 93	Pulsera suprema de fusión milagrosa. Tanta defensa#en tan poco espacio inaugura una era de magia.
+312 1 20	Escudos#(Equipo)
+313 5 6	Escudo
+313 103 23	Escudo sin identificar.
+314 7 28	Escudo de madera+Escudos de madera
+314 130 79	Muy resistente y de precio accesible. Normal que sea#tan popular. Y la madera tiene esa calidez...
+315 7 28	Escudo corriente+Escudos corrientes
+315 130 94	Se ve por toda la ciudad. Así de fiable es.#Todo un clásico de ayer y hoy.
+316 7 22	Escudo grande+Escudos grandes
+316 127 93	Crece la protección y con ella, el peso. Si vas#a llevarlo, que un par de kilos no te echen atrás.
+317 7 22	Paellera+Paelleras
+317 127 83	Las paellas salen deliciosas y tan abundantes#que puedes invitar a toda la familia a casa.
+318 7 28	Escudo de paladín+Escudos de paladín
+318 130 106	Tan alto como una persona. Al llevarlo, todos#se vuelven a mirar. El sueño de cualquier guerrero.
+319 7 36	Escudo volcánico+Escudos volcánicos
+319 134 91	Hecho de escamas de salamandra volcánica.#Ligero, resistente al fuego y algo tibio al tacto.
+320 7 26	Escudo de perla+Escudos de perla
+320 129 108	La perla gigante contiene tanta magia de agua que#casi es una piedra mágica. Que el mar te proteja.
+321 7 24	Escudo de jade+Escudos de jade
+321 128 82	Acerca el oído al jade verde oscuro y oirás#el viento. Esa suave brisa vela por ti.
+322 7 30	Escudo rúnico+Escudos rúnicos
+322 132 95	Descubierto en lo hondo de unas ruinas. Si se acerca#un ataque, sus runas brillan y activan una defensa.
+323 8 25	Hevelius+Hevelius
+323 132 97	Forjado con un fragmento de estrella. Resiste#todos los elementos sin pertenecer a ninguno.
+325 8 26	Escudo de ámbar+Escudos de ámbar
+325 129 100	En el gran ámbar del centro quedó atrapado#un espíritu de tiempos remotos. Dicen que aún vive.
+326 8 34	Escudo de leyenda+Escudos de leyenda
+326 133 97	No hay leyenda en la que no aparezca.#Es curioso que nadie lo haya visto jamás en persona.
+327 8 34	Línea azul+Línea azul
+327 133 93	Escudo santo del caballero dorado. También#lo hay con franja roja. Dicen que gana el azul.
+328 8 28	Escudo de ogro+Escudos de ogro
+328 130 100	Encierra al ogro al que nadie pudo vencer.#A veces se escapa algo que parece puro rencor.
+329 8 20	Dominio absoluto+Dominio absoluto
+329 126 93	Escudo de fusión milagrosa. El rival se siente#impotente. Y no, no alude a esa otra zona.
+333 1 17	Gorros#(Equipo)
+334 5 3	Sombrero
+334 104 20	Sombrero sin identificar.
+335 7 18	Gorro de lana+Gorros de lana
+335 124 81	Un gorro común tejido en la ciudad. No te rías#de la lana, que amortigua los golpes en la cabeza.
+336 7 20	Sombrero de tela+Sombreros de tela
+336 125 105	Con un toque de estilo. Las capas de tela gruesa#cosidas entre sí aguantan hasta una lluvia ligera.
+337 7 18	Gorro abrigado+Gorros abrigados
+337 124 93	Tejido con hilo caro que retiene el calor.#La insignia que trae esta marca causa furor.
+338 7 20	Sombrero de Sam+Sombreros de Sam
+338 125 100	Sombrero vistoso de un hombre pájaro muy popular.#Algunas versiones hacen cosas al pulsar un botón.
+339 7 20	Gorro de escamas+Gorros de escamas
+339 125 87	Las escamas cosidas por fuera son duras y ligeras.#¿De qué animal serán? Es secreto, no nos lo dicen.
+340 7 22	Sombrero pirata+Sombreros piratas
+340 126 110	Negro y elegante. Aunque la calavera asusta, en la#ciudad adoran a los piratas y tiene mucho éxito.
+341 7 24	Sombrero mágico+Sombreros mágicos
+341 127 108	Enorme sombrero de un célebre adivino. Lanza#destellos misteriosos cuando te ataca un enemigo.
+342 7 20	Gorro de Santa+Gorros de Santa
+342 125 90	Festivo gorro rojo y blanco. Lo usaba un guerrero#legendario que dominaba a las fieras de los cielos.
+343 7 20	Gorro alado+Gorros alados
+343 125 91	Gorro sagrado del guerrero que descendió del cielo.#Por muchas plumas que veas, no te hará volar.
+344 8 17	Ishtoril+Ishtoril
+344 123 109	Su extraña silueta aparece en las ruinas. Su poder#es igual de misterioso y parece crecer cada día.
+346 8 22	Capucha de gato+Capuchas de gato
+346 126 95	Hallada en las ruinas, con orejas felinas.#Su técnica es tan única que imitarla no sirve.
+347 8 24	Sombrero con moño+Sombreros con moño
+347 127 104	Extraño adorno que recuerda a un casco. Protege#bien, aunque su forma provoca más de una carcajada.
+348 8 32	Corona celestial+Coronas celestiales
+348 131 106	Símbolo del poder del Emperador Celeste.#Desprende una energía intensa y llena de bondad.
+349 8 32	Capucha sombría+Capuchas sombrías
+349 131 99	Oculta la cara del asesino. Dicen que ese negro tan#intenso sirve para disimular las manchas de sangre.
+350 8 34	Inocencia+Inocencia
+350 132 102	Gorro supremo de fusión milagrosa. Tan pequeño y#tan lleno de sueños y esperanzas que te da fuerzas.
+354 1 18	Cascos#(Equipo)
+355 5 4	Casco
+355 112 23	Casco sin identificar.
+356 7 24	Casco de madera+Cascos de madera
+356 133 102	Ligero y seguro. Los tallistas lo venden al costo#a los novatos. La mitad del casco es pura bondad.
+357 7 30	Casco de guerrero+Cascos de guerrero
+357 136 102	Hierro tosco pero fiable. No te muevas#de golpe o el peso te torcerá el cuello.
+358 7 24	Casco de desfile+Cascos de desfile
+358 133 105	Para ceremonias y desfiles. Pese a ser ligero,#protege bastante. Eso sí, llama mucho la atención.
+359 7 28	Yelmo de caballero+Yelmos de caballero
+359 135 101	De hierro forjado, muy superior al común.#Hasta por su defensa vale la pena desearlo.
+360 7 24	Yelmo de plata+Yelmos de plata
+360 133 94	Reluce como una joya. Parece una obra de arte,#pero todos lo reconocen por su protección sagrada.
+361 7 20	Casco de hueso+Cascos de hueso
+361 131 108	Cráneo entero de un dragón cabezudo. Dicen que lo#usan entero porque es demasiado duro para cortarlo.
+362 7 20	Casco integral+Cascos integrales
+362 131 111	Cubre toda la cara. Cuesta ver por dónde vas,#pero si chocas con una pared el casco te protege.
+363 7 26	Casco antiguo+Cascos antiguos
+363 134 100	De unas ruinas subterráneas. Dicen que su increíble#resistencia se debe al poder de los antiguos.
+364 7 34	Yelmo de paladín+Yelmos de paladín
+364 138 102	Estaba en una estatua de paladín bajo tierra.#De ser otra, tendría otro nombre.
+365 8 19	Areus+Areus
+365 133 107	Hasta hace poco su brillo dorado era puro#cuento. Así nos ciega tenerlo cerca.
+367 8 30	Casco de leyenda+Cascos de leyenda
+367 136 100	Lo usaba un héroe. Es todo lo que se sabe de él,#pero suponemos que debe de ser extraordinario.
+368 8 36	La fortaleza+La fortaleza
+368 139 103	Yelmo extranjero que sobrevivió a mil batallas.#Sus extraños ritos albergan al dios de la guerra.
+369 8 24	Yelmo dorado+Yelmos dorados
+369 133 108	El caballero dorado subió solo a la torre.#Lo ayudó a bajar la sacerdotisa que salvó.
+370 8 24	Asura+Asura
+370 133 103	Aviva la agresividad latente. Hay una cara tallada#a cada lado. Cuando no miras, cambian de expresión.
+371 8 28	Reino ideal+Reino ideal
+371 135 97	Casco supremo de fusión milagrosa.#Su porte es digno de quien reina sobre todos.
+377 1 19	Amuleto#(Equipo)
+378 5 5	Amuleto
+378 93 22	Amuleto sin identificar.
+379 7 30	Amuleto de viaje+Amuletos de viaje
+379 120 102	Artesanía de una aldea. El rumor de que traía#suerte lo convirtió en amuleto y reavivó el pueblo.
+380 7 30	Amuleto clásico+Amuletos clásicos
+380 120 107	Dicen que es lo primero que hay que darle a quien#sale de viaje. Adiós al miedo a los imprevistos.
+381 7 28	Amuleto popular+Amuletos populares
+381 119 106	Pequeño y bonito, les encanta a muchas mujeres.#En cierta época los hombres lo regalan.
+382 7 30	Amuleto misterioso+Amuletos misteriosos
+382 120 110	Pese a su aire siniestro, te protege del mal.#Y lo más raro es que hasta acaba por gustarte.
+383 7 22	Amuleto de arena+Amuletos de arena
+383 116 94	Contiene arena purificada y el poder de la tierra.#Un gran aliado para sanear hasta el suelo maldito.
+384 7 28	Amuleto volcánico+Amuletos volcánicos
+384 119 107	Roca forjada en el calor eterno. Sus llamas#traen la bendición del espíritu del fuego.
+385 7 24	Amuleto de tortuga+Amuletos de tortuga
+385 117 107	Caparazón de la guardiana de las aguas.#Su poder también se invoca para pedir lluvia.
+386 7 22	Amuleto de ave+Amuletos de ave
+386 116 98	Hecho con plumas de aves migratorias que atraviesan#fuertes turbulencias. Enseña a leer el viento.
+387 7 28	Amuleto milagroso+Amuletos milagrosos
+387 119 100	Su piedra mágica lechosa desprende un aura#de bendición. Conseguir uno ya es un milagro.
+388 8 22	Amuleto de maná+Amuletos de maná
+388 116 105	Te protege con la fuerza vital del planeta.#Mejor no lo dejes caer, por el bien del planeta.
+390 8 22	Amuleto de amor+Amuletos de amor
+390 116 104	Prometía cumplir deseos de amor. De tanto recibir#ruegos casi obsesivos, acabó cargado de poder.
+391 8 28	Amuleto ancestral+Amuletos ancestrales
+391 119 109	Magia y ciencia antiguas. Si te zumban los oídos#al acercarse el peligro, es que se alzó su barrera.
+392 8 28	Amuleto de triunfo+Amuletos de triunfo
+392 119 101	Reliquia de gran tradición en las contiendas. Quedan#tan pocos que hasta se libraron guerras por ellos.
+393 8 28	Talismán oscuro+Talismanes oscuros
+393 119 102	Fruto de muchos sacrificios al dios oscuro. Su aura#negra eleva la magia a costa de tu vitalidad.
+394 8 20	El universo+El universo
+394 115 108	Amuleto supremo de fusión milagrosa. Dentro hay un#papel que explica cómo funciona el mundo. Es ilegible.
+398 1 22	Collares#(Equipo)
+399 5 8	Collar
+399 108 25	Collar sin identificar.
+400 7 36	Collar de semillas+Collares de semillas
+400 135 88	De frutos recogidos en la montaña.#Al secarse, hacen un alegre ruidito al chocar.
+401 7 30	Collar de conchas+Collares de conchas
+401 132 98	De moluscos que se aferran a las rocas en las#fuertes corrientes. Simboliza la firmeza ante todo.
+402 7 32	Collar magnético+Collares magnéticos
+402 133 98	Piedra imantada caída del cielo. Activa la circulación#y se pega al hierro. Tranquilo, a tirones sale.
+403 7 30	Collar de magia+Collares de magia
+403 132 101	Luce una piedra mágica tan imponente#que siempre esperas que pase algo extraño.
+404 7 32	Dije de amatista+Dijes de amatista
+404 133 107	Energía que se volvió gema en vez de disiparse#en el aire. Si no se escapa, tampoco fluye...
+405 7 24	Dije rúnico+Dijes rúnicos
+405 129 96	Yacía en el centro de un círculo mágico bajo tierra.#Se ignora el rito, pero se siente su poder.
+406 7 32	Magatama sagrado+Magatamas sagrados
+406 133 93	El ave tan grande como una montaña, reina#de las bestias sagradas, toma esta forma al morir.
+408 7 34	Gotas de fruta+Gotas de fruta
+408 134 83	Gemas de espíritus de vivos colores. Si te las#comes por error, se alborotarán en tu panza.
+409 7 34	Collar del mal+Collares del mal
+409 134 96	Del anillo de un dios maligno. Su aura siniestra#envuelve a quien lo usa y a todo lo que lo rodea.
+410 8 32	Eterno retorno+Eterno retorno
+410 133 109	Collar supremo de fusión milagrosa. Su poder mana en#espirales y lo hace vibrar como un corazón que late.
+414 1 18	Capas#(Equipo)
+415 5 4	Capa
+415 104 21	Capa sin identificar.
+416 7 22	Capa de tela+Capas de tela
+416 124 74	Un paño con un cordón. Con eso basta para empezar.#También se usa mucho para jugar a los héroes.
+417 7 36	Capa de aventurero+Capas de aventurero
+417 131 97	Si quieres una capa de verdad, busca el sello del#gremio. Impermeable y, lo mejor, casi no se arruga.
+418 7 18	Capa de veterano+Capas de veterano
+418 122 102	La llevaron guerreros que sobrevivieron a combates#feroces. Hecha jirones, por fin vale algo.
+419 7 32	Capa de hiedra+Capas de hiedra
+419 129 99	Un estampado rarísimo de plantas trepadoras.#Cuanto más lo miras, más familiar te parece.
+420 7 26	Capa de druida+Capas de druida
+420 126 92	Se abre en cuatro tiras a media altura. Floja#contra la lluvia y el viento, infalible en batalla.
+421 7 28	Capa de cruzada+Capas de cruzada
+421 127 108	Reservada para la guerra final. Luz y oscuridad se#unen para detener ataques desde todos los ángulos.
+422 7 28	Capa imperial+Capas imperiales
+422 127 97	Una placa mágica autónoma en su interior reacciona a#los ataques físicos y mágicos de cualquier dirección.
+424 7 30	Capa de gran pesca+Capas de gran pesca
+424 128 103	Era una bandera para celebrar la buena pesca.#El júbilo de los pescadores te da ánimo y empuje.
+425 7 34	Ala de dracozombi+Alas de dracozombi
+425 130 100	Capa de ala de dragón. Lo revivieron a medias con#magia prohibida y aun así arrasó los países vecinos.
+426 8 28	Inmensidad+Inmensidad
+426 127 100	Capa suprema de fusión milagrosa. Parece sencilla,#pero entreteje artes antiguas y prohibidas.
+430 1 20	Bufanda#(Equipo)
+431 5 7	Bufanda
+431 106 24	Bufanda sin identificar.
+432 7 24	Bufanda usada+Bufandas usadas
+432 127 101	Se nota por los remiendos que alguien#la cuidó mucho. Está bien lavada, eso sí.
+433 7 34	Bufanda tejida+Bufandas tejidas
+433 132 101	La tejieron a mano y con mucho cariño, punto por#punto. Los corazoncitos dan un poco de vergüenza.
+434 7 30	Bufanda de piel+Bufandas de piel
+434 130 69	Suave lana de oveja veloz de montaña. Son#tan difíciles de atrapar que cada año hay heridos.
+435 7 28	Bufanda de cuadros+Bufandas de cuadros
+435 129 102	Abriga con solo verla. Cada cual la teje a su#manera, pero las de la abuela Anne causan furor.
+436 7 33	Bufanda del gremio+Bufandas del gremio
+436 132 88	El mismo gremio se ocupa de toda la fabricación. El#emblema garantiza la calidad y de paso da publicidad.
+437 7 35	Bufanda sagrada+Bufandas sagradas
+437 133 92	Del pelo de una bestia sagrada. Se rumorea que en#realidad es la bestia entera. Sí que parece viva.
+438 7 28	Corazón de Diana+Corazón de Diana
+438 129 105	La tejió una diosa algo torpe. Hay errores,#pero cuánto empeño. Todo el amor del cielo para ti.
+440 7 28	Crin de dragón+Crines de dragón
+440 129 90	Del gran dragón sagrado que vela por el mundo#desde el cielo. Al ponértela, te llenas de valor.
+441 7 32	Bufanda de Sariel+Bufandas de Sariel
+441 131 98	Refleja la oscuridad de tu corazón. Si notas#que se alarga, cuidado. Tu perdición está cerca.
+442 8 30	Espíritu de lucha+Espíritu de lucha
+442 130 102	Bufanda suprema de fusión milagrosa. Su ardiente#mensaje despierta unas ganas incontenibles de luchar.
+446 1 18	Calzado#(Equipo)
+447 5 5	Botas
+447 113 30	Botas sin identificar.
+448 7 29	Sandalias holgadas+Sandalias holgadas
+448 135 87	Para darse una vueltecita sin pretensiones por el#barrio. También van de maravilla en días de calor.
+449 7 27	Botas de cuero+Botas de cuero
+449 134 91	Cuero grueso muy cómodo. Podrás correr horas#sin cansarte, aunque a la misma velocidad.
+450 7 21	Botas reforzadas+Botas reforzadas
+450 131 97	Con placas metálicas cosidas por dentro. Protegen#tus preciados pies de los peligros de la aventura.
+451 7 27	Zapatos de sirena+Zapatos de sirena
+451 134 97	Tengan pies o no las sirenas, sus zapatos#aguantan el agua. Bueno, la de lluvia al menos.
+452 7 25	Botas de combate+Botas de combate
+452 133 94	Cubiertas de metal. Arman un escándalo al andar,#pero por fin puedes dejar de temer los pisotones.
+453 7 29	Botas con alza+Botas con alza
+453 135 104	Creadas para parecer más alto a cualquier precio.#Curiosamente, también son cómodas y resistentes.
+454 8 25	Correcaminos+Correcaminos
+454 133 99	Se ajustan como una segunda piel a cualquier pie.#Los zapateros darían lo que fuera por saber cómo.
+456 7 19	Botas a reacción+Botas a reacción
+456 130 106	Aceleradores de una civilización antigua. Si tu cuerpo#no les sigue el ritmo, darás de cara contra el muro.
+457 8 25	Botas cohete+Botas cohete
+457 133 100	En busca de más velocidad, la humanidad llegó a un#terreno prohibido. Pase lo que pase, sin rencores.
+458 7 25	Zapatos de plumas+Zapatos de plumas
+458 133 104	Un viejo hechizo te dejaba caminar en el aire.#Agotada la magia, solo se mueven las plumas.
+459 7 25	Botas del Ártico+Botas del Ártico
+459 133 92	Sus clavos ocultos se aferran hasta al hielo.#Ideales para no patinar en el examen.
+461 8 25	Zuecos de hierro+Zuecos de hierro
+461 133 102	Los hicieron para fortalecer cuerpo y mente.#Pesan tanto que se duda que sean solo de hierro.
+462 8 29	Tacones de luz+Tacones de luz
+462 135 106	A una diosa se le cayeron del cielo. ¡Cuántos#pares habrá perdido! Se ven por todo el mundo.
+463 8 27	Paso libre+Paso libre
+463 134 87	Calzado supremo de fusión milagrosa. Hasta#en el peor viaje te devuelve el gusto por explorar.
+467 1 18	Anillos#(Equipo)
+468 5 4	Anillo
+468 74 21	Anillo sin identificar.
+469 7 24	Anillo roto+Anillos rotos
+469 101 86	Un anillo roto. Qué tristeza que haya acabado así.#¿Será que todavía sirve para algo?
+470 7 30	Anillo de ánimo+Anillos de ánimo
+470 98 106	Te llena de vigor y reduce el daño de los ataques#físicos. Con mala suerte, se rompe.
+471 7 28	Anillo antimagia+Anillos antimagia
+471 97 89	Su poder de repulsión reduce el daño de los#ataques mágicos. Con mala suerte, se rompe.
+472 7 24	Anillo purificador+Anillos purificadores
+472 95 88	Purifica tu cuerpo y elimina las alteraciones#de estado. Con mala suerte, se rompe.
+473 7 26	Anillo sanador+Anillos sanadores
+473 96 82	Activa durante un tiempo la curación natural#del cuerpo. Con mala suerte, se rompe.
+474 7 32	Anillo meditativo+Anillos meditativos
+474 99 77	Recupera tu energía mental durante#un tiempo. Con mala suerte, se rompe.
+475 7 28	Anillo de destreza+Anillos de destreza
+475 97 100	Te da más dominio de las habilidades y reduce#el gasto de PH. Con mala suerte, se rompe.
+476 7 26	Anillo de ladrón+Anillos de ladrón
+476 96 75	El poder del rey de los ladrones detecta y desactiva#trampas al instante. Con mala suerte, se rompe.
+477 7 26	Anillo misterioso+Anillos misteriosos
+477 96 80	Causa cosas buenas, malas y extrañas. Todo depende#de la suerte. Y si tienes mala suerte, se rompe.
+478 8 20	Anillo del alma+Anillos del alma
+478 102 92	En el momento crítico, la llama vital del anillo#se sacrifica por ti. Te salva la vida y se rompe.
+484 1 11	Tesoros#
+485 5 8	Tesoro
+485 103 34	Tesoro sin identificar.
+486 7 36	Estatua sin gracia+Estatuas sin gracia
+486 122 77	Le falta la cabeza y ni siquiera es de oro.#Con razón el mercado le da una acogida tan fría.
+487 7 32	Estatua venerable+Estatuas venerables
+487 120 85	Aparecen por todas partes. Antes la gente les#rezaba. Ahora las tratan como a cualquier estatua.
+488 7 32	Pedestal de oro+Pedestales de oro
+488 120 104	Una rareza que perdió valor desde que encontraron#montones de ellos en el fondo de una fuente.
+489 7 27	Balanza de oro+Balanzas de oro
+489 117 75	Es práctica y tiene gran valor como joya.#¿Por qué hacerla de oro? Eso no se pregunta.
+490 7 23	Dulce dorado+Dulces dorados
+490 116 98	Si quieres un favor, desliza uno de estos#discretamente. Una sonrisa cómplice ayuda bastante.
+491 7 24	Halcón de oro+Halcones de oro
+491 116 88	Lujosa estatua de un halcón batiendo las alas.#Por lo visto, tenerla no mejora ninguna habilidad.
+493 7 30	Rascaespaldas+Rascaespaldas
+493 119 104	Para rascarse y alcanzar cosas cercanas.#Algunos son mágicos. Este es una simple artesanía.
+494 7 20	Salvamanteles+Salvamanteles
+494 114 100	Funda a cuadros rellena de algodón, hecha a mano.#Ideal para apoyar guisos y gratinados bien calientes.
+495 7 26	Farol de mano+Faroles de mano
+495 117 74	Nació para alumbrar los caminos de noche. Quién sabe#cuándo se hizo imprescindible en la decoración.
+496 8 22	Gato de la suerte+Gatos de la suerte
+496 115 102	Nadie sabe si atrae dinero, pero hay quien#lo ha oído maullar en mitad de la noche.
+497 8 28	Cesta de pícnic+Cestas de pícnic
+497 118 91	Una cesta estupenda. ¿Qué tal un almuerzo al aire#libre? Hasta la comida de siempre sabe mejor.
+498 8 39	Reloj de estrellas+Relojes de estrellas
+498 124 98	Arena con forma de estrellitas. Muy romántico. Tal#vez por eso tarda algo distinto en caer cada vez.
+499 8 28	Jarrón abstracto+Jarrones abstractos
+499 118 98	Los dibujos son tan abstractos que parece que#los hizo el niño de la esquina. Nunca lo sabremos.
+500 8 28	Pecera reluciente+Peceras relucientes
+500 118 101	De cristal, para peces de colores. Al llenarla#de agua, la superficie brilla como las estrellas.
+501 8 38	Marco de plata+Marcos de plata
+501 123 105	Un marco muy especial. Lo malo es que acaba#llamando más la atención que la propia foto.
+502 8 24	Taza azul de té+Tazas azules de té
+502 116 103	Azul con líneas blancas, muy elegante.#No sorprende que la usen en el palacio real.
+503 8 26	Vela de calavera+Velas de calavera
+503 117 107	Algo siniestra. ¿La usarán en algún ritual?#Cuando la enciendes desprende un aroma delicioso.
+504 8 24	Candelero de plata+Candeleros de plata
+504 116 107	Los finos adornos delatan su calidad. Al reflejar#la llama de la vela, la plata brilla de color naranja.
+505 8 27	Reloj de bolsillo+Relojes de bolsillo
+505 118 109	De plata antigua. Que aún funcione da fe del buen#trabajo del relojero. Dale cuerda a menudo.
+506 8 22	Cuenco antiguo+Cuencos antiguos
+506 115 106	Se ve torcido y apagado, pero es una gran pieza.#No lo pongas debajo de una gotera.
+508 8 26	Flor de cristal+Flores de cristal
+508 117 96	Precioso adorno de vidrio. Tan delicado que parece#romperse con solo tocarlo. Trátalo con cariño.
+509 8 34	Gato caballero+Gatos caballeros
+509 121 97	Figura de un gato de mucho porte. Sus ojos de#piedras preciosas cambian de expresión según la luz.
+510 8 26	Oso de madera+Osos de madera
+510 117 97	Recuerdo típico del norte. Hay una versión atroz#con una persona en la boca en vez de un pez.
+511 8 26	Cerámica sedosa+Cerámicas sedosas
+511 115 86	Al acariciarla se nota algo que no tiene el vidrio.#Parece húmeda y se pega suavemente a los dedos.
+512 8 24	Daruma+Darumas
+512 116 88	Artesanía tradicional de un país lejano. Tiene un ojo#sin pintar. Complétalo cuando logres tu meta.
+513 8 20	Reloj de pie+Relojes de pie
+513 114 103	Viejo e imponente. Es tan grande que cuesta hacerle#sitio, pero sus campanadas llegan al corazón.
+514 8 30	Tanuki de barro+Tanukis de barro
+514 119 91	Figura de cerámica tan alta como tú. Tiene tanta#gracia que hasta adorna la entrada de tiendas.
+515 8 22	Vasija mellada+Vasijas melladas
+515 115 104	Vasija antigua con el borde roto. A pesar de eso#vale una fortuna. ¿O será precisamente por eso?
+516 8 26	Incensario onírico+Incensarios oníricos
+516 117 104	Si quemas incienso antes de dormir, tendrás sueños#de todo tipo. Los buenos son más escasos.
+517 8 37	Gafas de boticario+Gafas de boticario
+517 123 101	De un boticario genial que murió joven. No tienen#ningún poder y aun así su precio no deja de subir.
+518 8 38	Caleidoscopio+Caleidoscopios
+518 123 106	Por el tubo se ve el interior de un arcoíris.#Dicen que encierra gemas mágicas de mil colores.
+519 8 34	Castillo diminuto+Castillos diminutos
+519 121 99	Réplica de un bello castillo de Occidente. Hasta#tiene muebles. Los materiales son los del original.
+520 8 32	Figura de dragón+Figuras de dragón
+520 120 107	Su autor afirmó haber visto un dragón de verdad.#No sabemos si creerle. Hoy está desaparecido.
+522 8 30	Caña del maestro+Cañas del maestro
+522 115 70	Vieja pero bien cuidada. Un gran primer paso#para convertirte en un loco de la pesca.
+523 8 35	Gran Pesca RX+Gran Pesca RX
+523 120 103	El último modelo del gremio de pesca de la capital#imperial. Para peces diminutos y presas colosales.
+524 8 26	Caña del anciano+Cañas del anciano
+524 113 101	Un viejo maestro de la pesca la fabricó para uso#personal. Todo aficionado sueña con una.
+525 8 32	Caña de arrastre+Cañas de arrastre
+525 116 89	¿No te interesan los peces chicos?#Esta es la tuya. ¡Sal a pescar el mundo entero!
+526 8 26	Emblema de tierra+Emblemas de tierra
+526 113 89	Su piedra espiritual perdió todo su poder.#Antes dominaba la tierra. Ahora solo junta polvo.
+527 8 26	Emblema de fuego+Emblemas de fuego
+527 113 93	Su piedra espiritual perdió todo su poder.#Antes dominaba el fuego. Ahora apenas está tibia.
+528 8 26	Emblema de agua+Emblemas de agua
+528 113 105	Su piedra espiritual perdió todo su poder.#Antes dominaba el agua. Ahora apenas está fresca.
+529 8 24	Emblema de viento+Emblemas de viento
+529 112 100	Su piedra espiritual perdió todo su poder.#Del viento de antaño solo queda una ligera brisa.
+530 8 24	Emblema de comida+Emblemas de comida
+530 112 98	Su piedra espiritual perdió todo su poder.#De la comida de antaño solo queda un ligero olor.
+531 8 24	Emblema de dinero+Emblemas de dinero
+531 112 88	La piedra espiritual está agotada. Parece#que en otros tiempos atraía el dinero a montones.
+532 8 21	Gramófono antiguo+Gramófonos antiguos
+532 111 91	Es una antigüedad, pero todavía suena.#Salta a la vista cuánto lo cuidaron.
+533 8 30	Gramófono añejo+Gramófonos añejos
+533 115 99	En otros tiempos estuvo en cierta taberna.#Cuántas personas habrán escuchado su música...
+534 8 38	Gramófono del ayer+Gramófonos del ayer
+534 119 102	Qué lindo es escuchar música y recordar lo vivido.#Este gramófono está lleno de esos recuerdos.
+535 8 26	Rollo caligrafiado+Rollos caligrafiados
+535 113 103	Dicen que lo escrito es crucial, pero la caligrafía#es tan refinada que resulta ilegible. Impone, eso sí.
+539 1 13	Materiales#
+540 5 10	Material
+540 87 27	Material sin identificar.
+541 8 30	Carbón ritual+Carbones rituales
+541 110 100	Se usa en rituales y pociones de amor. Muy popular#entre las mujeres. Por cierto, no se come.
+542 7 26	Hongo expansivo+Hongos expansivos
+542 106 82	En agua crece diez veces, para deleite de los niños.#Parece comestible. No esperes mucho del sabor.
+543 8 21	Palillo de dientes+Palillos de dientes
+543 104 97	Delgado y tan resistente que hasta sirve#para coser. Cuidado con pincharte sin querer.
+544 8 20	Aleta de tiburón+Aletas de tiburón
+544 103 105	Un famoso manjar de lujo. Requiere tantos pasos#de preparación que así como está no se puede comer.
+545 7 24	Fluido de limo+Fluidos de limo
+545 105 106	¿Carne o fluido? Un aficionado no sabría decirlo.#Dicen que es fluido. Se cuajó un poco y tiembla.
+546 7 24	Hígado de limo+Hígados de limo
+546 105 95	Hasta un limo puede tener hígado si es lo bastante#grande. ¿Para qué le sirve? Nadie lo sabe.
+547 7 24	Piedra de limo+Piedras de limo
+547 106 97	Un limo se tragó una piedra y en vez de disolverla#la volvió limo. Al tacto se distingue por su dureza.
+548 8 22	Piedra de medusa+Piedras de medusa
+548 105 103	Tardó años en formarse dentro de una medusa.#Si miras bien, verás destellos eléctricos.
+549 7 18	Bola de pelo+Bolas de pelo
+549 102 93	Una bola formada por muchos pelos. Muy apreciada#por sus mil usos, desde aislar hasta encender fuego.
+550 7 18	Ala de murciélago+Alas de murciélago
+550 102 106	Una vez seca se usa hasta en remedios comunes.#Mucha gente no lo sabe. Quizá sea más feliz así.
+552 8 24	Caparazón duro+Caparazones duros
+552 106 105	Hasta el hierro envidia su dureza. Si conoces#el método, se trabaja bien y tiene infinidad de usos.
+553 8 16	Aceite rojo+Aceites rojos
+553 102 68	Parece sangre, pero es aceite. Arde tan mal#que apenas se usa fuera de las lámparas.
+554 8 10	Cola larga+Colas largas
+554 99 104	De rata gigante. Es elástica como la goma y también#muy resistente. Excelente material artesanal.
+555 8 29	Hielo perpetuo+Hielos perpetuos
+555 111 72	Cristal de frío puro que nunca se derrite. Tras unos#tres días a altas temperaturas se vuelve piedra.
+556 8 34	Escama ígnea+Escamas ígneas
+556 111 102	De una salamandra que vive en las llamas. No quema#al tacto, pero en el agua se va calentando.
+557 8 22	Lágrima espectral+Lágrimas espectrales
+557 104 101	Piedra en forma de lágrima que soltó un fantasma#sin cuerpo. Debió de dolerle. No hay otra explicación.
+558 8 22	Gran colmillo+Grandes colmillos
+558 105 67	De una bestia fuera de lo común. Cuántas presas#habrán contribuido a afilar semejante punta...
+559 8 29	Hierba pestilente+Hierbas pestilentes
+559 109 98	En ciertas condiciones apesta tanto que le dicen#"arruinatiendas". Al hervirla, pierde el olor.
+560 8 20	Semilla medicinal+Semillas medicinales
+560 103 107	Brota en una semana y, al cabo de un mes, ya#te cubrió la casa entera. Mejor cosecharla pronto.
+561 8 24	Corazón peludo+Corazones peludos
+561 106 106	No tiene pelo. Le dicen así porque su infusión#quita el miedo. Ideal antes de salir a escena.
+563 7 24	Espiral repelente+Espirales repelentes
+563 105 105	Atrae insectos hasta que le prendes fuego. Entonces#el humo los mata. Todo un dilema para los bichos.
+564 8 22	Piedra blanda+Piedras blandas
+564 104 102	Se estira y encoge como la goma. Dale un golpe#fuerte y se endurecerá como una auténtica piedra.
+565 8 16	Abanico de aleta+Abanicos de aleta
+565 102 103	Se puede usar tal cual, pero una aleta#que se pliega tan bien debe servir para algo más.
+566 8 32	Tintero+Tinteros
+566 110 98	La tinta es más oscura que la común. No se estropea#con los años y conserva su negro brillante.
+567 8 26	Brote carnívoro+Brotes carnívoros
+567 107 105	De una planta que come insectos. Por más tiempo#que pase no da señales de crecer, pero sigue vivo.
+568 8 25	Grano de café+Granos de café
+568 106 104	Maduró junto a otros frutos dentro de un monstruo.#Dicen que con él se hace el mejor café.
+569 8 17	Pedernal+Pedernales
+569 105 98	Piedra del elemento fuego. Salen tantas chispas#al golpearla que prender fuego es muy fácil.
+570 8 30	Calentador natural+Calentadores naturales
+570 108 98	La pizca de magia de fuego que libera sin cesar da#calor. Lleva uno en el equipaje si viajas al frío.
+571 7 18	Castaña espinosa+Castañas espinosas
+571 102 109	Protegida por un erizo durísimo. Un novato no podrá#quitarlo sin romperla. ¡No la toques sin guantes!
+572 8 20	Tornillo enorme+Tornillos enormes
+572 104 93	Un tornillo grandísimo que encontraron en lo más#hondo de las ruinas. No parece un metal corriente.
+574 7 38	Base antiparálisis+Bases antiparálisis
+574 113 108	Desinfectante concentrado. Solo un experto sabe#diluirlo. Con ese olor, mejor no abrirlo sin saber.
+575 8 27	Carga de pólvora+Cargas de pólvora
+575 110 96	De los fuegos de verano a las excavaciones,#tiene mil usos. Es delicada. Trátala con cuidado.
+576 8 24	Talismán rasgado+Talismanes rasgados
+576 106 101	Perdió eficacia al romperse, pero su valor académico#sigue intacto. Los estudiosos se mueren por tenerlo.
+577 8 36	Coraza de insecto+Corazas de insecto
+577 112 96	El duro caparazón del insecto rey se usa#en artículos diarios. Hasta en bruto sale carísimo.
+578 8 24	Cuerno de guiverno+Cuernos de guiverno
+578 106 102	Cuanto más difícil de conseguir, más caro.#Hay muchas falsificaciones, pero este es auténtico.
+579 8 22	Cuerno negro+Cuernos negros
+579 105 92	Del dragón negro. Dicen que si tu voluntad flaquea,#basta tocarlo para perderte. Bueno, "basta"...
+580 8 20	Cuerno dorado+Cuernos dorados
+580 104 98	Prueba de que el dragón dorado de las leyendas#existió de verdad. ¡El mundo se quedará atónito!
+581 8 26	Cristal de fuego+Cristales de fuego
+581 107 86	Perdió su poder, pero conserva un rojo precioso.#Sirve como material o para lucirlo en casa.
+582 8 28	Cristal de hielo+Cristales de hielo
+582 108 87	Perdió su poder, pero conserva un azul precioso.#Sirve como material o para lucirlo en casa.
+583 8 24	Cristal de viento+Cristales de viento
+583 106 88	Perdió su poder, pero conserva un verde precioso.#Sirve como material o para lucirlo en casa.
+584 8 28	Cristal de tierra+Cristales de tierra
+584 108 89	Perdió su poder, pero conserva un precioso tono#naranja. Sirve como material o para lucirlo en casa.
+585 8 30	Cristal de veneno+Cristales de veneno
+585 109 89	Perdió su poder, pero conserva un violeta precioso.#Sirve como material o para lucirlo en casa.
+586 8 36	Gema de parálisis+Gemas de parálisis
+586 113 89	Perdió su poder, pero conserva un amarillo precioso.#Sirve como material o para lucirlo en casa.
+587 8 26	Cristal de vacío+Cristales de vacío
+587 107 107	Perdió su poder, pero sigue siendo transparente.#Sirve como material o para lucirlo en casa.
+588 8 34	Cristal de sombra+Cristales de sombra
+588 111 107	Perdió su poder, pero conserva un negro precioso.#Sirve como material o para lucirlo en casa.
+589 8 28	Base medicinal+Bases medicinales
+589 108 105	Un líquido sin impurezas. Los boticarios dicen#que sin él ni hablar de preparar medicinas avanzadas.
+590 8 24	Piedra robusta+Piedras robustas
+590 106 86	De un monstruo más duro que el hierro. No la dejes#por ahí o la usarán para prensar encurtidos.
+593 1 7	Libros#
+594 5 4	Libro
+594 87 21	Libro sin identificar.
+595 7 14	86 ojos
+595 87 100	Montones de personajes, todos protagonistas.#Casi imposible saber quién es quién. ¡Todo un reto!
+596 8 14	Amo la cocina
+596 87 97	Tercera entrega del célebre cocinero.#Hoy se juega el pellejo cocinando hongos venenosos.
+597 8 15	Niños que saludan
+597 87 107	Manual de buenos modales. El capítulo sobre#regaños incluye un catálogo mundial de torturas.
+598 8 12	200 samuráis
+598 87 92	Doscientos guerreros van de acá para allá#para salvar una aldea. Una comedia rara y adictiva.
+599 8 17	Alquimia en 7 días
+599 87 87	Lecciones diarias para dominar la alquimia#en una semana. Primer tema, "Lo que no hay, no hay".
+600 8 19	Hermanas de viaje
+600 87 99	Crónica real de dos hermanas que recorren el mundo.#Una vez casi se las come un dragón.
+601 8 17	Las tres hermanas
+601 87 96	Tres hermanas con poderes se pasan la aventura#sin hacer nada. La secuela lleva años de retraso.
+602 8 12	Así te estafan
+602 87 107	Explica las estafas de moda. Al final hay un cupón#para pedir un colgante que garantiza tu seguridad.
+603 8 15	El fin del mundo
+603 87 93	Profecías sobre el fin que se avecina. ¿Quién será#el gran rey del terror? Un misterio lleva a otro.
+604 8 9	Lemegeton
+604 91 99	Copia del libro prohibido que invoca demonios.#Los magos de palacio custodian el original.
+605 8 18	Entre copas
+605 87 91	Licores del mundo. Cada número trae un vasito.#Solo 120 entregas para completar la colección.
+606 8 16	Diario de Pure
+606 87 105	Los inocentes sentimientos de una chica. Se rumorea#que lo escribió otra persona. Tan tierno que sonroja.
+607 8 10	Cuatro alas
+607 87 96	Cuatro héroes alados surcaban el cielo a voluntad.#Al principio eran tres. Luego se sumó uno.
+608 8 14	Un héroe solitario
+608 87 106	El héroe desaparece gritando en un volcán.#El relato incluye una selección de sus peores frases.
+609 8 17	Libro de aventuras
+609 87 108	Historia de cierto mundo. En algunos ejemplares,#el contenido se borró al sonar una extraña melodía.
+611 8 15	86 ojos II
+611 87 99	Vuelven los protagonistas de 86 ojos.#Ahora todos tienen pareja. El elenco sigue creciendo.
+612 8 12	¡Traigan dulces!
+612 87 102	Edición extra de El Azucarero. El popular tío#Luke nos presenta los 200 postres del momento.
+613 8 15	Pobre Jordan
+613 87 94	Amor agridulce. Inspirado en un rey de carne#y hueso que llegó al trono gracias a sus penas.
+614 8 15	Vistas de ensueño
+614 87 82	Rincones secretos a un paso de casa. Hasta hay#cuevas de bestias gigantes. ¡Ideal para aventureros!
+615 8 17	Voz de las bestias
+615 87 89	Testimonios del pueblo bestia sobre los excesos del#reino y el avance de las obras en tierras sagradas.
+616 8 12	Convivir con gatos
+616 87 101	Cómo llevarse bien con los gatos. El autor los ama.#Dicen que tiene las manos llenas de arañazos.
+617 8 14	Guía de uniformes
+617 87 66	De la biblioteca real al gremio de magos,#uniformes de todo el mundo. Una joya de colección.
+618 7 14	Alas de Elton
+618 87 102	Couteau viaja por el mundo a lomos de un dragón.#¿Qué será la piedra roja que encontró en las ruinas?
+619 7 16	Alas de Elton 2
+619 87 98	¡Vuelven Couteau y el dragón Elton! Pero le#arrancaron las alas a Elton. ¿Volará de nuevo?
+620 7 16	Alas de Elton 3
+620 87 115	Tercera aventura. La rival en el concurso de canto#de dragones es aquella chica. ¡Qué emoción!
+621 7 16	Alas de Elton 4
+621 87 101	Esta vez Couteau se propone dominar el baile#tradicional de los dragones voladores.
+622 7 17	Elton 5, extra
+622 87 101	Un día libre para Elton. En esta historia especial#el dragón de Couteau se pasa el día sin hacer nada.
+623 7 18	Elton 6, parte 1
+623 87 98	¡La aventura se acerca a su fin! ¿Resulta que Elton#no era un dragón? ¿Cómo se lo tomará Couteau?
+624 7 12	Elton 6, parte 2
+624 87 94	¿Tiene sentido el duelo final entre Couteau y Elton?#Una edición de lujo de 2000 páginas.
+625 7 10	Guía de Heartsease
+625 87 108	Revista local. Tiendas nuevas, mazmorras limpias#y un duelo de siete almuerzos sencillos.
+626 8 11	¿Eso se come?
+626 87 101	Edición de lujo de Amo la cocina.#Cien ingredientes nuevos que casi matan al chef.
+630 1 7	Tarjetas#
+631 5 4	Tarjeta
+631 93 82	Tarjeta de aventurero sin identificar.
+632 7 17	Tarjeta de Louie
+632 91 107	Tarjeta de platino de Louie. Para alguien muy#especial. El destino te tiene reservado un encuentro.
+633 7 18	Tarjeta de Charme
+633 91 98	Tarjeta de platino de Charme. Para alguien muy#especial. El destino te tiene reservado un encuentro.
+634 7 19	Tarjeta de Caillou
+634 91 99	Tarjeta de platino de Caillou. Para alguien muy#especial. El destino te tiene reservado un encuentro.
+635 7 18	Tarjeta de Tielle
+635 91 92	Tarjeta de platino de Tielle. Para alguien muy#especial. El destino te tiene reservado un encuentro.
+636 7 16	Tarjeta de Elan
+636 91 103	Tarjeta de platino de Elan. Para alguien muy especial.#El destino te tiene reservado un encuentro.
+637 7 16	Tarjeta de Nagi
+637 91 107	Tarjeta de platino de Nagi. Para alguien muy especial.#El destino te tiene reservado un encuentro.
+638 7 17	Tarjeta de Griff
+638 91 103	Tarjeta de platino de Griff. Para alguien muy#especial. El destino te tiene reservado un encuentro.
+639 7 16	Tarjeta de Arma
+639 91 112	Tarjeta de platino de Arma. Para alguien muy#especial. El destino te tiene reservado un encuentro.
+644 1 17	Comida#(Consumible)
+645 5 4	Comida
+645 89 29	Comida sin identificar.
+646 7 12	Manzana+Manzanas
+646 96 92	El toque agridulce de esta variedad va de maravilla#en tartas y mermeladas. O a mordiscos, claro.
+647 7 14	Naranja+Naranjas
+647 97 91	Exprimida da buen jugo, pero lo último#en la cocina es usarla en salsas para la carne.
+648 7 15	Cereza+Cerezas
+648 98 71	Muchos solo la han probado en tarta. Con ese tamaño#tan cómodo, ¿por qué no probarla al natural?
+649 7 13	Uva moscatel+Uvas moscatel
+649 96 90	Su dulce aroma la hace un regalo muy apreciado.#En la gelatina, un pequeño lujo que alegra el día.
+650 7 22	Sandía+Sandías
+650 101 104	Dulzor ligero y agua de sobra para el verano.#El tamaño te deja bien satisfecho. La sal, a gusto.
+651 7 12	Melón+Melones
+651 96 99	Lo primero en que pensamos al visitar a un enfermo#y también un clásico indiscutible de los postres.
+652 7 14	Durián+Durianes
+652 97 91	Rey de las frutas tropicales. Sabor de ángel y olor#de demonio. No querrás que te golpeen con uno.
+653 7 32	Pan de nuez+Panes de nuez
+653 109 81	Nueces crujientes y masa esponjosa. Su rival#es el pan de melón. En la panadería saltan chispas.
+655 7 20	Tostada con huevo+Tostadas con huevo
+655 100 64	La puso de moda un muchacho de las minas.#Los expertos la parten en dos para compartirla.
+656 8 17	Frutos secos+Frutos secos
+656 99 99	Para pasteles, guisos o picar con una copa.#Una selección muy práctica. ¡Cómete una bota llena!
+657 8 20	Tarta de manzana+Tartas de manzana
+657 100 105	Manzanas y mucha mantequilla. Receta de la abuela#Emmy, de 72 años. Muchos la llevan entera.
+658 8 20	Arroz con ternera+Arroces con ternera
+658 100 103	El jugo de la carne y la salsa agridulce bañan#cada grano. Un plato popular y sin ceremonia.
+659 8 28	Pollo asado+Pollos asados
+659 104 86	Hecho muy despacio en el horno. Para un día#de fiesta, ponle un lazo en cada pata.
+660 8 27	Baguette rellena+Baguettes rellenas
+660 104 92	Jamón curado en una salsa de mayonesa exquisita.#Un almuerzo que pide a gritos salir de paseo.
+661 8 13	Arroz con curry+Arroces con curry
+661 97 97	Carne y verduras a fuego lento con especias#secretas. Pica, pero la cuchara no se detiene.
+662 8 32	Tronco navideño+Troncos navideños
+662 108 74	Bizcocho enrollado y decorado con crema para que#parezca un leño. La estrella de cualquier fiesta.
+664 8 25	Arroz de camarón+Arroces de camarón
+664 102 94	Con camarones frescos y salsa blanca especial.#El queso dorado al horno despierta el apetito.
+665 8 24	Gran katsudon+Grandes katsudones
+665 102 104	Cerdo de corte grueso y doble fritura sobre arroz.#El huevo a medio cuajar lo acompaña de maravilla.
+666 8 20	Pizza mixta+Pizzas mixtas
+666 100 102	Fina, ligera y al horno de piedra. Para probar todos#los sabores, una tras otra, sin llenarte nunca.
+667 8 26	Arroz con mariscos+Arroces con mariscos
+667 103 92	Arroz de lujo con abundantes mariscos frescos.#Tan bien presentado que da pena comérselo.
+668 8 16	Langosta+Langostas
+668 107 86	Cuesta un poco comerla, pero viene repleta de carne#firme y deliciosa. Quién pudiera comerse una entera...
+669 8 40	Sushi de lujo+Sushis de lujo
+669 114 104	Dos requisitos para esta maravilla. Pescado escogido#y manos expertas. Al primer bocado llega la emoción.
+670 8 26	Filete de lomo+Filetes de lomo
+670 108 100	Un corte muy escaso de la mejor carne, servido#sin escatimar. Sentirás cómo te llena de fuerza.
+671 8 32	Olla de sumo+Ollas de sumo
+671 106 93	Dicen que lo que importa es la cantidad.#Su sabor es igual de grande. Solo verlo da alegría.
+673 8 13	Caramelo+Caramelos
+673 97 105	Popular caramelo de maracuyá. Dicen que en algunos#envoltorios hay premio. Nunca hemos visto uno.
+674 8 28	Barra de chocolate+Barras de chocolate
+674 104 89	Sencilla, con todo el sabor del cacao. Fúndela y#viértela en un molde para hacer tu propio chocolate.
+675 8 15	Taiyaki+Taiyakis
+675 97 97	Pez de masa relleno de pasta dulce hasta la cola.#Y tú, ¿empiezas por la cabeza o por la cola?
+676 8 24	Manzana de feria+Manzanas de feria
+676 102 102	Manzana agridulce con caramelo. Un clásico#en los puestos de desfiles y fiestas de la cosecha.
+677 8 20	Batata asada+Batatas asadas
+677 91 89	El asado realza su dulzor natural. Cuidado#con este postre, llena mucho más de lo que parece.
+678 8 17	Tarro de miel+Tarros de miel
+678 101 87	Un alimento digno de la realeza. Delicioso#tanto a cucharadas como untado en pan.
+679 8 20	Lata de duraznos+Latas de duraznos
+679 100 95	Duraznos en almíbar. Ricos por sí solos y fantásticos#para vestir de fiesta cualquier otro postre.
+680 8 20	Tarta de fresa+Tartas de fresa
+680 100 105	¡Qué alegría ver esa fresa encima! Y qué felicidad#encontrar muchas más entre las capas de bizcocho.
+681 8 28	Flan de mango+Flanes de mango
+681 104 106	Pulpa de una fruta tropical en un postre suave#y de dulzor intenso. Muy popular entre las chicas.
+682 8 27	Mont Blanc+Mont Blanc
+682 106 84	Crema de castaña y castañas en almíbar. Lleva tan#poca azúcar que hasta gusta a quien evita el dulce.
+684 8 24	Ultrahamburguesa+Ultrahamburguesas
+684 102 99	Del menú secreto de un local famoso. Su salsa#engancha. Es enorme. No te fuerces a acabarla.
+685 8 25	Menú infantil+Menús infantiles
+685 103 84	Una comida completa en miniatura. No la subestimes.#Ingredientes de primera y, claro, un juguete.
+689 1 22	Medicinas#(Consumible)
+690 5 8	Medicina
+690 84 25	Medicina sin identificar.
+691 7 25	Vitalmina+Vitalminas
+691 99 76	Tónico reconstituyente sin mayores efectos#secundarios. Aumenta los PV máximos.
+692 7 29	Vitalmina G+Vitalminas G
+692 101 94	Para quien se queda con ganas de más.#G de Gold, oro puro. Aumenta los PV máximos.
+693 7 31	Vitalmina FX+Vitalminas FX
+693 102 83	Una dosis especial para quien busca aún más efecto.#Novatos abstenerse. Aumenta los PV máximos.
+694 7 29	Vitalmina R+Vitalminas R
+694 101 99	La R es de Real. Solo la mejor Vitalmina merece#tal distinción. Aumenta los PV máximos.
+695 7 29	Vitalmina S+Vitalminas S
+695 101 95	La mítica Vitalmina Star. Hace poco apareció#una partida olvidada. Aumenta los PV máximos.
+696 7 29	Vitalmina L+Vitalminas L
+696 110 95	La L de Leyenda describe tanto su efecto#como su propia existencia. Aumenta los PV máximos.
+697 7 37	Última Vitalmina+Últimas Vitalminas
+697 110 100	Dicen que el cuerpo humano no admite un tónico#más potente. Aumenta los PV máximos.
+699 7 36	Poción de Idaten+Pociones de Idaten
+699 101 45	Aumenta temporalmente la velocidad de movimiento.#Un frasco recomendado para impacientes.
+700 7 36	Poción de Raijin+Pociones de Raijin
+700 101 52	Aumenta temporalmente el ataque físico.#Para quienes siempre quieren golpear más fuerte.
+701 8 33	Poción de Fujin+Pociones de Fujin
+701 99 48	Aumenta temporalmente la defensa física.#Para quienes no confían mucho en su protección.
+702 8 23	Elixir de Susanoo+Elixires de Susanoo
+702 95 98	Aumenta temporalmente todos los atributos. Para#cuando te dan ganas de desatarte por completo.
+708 1 21	Pisos#(Decoración)
+709 5 5	Piso
+709 83 55	Piso sin identificar.
+710 7 24	Piso de madera+Pisos de madera
+710 96 90	Cruje a cada paso,#pero para muchos ahí está el encanto.
+711 7 22	Piso de baldosas+Pisos de baldosas
+711 95 88	Es tan fácil de limpiar que causa#furor entre las amas de casa.
+712 7 24	Piso de adoquines+Pisos de adoquines
+712 96 57	Evoca los buenos tiempos de antaño. Le da#a la tienda un aire de negocio de toda la vida.
+713 7 24	Piso de ladrillos+Pisos de ladrillos
+713 96 74	Los ladrillos, cada uno de un tono apenas distinto,#forman un dibujo de lo más singular.
+714 7 24	Piso de ruinas+Pisos de ruinas
+714 96 91	Inspirado en los restos de una civilización#antigua. Tiene cierta solemnidad.
+715 7 34	Piso de tatami+Pisos de tatami
+715 101 100	Una vieja tradición de un pequeño país de Oriente.#¡Qué bien huele cuando te acuestas en él!
+716 7 20	Piso rojo+Pisos rojos
+716 94 60	Es muy común en los palacios de la realeza.#Por eso tiene un aire tan distinguido.
+717 7 32	Piso celestial+Pisos celestiales
+717 100 67	Ni se mueve cuando lo pisas ni emite un tenue#resplandor. Por si te lo preguntabas.
+718 7 22	Piso de hojas+Pisos de hojas
+718 95 69	Te hará sentir como si vivieras#en medio del bosque. Qué paz...
+719 8 28	Piso de tierra+Pisos de tierra
+719 98 83	Imita la tierra apisonada. No se nos ocurrió#cubrirte la tienda de tierra de verdad.
+720 8 40	Piso de parqué+Pisos de parqué
+720 107 85	Combina maderas de tonos y vetas distintos.#Barre a menudo o se acumulará polvo en las juntas.
+721 8 36	Adoquín pardo+Adoquines pardos
+721 103 69	Recuerda a un callejón algo descuidado,#pero tiene un color muy acogedor.
+722 8 26	Piso marino+Pisos marinos
+722 97 81	Con estos peces de ensueño a tus pies,#te sentirás uno más del cardumen.
+723 8 32	Piso a cuadros+Pisos a cuadros
+723 100 83	Ilumina toda la habitación.#Es muy popular entre las mujeres.
+724 8 32	Piso de secta+Pisos de secta
+724 100 92	Para quien se siente a gusto en sitios siniestros.#No pesa ninguna maldición sobre él. De veras.
+728 1 23	Paredes#(Decoración)
+729 5 9	Papel de pared
+729 83 78	Papel de pared sin identificar.
+730 7 27	Pared de estuco+Paredes de estuco
+730 97 104	Su acabado liso se debe a las muchas capas finas de#estuco. ¿El secreto de su éxito? Sus tonos suaves.
+731 7 23	Pared de madera+Paredes de madera
+731 95 77	La madera te envuelve en su calidez.#Ideal para darle un toque hogareño a tu tienda.
+732 7 34	Pared estrellada+Paredes estrelladas
+732 101 108	Un romántico cielo estrellado hasta en días#de lluvia. Las estrellas se colocaron al azar.
+733 7 34	Pared tropical+Paredes tropicales
+733 101 74	¿Trabajas tanto que no puedes viajar?#Con esta pared te sentirás de vacaciones.
+734 7 41	Pared de mortero+Paredes de mortero
+734 104 98	Varias capas de mortero sobre ladrillo. ¡La gracia#está en las partes que se dejaron sin cubrir!
+735 7 23	Pared de piedra+Paredes de piedra
+735 95 94	Algo oscura y muy tranquila. A veces te dará#la impresión de estar dentro de una mazmorra.
+736 7 33	Pared de imitación+Paredes de imitación
+736 100 80	Parece hecha de piedras de distintas formas#y tamaños apiladas. Tiene su encanto.
+737 7 32	Pared de 8 bits+Paredes de 8 bits
+737 100 107	Aunque la hagas volar con una bomba,#no encontrarás pasadizos ni cuartos secretos.
+738 7 40	Pared de secta+Paredes de secta
+738 104 108	Estés donde estés en la habitación, sentirás que te#miran los incontables ojos pintados en la pared.
+739 8 32	Pared de ruinas+Paredes de ruinas
+739 100 71	Es solo papel con un motivo de ruinas antiguas.#¡Ni se te ocurra ponerte a excavar!
+740 8 32	Pared marina+Paredes marinas
+740 100 62	Una misteriosa escena de peces en el mar.#Te sentirás en el fondo del océano.
+741 8 39	Pared bicolor+Paredes bicolores
+741 103 104	El blanco y el negro contrastan de maravilla. Parece#que al principio este diseño se usaba en fachadas.
+742 8 36	Pared oriental+Paredes orientales
+742 102 55	Sus finos motivos vienen de un gran país de Oriente.#Por cierto, dicen que sus princesas son hermanas.
+743 8 35	Pared de fiesta+Paredes de fiesta
+743 100 79	¿Hay algo que celebrar? ¡Pon este papel#en las paredes y festeja a lo grande!
+744 8 40	Pared a cuadros+Paredes a cuadros
+744 105 93	La combinación de celeste y blanco le da#un aire alegre y fresco a la habitación.
+748 1 9	Máquina#
+749 5 15	Máquina
+749 80 34	Máquina expendedora sin identificar.
+750 7 10	Máquina vieja
+750 80 99	Aún funciona de maravilla. Se le apagó#la refrigeración porque enfriaba todo lo que vendía.
+751 7 15	Máquina común
+751 80 96	Más espaciosa y silenciosa que el modelo anterior.#Ya no te desvelará por las noches.
+752 7 16	Máquina de lujo
+752 81 103	¡Aún más espacio! Hasta sortea premios, pero se#desactivó esa función porque siempre tocaban.
+756 1 21	Mesas#(Decoración)
+757 5 7	Mesa
+757 78 40	Mesa sin identificar.
+758 7 30	Mesa de madera+Mesas de madera
+758 94 102	De aspecto sencillo, pero firme y estable.#¿No es eso lo primero que se le pide a un mueble?
+759 7 36	Mesa legendaria+Mesas legendarias
+759 97 106	Sirve de baúl, de escritorio y de estante. Y por#si eso fuera poco... ¡puedes esconderte dentro!
+760 7 30	Pupitre escolar+Pupitres escolares
+760 94 93	Al barrer, júntalos en un rincón.#Son tan livianos que hasta un niño puede moverlos.
+761 7 30	Mesa de barril+Mesas de barril
+761 94 85	Una simple tabla sobre un barril. Como el barril#es usado, todavía huele un poco a licor.
+762 7 30	Mesa con mantel+Mesas con mantel
+762 94 97	El mantel blanco le da un aire de limpieza#y realza todo lo que pongas encima.
+763 7 26	Altar+Altares
+763 92 92	Un altar de aire sagrado, como los que se ven#en las iglesias. Dan ganas de celebrar una boda.
+764 7 32	Altar de secta+Altares de secta
+764 95 95	Un altar violeta de aire siniestro.#Dan ganas de ofrecer un sacrificio.
+765 7 28	Mesa ostentosa+Mesas ostentosas
+765 93 100	Siéntete como una princesa o la hija de un magnate.#¿Buen gusto o mal gusto? Eso va en cada quien.
+769 1 20	Tapetes#(Decoración)
+770 5 6	Alfombra
+770 86 36	Alfombra sin identificar.
+771 7 22	Alfombra roja+Alfombras rojas
+771 98 75	Un clásico de siempre que cambia de aspecto#según el piso con el que lo combines.
+772 7 26	Alfombra verde+Alfombras verdes
+772 100 94	El verde es suave a la vista y transmite calma.#Por eso gusta tanto. ¡Y es mullidísima!
+773 7 26	Alfombra de tigre+Alfombras de tigre
+773 100 90	¿Y si le das un toque feroz a la tienda? Como#las rayas son estampadas, puedes lavarla entera.
+774 7 22	Alfombra marina+Alfombras marinas
+774 95 79	Dicen que expresa la alegría de vivir junto al mar.#Ahora que lo dices, algo de arte sí tiene.
+775 7 34	Alfombra a cuadros+Alfombras a cuadros
+775 104 37	Una alfombra de cuadros en tonos bastante sobrios.
+776 7 26	Alfombra de gala+Alfombras de gala
+776 100 88	¡Dale un aire distinguido al local!#El ribete dorado acentúa la sensación de lujo.
+777 7 24	Alfombra adorable+Alfombras adorables
+777 99 94	Para fans de las cosas lindas. Si te gustan#los conejitos de nieve, se te escapará un "¡Aaaay!".
+778 7 34	Alfombra de secta+Alfombras de secta
+778 104 101	Le da un toque sobrio y rotundo al local. Desprende#un aura extraña, pero no te llevará volando.

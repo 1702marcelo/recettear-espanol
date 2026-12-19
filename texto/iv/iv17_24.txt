@@ -1,0 +1,36 @@
+@iv/iv17_24.ivt
+=1 14
++msg:4:13:...<KEY><W><C>
+=16 19
++msg:1:1:Hola.<KEY>
++msg:1:1:Lleva un buen rato mirando<BR>el cielo. ¿En qué piensa?<KEY><W><C>
+=37 23
++msg:4:13:Ay, qué vergüenza que me<BR>hayas visto así.<KEY><W><C>
+=61 2
++msg:4:13:La verdad... Desde<BR>jovencita, mi sueño ha<BR>sido volar.<KEY>
++msg:4:13:Siempre pensé "Ay,<BR>si tuviera alas como<BR>las hadas...".<KEY>
++msg:4:13:Toda la vida las he<BR>envidiado.<KEY>
++msg:4:13:¿Por qué será que los<BR>humanos no podemos volar?<KEY><W><C>
+=67 2
++msg:0:2:"Al no tener alas,<BR>los humanos vivieron<BR>en tierra, lado a lado.<KEY>
++msg:0:2:Y así crearon lazos<BR>entre sí...".<KEY><W><C>
+=72 2
++msg:0:2:...Solo repito algo<BR>que leí en un libro,<KEY>
++msg:0:2:pero al leerlo, sentí<BR>envidia de los humanos.<KEY><W><C>
+=76 2
++msg:1:1:O sea que se envidian<BR>unas a otras.<KEY><W><C>
+=79 2
++msg:4:13:Eso parece.<KEY>
+=62 1
++msg:4:13:Y tú, pequeña hada,<BR>¿conseguiste cumplir<BR>tu sueño?<KEY><W><C>
+=84 2
++msg:0:2:Ah...<KEY>
+=87 1
++msg:0:2:Sí, bueno...<KEY><W><C>
+=89 1
++msg:1:1:¿Qué pasa, Tear? Tienes<BR>la cara toda colorada.<KEY><W><C>
+=91 1
++msg:0:2:N-no es...<KEY><W><C>
+=79 2
++msg:4:13:Je, je.<KEY><W><C>
+=96 8

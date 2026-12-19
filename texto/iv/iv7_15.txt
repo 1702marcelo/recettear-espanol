@@ -1,0 +1,15 @@
+@iv/iv7_15.ivt
+=1 19
++msg:0:2:...<KEY><W><C>
+=21 1
++msg:1:1:...Se abrió.<KEY><W><C>
+=19 1
++msg:0:2:Pero... ¿por qué?<KEY><W><C>
+=25 3
++msg:1:1:No tengo idea, ¡pero<BR>qué suerte!<KEY>
++msg:1:1:¡Vamos a ver qué hay<BR>dentro!<KEY><W><C>
+=30 4
++msg:0:2:¡Ah! Espera un...<KEY><W><C>
+=35 15
++msg:0:2:Qué remedio...<KEY><W><C>
+=51 4

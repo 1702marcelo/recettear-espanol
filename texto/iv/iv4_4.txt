@@ -1,0 +1,115 @@
+@iv/iv4_4.ivt
+=1 19
++msg:2:0:Mmm...<KEY><W><C>
+=21 23
++msg:2:0:...¿Eh?<KEY><W><C>
+=45 12
++msg:1:1:Ah, ¿ya despertaste?<KEY><W><C>
+=58 26
++msg:2:0:¡Ah!<KEY><W><C>
+=85 2
++msg:1:1:¡N-no! No te muevas<BR>tan de golpe...<KEY><W><C>
+=88 4
++msg:2:0:...<KEY><W><C>
+=93 2
++msg:1:1:Soy Recette y esta<BR>es mi casa.<KEY><W><C>
+=3 1
++msg:2:0:...¿Eh?<KEY><W><C>
+=98 3
++msg:1:1:Este... ¿No te acuerdas?<KEY>
++msg:1:1:Te hablé en lo más<BR>profundo de la mazmorra...<KEY>
++msg:1:1:Nos atacaste de pronto y<BR>nos defendimos sin pensar,<KEY>
++msg:1:1:pero ya no vamos a hacerte<BR>ningún daño.<KEY><W><C>
+=94 1
++msg:1:1:...Aunque te lo diga,<BR>a lo mejor no me crees,<BR>¿verdad?<KEY><W><C>
+=107 3
++msg:2:0:...<KEY>
+=111 1
++msg:2:0:Oye... Ese remedio...<KEY><W><C>
+=113 10
++msg:1:1:...Ah, ¿esto?<KEY>
++msg:1:1:¡Es increíble lo rápido<BR>que cura! Me quedé<BR>con la boca abierta.<KEY><W><C>
+=125 6
++msg:2:0:Ese... es un remedio<BR>élfico.<KEY><W><C>
+=56 1
++msg:1:1:Sí, me lo contó Tear.<KEY>
++msg:1:1:Ah, Tear es el hada<BR>que venía conmigo...<KEY>
++msg:1:1:Las dos tenemos una tienda<BR>de objetos.<KEY>
+=136 1
++msg:1:1:Es un poco seca y tan<BR>terca que nunca da el<BR>brazo a torcer, pero...<KEY><W><C>
+=139 2
++msg:2:0:Ese remedio... vale<BR>muchísimo dinero.<KEY><W><C>
+=98 2
++msg:1:1:...Eso parece. Tear me<BR>dijo algo así.<KEY><W><C>
+=3 1
++msg:2:0:¿Por qué lo gastaste<BR>en mí?<KEY><W><C>
+=147 2
++msg:1:1:¿Que por qué...? Pues...<KEY>
++msg:1:1:En ese momento solo<BR>pensé "¡Justo lo que<BR>necesitaba!".<KEY>
+=94 1
++msg:1:1:Y si necesitas<BR>una razón... Supongo<BR>que porque quise.<KEY><W><C>
+=153 6
++msg:2:0:...Tielle.<KEY><W><C>
+=98 2
++msg:1:1:¿Eh?<KEY><W><C>
+=163 2
++msg:2:6:Me llamo... Tielle.<KEY><W><C>
+=56 1
++msg:1:1:Tielle...<KEY>
+=94 1
++msg:1:1:Mucho gusto, Tielle.<KEY><W><C>
+=170 2
++msg:2:6:¡Sí!<KEY><W><C>
+=173 4
++msg:1:1:...Por cierto,<KEY>
++msg:1:1:¿por qué estabas ahí<BR>solita, Tielle?<KEY><W><C>
+=179 3
++msg:2:6:Al principio iba con mi<BR>hermana mayor...<KEY>
++msg:2:6:Pero sin darme cuenta<BR>la perdí de vista...<BR>Y entonces...<KEY><W><C>
+=56 1
++msg:1:1:Ah, ya veo... Debiste<BR>de sentirte muy solita.<KEY><W><C>
+=3 1
++msg:2:6:Perdón por atacarlas así,<BR>sin más...<KEY><W><C>
+=93 2
++msg:1:1:¡No pasa nada, no<BR>pasa nada! Perdónanos<BR>a nosotras también.<KEY>
++msg:1:1:Quédate aquí a descansar<BR>hasta que estés bien<BR>del todo.<KEY><W><C>
+=163 2
++msg:2:6:Sí, gracias...<KEY><W><C>
+=195 6
++msg:1:1:...<KEY><W><C>
+=148 1
++msg:1:1:¿Estás enojada conmigo?<KEY><W><C>
+=204 11
++msg:0:2:No, no estoy enojada.<KEY><W><C>
+=216 2
++msg:0:2:Es cierto que si hubieras<BR>vendido el remedio<BR>en vez de usarlo,<KEY>
++msg:0:2:habrías podido saldar toda<BR>tu deuda de una vez...<KEY>
++msg:0:2:Creo que te lo dejé bien<BR>claro en ese momento.<KEY><W><C>
+=221 2
++msg:1:1:Sí...<KEY><W><C>
+=56 1
++msg:0:2:Y aun así, elegiste usarlo<BR>para salvarle la vida...<KEY>
+=226 1
++msg:0:2:Yo no tengo nada<BR>que reprocharte.<KEY><W><C>
+=229 2
++msg:1:1:Tear...<KEY><W><C>
+=56 1
++msg:0:2:Espero que se recupere<BR>pronto.<KEY><W><C>
+=234 3
++msg:1:1:¡Gracias... Tear!<KEY><W><C>
+=238 22
++msg:1:1:¡Ah! ¡Tengo que ir<BR>a cambiarle la toalla!<KEY><W><C>
+=261 2
++msg:0:2:Si vas tan deprisa,<BR>te vas a caer.<KEY><W><C>
+=234 2
++msg:1:1:¡No pasa nadaaa!<KEY><W><C>
+=267 7
++msg:1:1:¡¡Ayyy!!<KEY><W><C>
+=275 17
++msg:0:2:...Y eso que te acabo<BR>de avisar.<KEY><W><C>
+=293 2
++msg:0:2:De todos modos...<KEY>
++msg:0:2:Que apareciera un remedio<BR>élfico justo en ese<BR>momento...<KEY>
++msg:0:2:...La mazmorra viviente.<KEY>
++msg:0:2:Puede que, después<BR>de todo, sea algo más<BR>que una superstición...<KEY><W><C>
+=299 4

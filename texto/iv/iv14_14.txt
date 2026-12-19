@@ -1,0 +1,19 @@
+@iv/iv14_14.ivt
+=1 29
++msg:2:03:¡Eh!<KEY><W><C>
+=31 3
++msg:1:1:¡Hola, Louie!<KEY><W><C>
+=31 1
++msg:0:2:Qué raro verlo por<BR>la iglesia.<KEY><W><C>
+=37 2
++msg:2:03:Hasta yo tengo mis<BR>momentos de devoción.<KEY><W><C>
+=40 2
++msg:0:2:Qué sorpresa.<KEY><W><C>
++msg:1:1:¡Qué sorpresaaa!<KEY><W><C>
+=28 2
++msg:2:03:Por ahora recé para que me<BR>caiga algo de comer.<KEY><W><C>
+=47 16
++msg:0:2:...¿Para eso sirve<BR>también la iglesia?<KEY><W><C>
+=64 3
++msg:2:03:¿Eh? ¿Acaso no?<KEY><W><C>
+=68 8

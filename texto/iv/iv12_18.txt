@@ -1,0 +1,29 @@
+@iv/iv12_18.ivt
+=1 21
++msg:3:19:¡Priiiime!<KEY><W><C>
+=3 1
++msg:2:1:¡Tear!<KEY><W><C>
+=25 19
++msg:5:20:Ah... ¿Señorita?<KEY><W><C>
+=38 1
++msg:4:2:Lo logramos... Volvimos.<KEY><W><C>
+=47 2
++msg:2:1:¡Teeeear!<KEY><W><C>
+=50 2
++msg:4:2:...Gracias. Oí tu voz,<BR>¿sabes?<KEY><W><C>
+=53 2
++msg:2:1:Tear...<KEY><W><C>
+=56 2
++msg:5:20:¿Te preocupaste por mí,<BR>señorita?<KEY><W><C>
+=59 3
++msg:3:19:En absoluto. Estaba segura<BR>de que volverías.<KEY>
++msg:3:19:¡Desde luego, no me puse<BR>a lloriquear como Recette!<KEY><W><C>
+=64 3
++msg:5:20:Ah, ¿sí...?<KEY><W><C>
+=68 15
++msg:3:19:¿Q-qué insinúas?<KEY><W><C>
+=84 3
++msg:2:1:Pero cuando llegamos aquí,<BR>Alouette estaba...<KEY><W><C>
+=88 23
++msg:3:19:¡¿D-de qué estás<BR>hablando?!<KEY><W><C>
+=112 10

@@ -1,0 +1,15 @@
+@iv/iv1_14.ivt
+=1 5
+=11 1
++msg:2:11:A esta ciudad vienen<BR>muchos aventureros<BR>por las mazmorras.<KEY>
++msg:2:11:Y cada vez hay más<BR>comerciantes que les<BR>venden sus productos.<KEY>
++msg:2:11:Diría que en los últimos<BR>años la ciudad ha cobrado<BR>mucha vida.<KEY>
++msg:2:11:Aquí, en el barrio<BR>del gremio, se concentra<BR>un poco de todo.<KEY>
++msg:2:11:La plaza, donde la gente<BR>de la ciudad se toma<BR>un respiro.<KEY>
++msg:2:11:La taberna, donde se<BR>reúnen los aventureros...<BR>Yo también voy mucho.<KEY>
++msg:2:11:La iglesia, para los<BR>devotos. El mercado, para<BR>comida y cosas de casa.<KEY>
++msg:2:11:Y el Gremio de<BR>Aventureros, que<BR>administra las mazmorras.<KEY>
++msg:2:11:Ten en cuenta que algunos<BR>sitios tienen horarios<BR>limitados.<KEY>
++msg:2:11:La taberna, por ejemplo,<BR>solo abre al atardecer<BR>y de noche.<KEY>
++msg:2:11:¡Pero el Gremio de<BR>Mercaderes está abierto<BR>a todas horas!<KEY><W><C>
+=43 1

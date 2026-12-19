@@ -1,0 +1,28 @@
+@iv/iv17_34.ivt
+=1 21
++msg:1:1:Qué animado está esto,<BR>¿no?<KEY><W><C>
+=21 1
++msg:0:2:Ahora que lo dices...<BR>Creo que hoy hay un<BR>concurso de cata.<KEY><W><C>
+=25 1
++msg:1:1:¿Ah, sí?<KEY><W><C>
+=27 3
++msg:1:1:Si se trata de beber,<BR>seguro que Charme...<KEY><W><C>
+=31 10
++msg:2:4:No tuve la menor<BR>oportunidad...<KEY><W><C>
+=42 2
++msg:1:1:No puede ser... ¿Hay<BR>alguien mejor que usted,<BR>Charme?<KEY><W><C>
+=45 17
++msg:3:10:...<KEY>
++msg:3:10:Etanol al 10 %, azúcares,<BR>ácidos orgánicos, 1,8<BR>% de taninos...<KEY>
+=65 1
++msg:3:10:...Glucosa, fructosa.<BR>Buscando...<KEY><W><C>
+=67 15
++msg:3:10:Chateau Volcano.<BR>Cosecha del 922.<KEY>
+=83 1
++msg:3:10:Un poco seco...<KEY><W><C>
+=85 3
++msg:3:10:¡Increíble! ¡Acertó todas!<BR>¿Quién es esa muchacha?<KEY><W><C>
+=89 16
++msg:0:2:...<KEY><W><C>
++msg:1:1:¿Eso se vale?<KEY><W><C>
+=107 11

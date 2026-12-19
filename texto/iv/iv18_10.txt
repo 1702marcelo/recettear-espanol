@@ -1,0 +1,52 @@
+@iv/iv18_10.ivt
+=1 31
++msg:3:1:Por cierto, Elan, usted<BR>quiere ser sacerdote,<BR>¿verdad?<KEY>
++msg:3:1:¿Todos los sacerdotes son<BR>tan fuertes como usted?<KEY><W><C>
+=34 3
++msg:4:7:No, qué va. Es mi orden<BR>la que se dedica a las<BR>artes marciales.<KEY>
+=39 1
++msg:4:7:"¡Sin fuerza no puedes<BR>proteger a nadie!".<BR>Ese es nuestro lema.<KEY><W><C>
+=42 2
++msg:3:1:¡Pues usted es tan fuerte<BR>que seguro puede proteger<BR>a todo el mundo!<KEY><W><C>
+=45 2
++msg:4:7:Gracias, pequeña.<KEY><W><C>
+=48 2
++msg:4:7:...Pero hay mucha gente<BR>más fuerte que yo.<KEY><W><C>
+=51 2
++msg:3:1:¿Ah, sí?<KEY><W><C>
+=54 2
++msg:4:7:Conozco a un tipo que es<BR>lo más alejado de un<BR>sacerdote que hay.<KEY>
++msg:4:7:Parece un oso, derriba<BR>monstruos a mano limpia,<BR>rompe paredes...<KEY>
+=59 1
++msg:4:7:Se emborracha y se duerme<BR>en la calle, no devuelve<BR>lo que le prestas...<KEY>
++msg:4:7:Si no fuera por la sotana,<BR>sería un monstruo más.<KEY>
++msg:4:7:¡Eso es! ¡Un monstruo<BR>calvo!<KEY><W><C>
+=4 1
++msg:1:2:Eso último me ha sonado<BR>más bien a desahogo<BR>personal...<KEY>
++msg:1:2:¿Está bien que alguien tan<BR>temible sea sacerdote?<KEY><W><C>
+=66 2
++msg:4:7:Pues mira... Aunque no lo<BR>parezca, como sacerdote<BR>es de primera.<KEY>
++msg:4:7:No sabe decir que no<BR>a mujeres ni a niños,<BR>los abuelos lo adoran...<KEY>
++msg:4:7:Y para colmo, el muy<BR>fresco dice que le<BR>encantan los animales.<KEY>
++msg:4:7:...Aunque los animales<BR>salen corriendo al verlo.<KEY><W><C>
+=42 2
++msg:3:1:¡Debe de ser una persona<BR>muy buena!<KEY><W><C>
+=34 1
++msg:4:7:Sí... Aunque por el<BR>aspecto nadie lo diría.<KEY><W><C>
+=48 1
++msg:4:7:Ahora, por seguir<BR>a una boticaria de la<BR>que se enamoró,<KEY>
++msg:4:7:parece que ejerce de<BR>sacerdote en la iglesia<BR>de un pueblito.<KEY>
++msg:4:7:¿Estará protegiendo<BR>bien... eso que tanto<BR>quiere?<KEY><W><C>
+=81 2
++msg:1:2:¿No piensa ir a visitar<BR>a ese sacerdote?<KEY><W><C>
+=34 1
++msg:4:7:...A ver... Si llego a ir,<BR>será cuando ya sea todo<BR>un sacerdote.<KEY>
+=36 1
++msg:4:7:Si no, se me va a reír<BR>y me dirá "¡¿Qué estás<BR>haciendo, idiota?!".<KEY>
+=49 1
++msg:4:7:...Para que llegue ese<BR>día, me queda mucho<BR>por hacer.<KEY><W><C>
+=90 2
++msg:3:1:¡Entonces también<BR>tendrá que moderarse<BR>con la bebida!<KEY><W><C>
+=45 2
++msg:4:7:Ja, ja, ja... Qué dura<BR>eres conmigo.<KEY><W><C>
+=96 8

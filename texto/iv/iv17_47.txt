@@ -1,0 +1,36 @@
+@iv/iv17_47.ivt
+=1 22
++msg:1:1:Qué lindo cenar en la<BR>taberna de vez en cuando.<KEY><W><C>
+=24 1
++msg:0:2:Es un poco caro, pero<BR>un lujo de vez en cuando<BR>no está mal.<KEY><W><C>
++msg:1:1:¡Cuánto comiste, Tear! Con<BR>lo chiquita que eres...<KEY><W><C>
+=28 2
++msg:0:2:N-no fue para tanto.<KEY><W><C>
+=31 21
++msg:2:4:¡Aaaah, qué manera<BR>de comer!<KEY><W><C>
+=21 1
++msg:3:8:Charme, en su caso diría<BR>que se dedicó más a beber<BR>que a comer.<KEY><W><C>
+=4 1
++msg:2:4:¡La cerveza es cebada!<BR>¡Es como si comiera pan!<BR>¡Es lo mismo!<KEY><W><C>
+=21 1
++msg:3:8:Visto así, es verdad.<KEY><W><C>
+=60 3
++msg:3:8:Por cierto...<KEY>
+=64 1
++msg:3:8:Me fijé en que tiene unos<BR>modales muy refinados<BR>al comer, Charme.<KEY>
++msg:3:8:¿Los estudió en alguna<BR>parte?<KEY><W><C>
+=67 16
++msg:2:4:¿Eh?<KEY><W><C>
+=84 2
++msg:2:4:N-n-no, qué va. Lo normal,<BR>lo normaaal.<KEY><W><C>
+=21 1
++msg:3:8:Ah, ya veo...<KEY>
++msg:3:8:Es que a mí eso de usar<BR>el cuchillo y el tenedor<BR>me cuesta un poco.<KEY>
++msg:3:8:Otro día me enseña, ¿sí?<KEY><W><C>
+=4 1
++msg:2:4:S-sí, claro... Algún día.<KEY><W><C>
+=82 1
++msg:2:4:...<KEY>
+=95 1
++msg:2:4:Qué ojo tiene esta<BR>chica cuando menos te<BR>lo esperas...<KEY><W><C>
+=97 8

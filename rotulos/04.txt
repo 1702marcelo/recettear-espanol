@@ -1,0 +1,66 @@
+@ mappoint
+p 32 14 126 27 ead8af 6
+t 31 10 128 36 toponimo 17,w=1.1 Recettear
+p 32 70 126 27 ead8af 6
+t 31 66 128 36 toponimo 17,w=1.1 Plaza
+p 32 126 126 27 ead8af 6
+t 31 122 128 36 toponimo 17,w=1.1 Iglesia
+p 32 182 126 27 ead8af 6
+t 31 178 128 36 toponimo 17,w=1.1 Mercado
+p 32 238 126 27 ead8af 6
+t 31 234 128 36 toponimo 17,w=1.1 Taberna
+p 32 294 126 27 ead8af 6
+t 31 290 128 36 toponimo 11,gap=14,w=1.35 Gremio de|Mercaderes
+p 32 350 126 27 ead8af 6
+t 31 346 128 36 toponimo 11,gap=14,w=1.35 Gremio de|Aventureros
+p 21 402 121 32 e4c653 11
+t 22 405 115 27 antiguo 11,gap=13 Bosque de los|recuerdos
+p 21 459 121 30 e4c653 11
+t 22 460 115 27 antiguo 12 Ruinas antiguas
+p 21 515 121 30 e4c653 11
+t 22 515 115 27 antiguo 12 Supervivencia
+@ mood_para
+a 88 34 323 30 88 286 204
+a 180 68 63 35 180 108 204
+a 43 255 91 27 43 291 204
+a 380 255 73 27 380 291 204
+a 173 406 65 28 173 365 204
+t 70 32 359 31 ambiente 17 El ambiente de la tienda según Tear
+t 152 69 90 30 ambiente 15,r,p=3 Sagrado
+t 32 253 108 29 ambiente 15 Llamativo
+t 374 253 96 29 ambiente 15 Sencillo
+t 146 405 97 29 ambiente 15,r,p=3 Siniestro
+@ test
+use bmp/mood_para.tga
+a 88 34 323 30 88 286 204
+a 180 68 63 35 180 108 204
+a 43 255 91 27 43 291 204
+a 380 255 73 27 380 291 204
+a 173 406 65 28 173 365 204
+t 70 32 359 31 ambiente 17 El ambiente de la tienda según Tear
+t 152 69 90 30 ambiente 15,r,p=3 Sagrado
+t 32 253 108 29 ambiente 15 Llamativo
+t 374 253 96 29 ambiente 15 Sencillo
+t 146 405 97 29 ambiente 15,r,p=3 Siniestro
+t 34 75 118 82 garabato 23,tilt=-8 Tienda
+t 250 136 207 99 garabato 20,tilt=5,gap=34 ¡Muy distinto!|No vendrá
+t 327 350 132 63 garabato 22,tilt=6 Griff
+q 82 131 308 242 c81819 366 353 143 132 143 136 363 355
+q 117 110 75 81 c81819 142 131 170 135 168 138 145 135 148 157 144 155
+@ hanko
+x 49 38 30 25
+x 44 42 40 26
+x 36 62 56 33
+x 39 92 16 5
+x 74 92 15 5
+t 25 43 78 46 marca 13,gap=21 ¡Excelente|trabajo!
+x 39 169 51 25
+x 36 193 56 27
+t 32 169 65 52 marca 15,gap=21 ¡Bien|hecho!
+hole 22 278 85 85
+t 19 299 90 40 marca 16 Regular
+x 20 404 86 90
+t 18 408 92 80 marca 15,gap=20 Un poco|más de|esfuerzo
+x 41 532 53 50
+x 34 581 61 20
+t 35 529 61 78 marca 11,gap=16 Un|desastre|en todo

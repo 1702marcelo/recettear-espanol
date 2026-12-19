@@ -1,0 +1,26 @@
+@iv/iv2_15.ivt
+=1 22
++msg:2:2:...Ah. ¿Tienes un momento?<KEY><W><C>
+=24 15
++msg:1:1:¿Qué pasa?<KEY><W><C>
+=3 1
++msg:2:2:Tengo una propuesta<BR>sobre la forma de pagar<BR>la deuda.<KEY><W><C>
+=38 1
++msg:1:1:¿Una propuesta?<KEY><W><C>
+=3 1
++msg:2:2:Como dudo que puedas<BR>pagarla toda de una vez,<KEY>
++msg:2:2:te propongo que lo<BR>hagas en pequeñas cuotas<BR>semanales.<KEY><W><C>
+=48 15
++msg:1:1:Esto... Y por curiosidad,<BR>¿a cuánto asciende<BR>toda la deuda?<KEY><W><C>
+=65 2
++msg:2:2:Si te lo dijera, podrías<BR>desmayarte. Mejor lo<BR>guardo en secreto.<KEY><W><C>
+=68 2
++msg:1:1:¿D-desmayarme...?<KEY><W><C>
+=71 2
++msg:2:2:A medida que prospere<BR>la tienda, iremos<BR>aumentando las cuotas.<KEY><W><C>
+=74 8
++msg:2:2:En el calendario del menú<BR>de pausa verás la próxima<BR>fecha de pago<KEY>
++msg:2:2:y el importe de la<BR>cuota. No te olvides<BR>de revisarlo.<KEY><W><C>
+=85 6
++msg:1:1:¡Sí, entendido!<KEY><W><C>
+=92 6

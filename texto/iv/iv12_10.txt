@@ -1,0 +1,19 @@
+@iv/iv12_10.ivt
+=1 20
++msg:1:1:Ya llevamos un buen<BR>trecho. ¿Faltará poquito?<KEY><C><W>
+=22 2
++msg:0:2:Eso espero.<KEY><C><W>
+=25 24
++msg:1:1:¿Eh?<KEY><C><W>
+=50 2
++msg:0:2:¿Qué pasa?<KEY><C><W>
+=2 1
++msg:1:1:¿Se nos adelantaron?<BR>Parece que hay alguien...<KEY><C><W>
+=55 2
++msg:0:2:¿Alguien más a estas<BR>profundidades?<KEY><C><W>
+=58 2
++msg:0:2:Ah... Es verdad.<KEY>
++msg:0:2:Parece que un hombre<BR>está luchando contra<BR>un monstruo...<KEY><C><W>
+=2 1
++msg:1:1:Mmm...<KEY><C><W>
+=64 6

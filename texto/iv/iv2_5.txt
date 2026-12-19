@@ -1,0 +1,37 @@
+@iv/iv2_5.ivt
+=1 22
++msg:0:2:...De veras.<KEY><W><C>
+=24 14
++msg:0:2:¿Cómo hará para dormir<BR>tanto todos los días?<KEY><W><C>
+=39 25
++msg:1:1:Mmmñam... Tear...<KEY><C><W>
+=50 13
++msg:1:1:Mmm... Vamos a darlo<BR>todo...<KEY><C><W>
+=79 3
++msg:0:2:...<KEY><C><W>
+=83 4
++msg:0:2:¡¡DESPIERTAAA!!<KEY><C><W>
+=88 9
++msg:1:1:¡¿Eh?! ¿Q-qué pasa?<KEY><C><W>
+=98 24
++msg:1:1:Ah... Tear. Buenos<BR>díaaas...<KEY><C><W>
+=123 2
++msg:0:2:¡Nada de "buenos díaaas"!<KEY>
++msg:0:2:Ahora eres la dueña de<BR>una tienda de objetos.<KEY>
++msg:0:2:Ya es hora de que<BR>pierdas esa costumbre<BR>de levantarte tarde.<KEY><C><W>
+=128 3
++msg:1:1:Je, je.<KEY><C><W>
+=132 2
++msg:0:2:...<KEY>
++msg:0:2:¿A qué viene esa<BR>sonrisita?<KEY>
++msg:0:2:Con esa sonrisa se te<BR>ensancha la cara. Y mira<BR>que ya es ancha.<KEY><C><W>
+=63 1
++msg:1:1:Estaba soñando con el día<BR>en que te conocí, Tear.<KEY>
++msg:1:1:...<KEY>
++msg:1:1:¡Vamos a darlo todo, Tear!<KEY><C><W>
+=141 2
++msg:0:2:...Si lo dices en serio,<KEY>
++msg:0:2:ve a lavarte la cara<BR>y baja enseguida a la<BR>tienda, por favor.<KEY><C><W>
+=145 15
++msg:1:1:...¡Sí, ya vooooy!<KEY><C><W>
+=161 8

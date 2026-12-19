@@ -1,0 +1,76 @@
+@ ivent/ed_kasi01
+x 0 0 512 32
+p 1 2 510 28 cb130e0f
+t 7 0 498 32 cancion 18.5,font De niña, papá me regaló este candelabro.
+@ ivent/ed_kasi02
+x 0 0 512 32
+p 1 2 510 28 cb130e0f
+t 7 0 498 32 cancion 18.5,font Le puse el cartel de «Abierto» junto a la caja.
+@ ivent/ed_kasi03
+x 0 0 512 32
+p 1 2 510 28 cb130e0f
+t 7 0 498 32 cancion 18.5,font Ni la princesa del cuento ni el príncipe en su corcel
+@ ivent/ed_kasi04
+x 0 0 512 32
+p 1 2 510 28 cb130e0f
+t 7 0 498 32 cancion 18.5,font encontraron lo que yo voy a hallar.
+@ ivent/ed_kasi05
+x 0 0 512 32
+p 1 2 510 28 cb130e0f
+t 7 0 498 32 cancion 18.5,font Sin darme cuenta, te sentaste en mi candelabro.
+@ ivent/ed_kasi06
+x 0 0 512 32
+p 1 2 510 28 cb130e0f
+t 7 0 498 32 cancion 18.5,font Destella, brilla con tanta luz...
+@ ivent/ed_kasi07
+x 0 0 512 32
+p 1 2 510 28 cb130e0f
+t 7 0 498 32 cancion 18.5,font y le sonríe a toda la ciudad.
+@ ivent/ed_kasi08
+x 0 0 512 32
+p 1 2 510 28 cb130e0f
+t 7 0 498 32 cancion 18.5,font Quiero verlos sonreír y serles de ayuda.
+@ ivent/ed_kasi09
+x 0 0 512 32
+p 1 2 510 28 cb130e0f
+t 7 0 498 32 cancion 18.5,font Hoy también llenamos los estantes y aquí te esperamos las dos.
+@ ivent/ed_kasi10
+x 0 0 512 32
+p 1 2 510 28 cb130e0f
+t 7 0 498 32 cancion 18.5,font Siempre, por siempre, tenlo por seguro...
+@ ivent/ed_kasi11
+x 0 0 512 32
+p 1 2 510 28 cb130e0f
+t 7 0 498 32 cancion 18.5,font te espero aquí para hacer realidad tu deseo.
+@ ivent/ed_kasi12
+x 0 0 512 32
+p 1 2 510 28 cb130e0f
+t 7 0 498 32 cancion 18.5,font De niña, preparaba esta baguette rellena con mamá.
+@ ivent/ed_kasi13
+x 0 0 512 32
+p 1 2 510 28 cb130e0f
+t 7 0 498 32 cancion 18.5,font Al salir de viaje, la guardé en el bolso de mi cintura.
+@ ivent/ed_kasi14
+x 0 0 512 32
+p 1 2 510 28 cb130e0f
+t 7 0 498 32 cancion 18.5,font Ni el mago del cuento ni el rey demonio del infierno
+@ ivent/ed_kasi15
+x 0 0 512 32
+p 1 2 510 28 cb130e0f
+t 7 0 498 32 cancion 18.5,font me detendrán. ¡Voy a recuperar esos objetos!
+@ ivent/ed_kasi16
+x 0 0 512 32
+p 1 2 510 28 cb130e0f
+t 7 0 498 32 cancion 18.5,font Muerdes la baguette a grandes bocados,
+@ ivent/ed_kasi17
+x 0 0 512 32
+p 1 2 510 28 cb130e0f
+t 7 0 498 32 cancion 18.5,font tus ojos brillan y te llenas de fuerza.
+@ ivent/ed_kasi18
+x 0 0 512 32
+p 1 2 510 28 cb130e0f
+t 7 0 498 32 cancion 18.5,font Me haces recordar a papá. ¡Cuánto lo extraño!
+@ ivent/ed_kasi19
+x 0 0 512 32
+p 1 2 510 28 cb130e0f
+t 7 0 498 32 cancion 18.5,font Aquí los espero para hacer realidad sus deseos.

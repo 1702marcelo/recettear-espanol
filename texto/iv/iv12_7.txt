@@ -1,0 +1,12 @@
+@iv/iv12_7.ivt
+=1 20
++msg:1:1:¡¡Arma!!<KEY><W><C>
+=22 10
++msg:4:27:Aquí el suministro de<BR>energía es insuficiente...<KEY>
++msg:4:27:Una lástima, pero por<BR>ahora me retiraré.<KEY>
++msg:4:27:Las esperaré en el<BR>último piso.<KEY><W><C>
+=36 8
++msg:1:1:¡Oiga! ¡Deje a Arma<BR>aquííí!<KEY><W><C>
+=45 2
++msg:1:1:Arma...<KEY><W><C>
+=48 6

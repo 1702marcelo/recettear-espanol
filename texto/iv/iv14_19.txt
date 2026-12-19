@@ -1,0 +1,42 @@
+@iv/iv14_19.ivt
+=1 12
++msg:2:13:Mi suerte para hoy... Mmm,<BR>regular, diría yo.<KEY>
++msg:2:13:Mi objeto de la suerte<BR>es...<KEY><W><C>
+=15 11
++msg:1:1:¡Holaaa!<KEY><W><C>
+=27 2
++msg:2:13:¡Vaya, hola, Recette,<BR>querida!<KEY><W><C>
+=30 2
++msg:1:1:¿Qué mira con tanto<BR>interés?<KEY><W><C>
+=33 2
++msg:2:13:Ah... ¿Esto? ¡El<BR>horóscopo, mujer!<KEY><W><C>
+=36 2
++msg:1:1:¿El horóscopo?<KEY><W><C>
+=12 1
++msg:2:13:¿Tú crees en esas cosas,<BR>Recette?<KEY><W><C>
+=41 2
++msg:1:1:...A ver...<KEY>
+=20 1
++msg:1:1:¡Si dice algo bueno, sí!<BR>¡Si dice algo malo, no!<KEY><W><C>
+=27 2
++msg:2:13:Ja, ja, ja... Sí,<BR>esa es la mejor forma<BR>de tomárselo.<KEY>
+=34 1
++msg:2:13:¡Ah! ¿Oíste hablar<BR>de un adivino que acierta<BR>casi siempre?<KEY><W><C>
+=51 2
++msg:1:1:¿Eh? ¿Existe un adivino<BR>así?<KEY><W><C>
+=12 1
++msg:2:13:Parece que es de<BR>una ciudad chiquita<BR>de por ahí.<KEY>
++msg:2:13:¡Tiene fama de acertar<BR>casi todo!<KEY><W><C>
+=30 2
++msg:1:1:Ohhh...<KEY><W><C>
+=12 1
++msg:2:13:Hasta van a verlo<BR>personas importantes<BR>de países lejanos.<KEY>
++msg:2:13:Pero tiene tan mal genio<BR>que casi nunca les lee<BR>la suerte.<KEY><W><C>
+=36 2
++msg:1:1:...¿Ah, sí?<KEY><W><C>
+=12 1
++msg:2:13:Así que antes de ir,<BR>los poderosos averiguan<BR>qué día estará de humor<KEY>
++msg:2:13:¡pidiéndole a otro adivino<BR>que se lo diga!<KEY><W><C>
+=70 15
++msg:1:1:Este... Pero entonces,<BR>¿para qué...?<KEY><W><C>
+=86 6

@@ -1,0 +1,49 @@
+@iv/iv7_5.ivt
+=1 10
++msg:2:3:¡Noticias! ¡Grandes<BR>noticias!<KEY><W><C>
+=12 10
++msg:0:2:¿Qué es todo ese<BR>alboroto...?<KEY>
++msg:0:2:¿Acaso se sacó la lotería?<KEY><W><C>
+=24 3
++msg:2:3:Ay... Por desgracia,<BR>no me tocó nada.<KEY><W><C>
+=28 2
++msg:2:3:¡Pero si no es eso!<KEY>
++msg:2:3:¡Han descubierto una<BR>mazmorra nueva!<KEY><W><C>
+=32 13
++msg:1:1:¡¿Quééé?! ¿Otra vez?<KEY>
++msg:1:1:Pero si acaban de<BR>descubrir el Jardín<BR>de Ámbar...<KEY><W><C>
+=24 2
++msg:2:3:Sí... Pero...<KEY>
++msg:2:3:Esta vez hay algo raro.<KEY><W><C>
+=51 15
++msg:1:1:¿Algo raro...?<KEY><W><C>
+=67 2
++msg:2:3:...No se puede entrar.<KEY><W><C>
+=70 2
++msg:1:1:¿Eh? Pero es una mazmorra,<BR>¿verdad?<KEY><W><C>
+=73 2
++msg:2:3:Sí, pero parece que la<BR>entrada está sellada.<KEY>
++msg:2:3:Yo tampoco sé mucho más,<BR>la verdad...<KEY><W><C>
+=77 2
++msg:1:1:...Ah, ya veo.<KEY><W><C>
+=80 2
++msg:0:2:¡Mal, muy mal!<KEY>
++msg:0:2:¡Antes de venir debería<BR>informarse bien de esas<BR>cosas!<KEY><W><C>
+=84 2
++msg:2:3:Bueno... Pensé que lo<BR>importante era dar<BR>la primicia.<KEY><W><C>
+=87 16
++msg:0:2:...De veras.<KEY><W><C>
+=104 8
++msg:0:2:...¡¿U-un terremoto?!<KEY><W><C>
+=21 1
++msg:1:1:...Qué susto. Hacía mucho<BR>que no temblaba.<KEY><W><C>
+=17 1
++msg:0:2:¿Te lastimaste?<KEY><W><C>
+=117 2
++msg:1:1:Yo estoy bien. Y Louie...<KEY>
++msg:1:1:Un momento... ¿Eh?<KEY><W><C>
+=121 23
++msg:1:1:¡¡Aaah!! ¡A Louie se le<BR>cayó la estantería encima!<KEY><W><C>
+=87 15
++msg:0:2:Qué hombre tan poco<BR>afortunado...<KEY><W><C>
+=161 6

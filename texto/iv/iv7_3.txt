@@ -1,0 +1,123 @@
+@iv/iv7_3.ivt
+=1 22
++msg:1:1:Ya está bastante oscuro.<KEY>
+=24 2
++msg:1:1:Ahora que lo pienso...<BR>Creo que ya me pasó<BR>algo así.<KEY><W><C>
+=27 11
++msg:1:1:Sí, sí, fue algo así,<BR>exactamente...<KEY><W><C>
+=39 22
++msg:1:1:...Un momento, ¡¿QUÉÉÉ?!<KEY><W><C>
+=62 15
++msg:4:0:¿A qué viene esa<BR>reacción...?<KEY><W><C>
+=78 2
++msg:1:1:¡E-es que apareció<BR>de golpe y me asustó!<KEY><W><C>
+=82 2
++msg:4:0:Me molesta ver a una<BR>mocosa como tú por ahí<BR>a estas horas.<KEY>
+=85 1
++msg:4:0:¡Vete derechito a casa<BR>y a dormir!<KEY><W><C>
+=87 2
++msg:1:1:¡Ay, no me trate como<BR>a una niña!<KEY>
++msg:1:1:¡Aunque no lo parezca,<BR>soy la dueña de una tienda<BR>de objetos!<KEY><W><C>
+=91 2
++msg:4:0:Ah... Ya entiendo.<KEY>
++msg:4:0:Por eso necesitas<BR>el "apoyo" de un hada<BR>tan competente.<KEY><W><C>
+=96 2
++msg:1:1:Uf... Ahí sí que no<BR>sé qué decir.<KEY><W><C>
+=99 2
++msg:4:0:¿Las hadas todavía se<BR>dedican a esas cosas?<KEY><W><C>
+=102 2
++msg:0:2:...<KEY><W><C>
+=105 21
++msg:1:1:La otra vez también se<BR>la pasó con que las hadas<BR>esto y lo otro.<KEY>
++msg:1:1:¿Qué le ha hecho Tear<BR>a usted?<KEY><W><C>
+=128 23
++msg:1:1:Aaaah, ya sé.<KEY>
+=37 1
++msg:1:1:Señor demonio, ¿a que está<BR>enamorado de Tear?<KEY><W><C>
+=154 3
++msg:4:0:...¿Qué estás diciendo?<KEY><W><C>
+=4 1
++msg:1:1:¿Es de los que fastidian<BR>a la chica que les gusta?<KEY>
++msg:1:1:No puede ser, Tear ya<BR>me tiene a mí...<KEY><W><C>
+=76 1
++msg:4:0:Tú... Me parece que te<BR>has confundido.<KEY><W><C>
+=165 2
++msg:1:1:¿Eh?<KEY><W><C>
+=168 2
++msg:4:0:Odio a las hadas.<KEY><W><C>
+=171 2
++msg:1:1:...<KEY>
++msg:1:1:¿Por qué?<KEY><W><C>
+=175 15
++msg:4:0:Seguro que crees que<BR>las hadas son débiles<BR>en combate pero listas,<KEY>
++msg:4:0:buenas para los negocios<BR>y para apoyar a los<BR>aventureros. ¿Verdad?<KEY><W><C>
+=196 2
++msg:1:1:Sí... Más o menos, ¿no?<KEY><W><C>
+=168 2
++msg:4:0:Las hadas de antes<BR>solo eran caprichosas,<BR>traviesas y astutas.<KEY>
++msg:4:0:Los humanos las<BR>detestaban. Estaban<BR>a punto de exterminarlas.<KEY>
+=32 1
++msg:4:0:¿Sabes qué hicieron las<BR>hadas al verse en peligro?<KEY><W><C>
+=102 2
++msg:0:2:...<KEY><W><C>
+=208 3
++msg:4:0:Empezaron a criar<BR>hadas para "convivir<BR>con los humanos".<KEY>
++msg:4:0:Las entrenan a fondo.<BR>Solo las mejores pueden<BR>tratar con ellos.<KEY>
+=32 1
++msg:4:0:...O, mejor dicho, solo<BR>las que les convienen<BR>a los humanos.<KEY>
++msg:4:0:Las que fracasan no<BR>tienen más remedio<BR>que vivir ocultas.<KEY>
+=83 1
++msg:4:0:Así funciona hoy la<BR>sociedad de las hadas.<KEY><W><C>
+=4 1
++msg:1:1:...<KEY><W><C>
+=222 2
++msg:4:0:Salvo los humanos<BR>convertidos en hadas por<BR>hechizos o maldiciones.<KEY>
++msg:4:0:Odio a las hadas<BR>por elegir someterse<BR>a los humanos.<KEY>
+=83 1
++msg:4:0:Y odio aún más a los<BR>humanos, que solo piensan<BR>en sí mismos.<KEY><W><C>
+=231 3
++msg:1:1:...No puede ser.<KEY><W><C>
+=76 1
++msg:4:0:Quizá sea algo difícil<BR>de entender para una niña.<KEY>
+=32 1
++msg:4:0:Pero si no sabes de qué<BR>hablas, más te vale<BR>quedarte callada.<KEY><W><C>
+=78 2
++msg:1:1:¡No! ¡No me voy a quedar<BR>callada!<KEY><W><C>
+=242 3
++msg:4:0:¡¿Qué has dicho?!<KEY><W><C>
+=4 1
++msg:1:1:Es verdad que hay un<BR>montón de cosas que no sé,<KEY>
++msg:1:1:¡pero conozco a Tear mucho<BR>mejor que usted!<KEY>
++msg:1:1:¡Si yo me esfuerzo tanto<BR>es porque Tear se desvive<BR>por ayudarme!<KEY>
++msg:1:1:Así que no voy a dejar<BR>que hable mal de ella...<KEY>
+=252 1
++msg:1:1:¡No le permito que<BR>menosprecie todo lo<BR>que hace Tear!<KEY><W><C>
+=254 1
++msg:0:2:...<KEY><W><C>
+=256 3
++msg:4:0:Je... Agallas no te<BR>faltan, mocosa.<KEY><W><C>
+=260 2
++msg:1:1:¡No me llamo mocosa!<BR>¡Me llamo Recette!<KEY>
++msg:1:1:Recette, de "Recettear",<BR>la tienda de objetos<BR>de la colina.<KEY><W><C>
+=264 3
++msg:4:0:...Ya veo.<KEY>
+=91 1
++msg:4:9:Soy Griff. Griff,<BR>el demonio.<KEY>
++msg:4:9:Aunque de poco te servirá<BR>recordar mi nombre.<KEY><W><C>
+=271 3
++msg:1:1:...<KEY><W><C>
+=275 3
++msg:4:9:Recette y... Tear,<BR>¿verdad?<KEY>
+=83 1
++msg:4:9:La noche es peligrosa.<BR>Vuelvan a casa ya.<KEY><W><C>
+=281 6
++msg:1:1:...¿Eh? ¿Se habrá<BR>preocupado por nosotras?<KEY><W><C>
+=60 1
++msg:0:2:...<KEY><W><C>
+=10 1
++msg:1:1:¿Tear?<KEY><W><C>
+=292 2
++msg:0:2:G-gracias...<KEY><W><C>
+=37 1
++msg:1:1:De nada.<KEY><W><C>
+=297 8

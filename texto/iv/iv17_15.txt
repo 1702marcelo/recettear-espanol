@@ -1,0 +1,19 @@
+@iv/iv17_15.ivt
+=1 31
++msg:1:1:Su ropa es un poco<BR>distinta, Nagi.<KEY>
++msg:1:1:No se ve mucho por aquí,<BR>¿verdad?<KEY><W><C>
+=34 1
++msg:4:8:Bueno, la hice arreglando<BR>ropa de mi tierra,<KEY>
++msg:4:8:así que supongo que no se<BR>vende en esta ciudad...<KEY><W><C>
+=5 1
++msg:0:2:Por el estilo, diría<BR>que es de algún país<BR>de Oriente.<KEY>
++msg:0:2:Ha venido desde muy<BR>lejos, ¿verdad?<KEY><W><C>
+=40 2
++msg:1:1:...¿Será que se perdió<BR>y acabó llegando hasta<BR>esta ciudad?<KEY><W><C>
+=43 1
++msg:0:2:Tampoco exageres. Eso<BR>sería imposible.<KEY><W><C>
+=45 3
++msg:4:8:...<KEY><W><C>
+=49 28
++msg:1:1:No me diga que...<KEY><W><C>
+=78 11

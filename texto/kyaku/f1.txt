@@ -1,0 +1,68 @@
+@kyaku/f1.txt
+=1 13
++msg00:00:s00:¡Mi mamá me dijo que<BR>viniera a vender esto!
++msg01:04:s04:¡Vengo a hacer un mandado!
++msg01:04:s04:¡Hoy me mandaron<BR>de compraaas!
++msg01:04:s07:¡Recette! ¡Vine a comprar!
++msg01:04:s07:Hola, hoy quiero esto,<BR>por favor.
++msg01:04:s07:Esto, por favooor.
++msg01:01:s00:¡Mi mamá me mandó<BR>a comprar esto!
++msg01:02:sno:Esto... Dicen que lo va<BR>a usar mi hermano mayor.
++msg01:04:s04:¿Aquí lo vendían? ¡Yo<BR>quería estooo!
++msg01:04:s00:Quiero estooo...
++msg01:04:s04:Je, je. ¡Aquí está!<BR>¡Aquí está!
++msg01:04:s00:Es un regalo para mi mamá.
++msg01:04:s00:Es un regalo para mi papá.
++msg01:04:s00:Es un regalo para mi<BR>hermano mayor.
++msg02:01:s02:Sí, eso está bien.<BR>¿Cuánto cuesta?
++msg02:04:s04:¡Sí, eso, eso!
++msg03:03:s03:¿Eeeh? ¿Vale tan poquito?
++msg04:03:s06:¡Qué carooo!
++msg04:00:s06:Este... Me parece<BR>un poco caro.
++msg04:04:s04:¡Hazme una rebajita!<BR>...Es bromita.
++msg04:03:s06:Quiero que me lo dejes<BR>un poquito más baratooo.
++msg04:03:s03:¡Rebájameee!
++msg04:03:sno:Snif... Está muy carooo.
++msg04:03:s03:¡¿Quééé?! ¿Tanto cuesta?
++msg04:02:s05:¡No soy caprichosa!<BR>¡Es que está muy caro!
++msg04:04:s00:Me gustaría que fuera más<BR>barato. Je, je...
++msg04:02:sno:¡No me muevo hasta<BR>que me lo rebajes!
++msg05:04:s02:Sí, así está bien.
++msg05:01:s02:Sí, así sí.
++msg05:04:s01:¡Sí, así está bien!<BR>¡Gracias!
++msg05:04:s01:¡Gracias, Recette!
++msg05:04:s04:¿Ya aprendí un poquito<BR>a hacer las compras?
++msg06:03:s03:No me alcanza el dinerooo.
++msg06:03:s03:No puedo comprarlo ni<BR>de bromaaa.
++msg06:03:s03:Ay, no... ¡No me<BR>alcanzará!
++msg07:03:s03:Con eso me va a regañar<BR>mamá.
++msg08:00:s05:No, eso no es.
++msg08:02:s05:¡Nooo! ¡Eso no era!
++msg08:03:s05:¡No quiero nada de esooo!
++msg08:00:s05:Eso no lo quiero.
++msg08:00:s05:¡Recette, no entiendesss!
++msg09:00:s03:¿No hay?
++msg09:03:s03:¿Eeeh? ¿No tieneees?
++msg09:00:s03:Así que no hay...
++msg09:04:sno:¡No, está bien! Si no<BR>hay, no hay.
++msg10:00:sno:Ya me cansé...
++msg10:02:sno:¡Me voy a casa!
++msg11:00:sno:Ya me cansé...
++msg11:02:sno:¡Me voy a casa!
++msg12:00:s00:¿Puedo comprar<BR><S>?
++msg12:01:s00:¿Aquí tienen<BR><S>?
++msg12:03:s00:No encuentro<BR><S>.
++msg12:04:s00:¡Vengo a comprar<BR><S>!<BR>¡Es un mandado!
++msg12:04:s00:Quierooo<BR><S>.
++msg12:01:s00:Quiero<BR><S>.<BR>¿Qué me recomiendas?
++msg13:04:s02:Sí, así está bien.
++msg13:01:s02:Sí, así sí.
++msg13:04:s01:¡Sí, así está bien!<BR>¡Gracias!
++msg13:04:s04:¿Ya aprendí un poquito<BR>a hacer las compras?
++msg15:04:s07:Quiero <D1><BR><S>.<C><DA> vengo a<BR>comprar. ¿Me lo preparas?
++msg16:01:s07:¿Ya puedo llevarme<BR>mi pedido de<BR><S>?
++msg16:04:s00:¡Oye! ¡Vine por mi pedido<BR>de <S>!
++msg17:03:s03:¿Eeeh, de veras?
++msg18:03:s00:...Te hice un encargo y la<BR>tienda estaba cerrada.
++msg19:03:s03:¿Tanto cuesta...?<BR>¡No puedooo!
++msg19:03:s06:No me alcanza el<BR>dinerooo...

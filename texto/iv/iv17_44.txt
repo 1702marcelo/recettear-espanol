@@ -1,0 +1,17 @@
+@iv/iv17_44.ivt
+=1 21
++msg:2:22:Señorita, ¿tiene<BR>un momento?<KEY><W><C>
+=23 2
++msg:3:8:Sí, ¿qué desea?<KEY><W><C>
+=26 2
++msg:2:22:Quiero ir a la segunda<BR>calle del barrio norte<BR>y me he perdido.<KEY>
++msg:2:22:¿Sería tan amable de<BR>indicarme el camino?<KEY><W><C>
+=30 3
++msg:3:8:Sí, con mucho gusto...<KEY><W><C>
+=34 19
++msg:1:1:¡¡Pedirle indicaciones<BR>a Nagi!! ¡Qué temeridad!<KEY><W><C>
+=54 20
++msg:1:1:...Ya sabía yo que le iba<BR>a indicar un camino que no<BR>tiene nada que ver.<KEY><W><C>
+=75 14
++msg:0:2:Si ya lo sabías, vamos<BR>a ayudarlo de una vez.<KEY><W><C>
+=90 8

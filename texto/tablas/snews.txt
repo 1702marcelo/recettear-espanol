@@ -1,0 +1,26 @@
+@data/snews.txt
+1 4 22	¡Gastas la mitad de PH!
+2 4 21	¡Ganas el doble de experiencia!
+3 4 34	¡Ataque doble para todos!
+4 4 27	¡Los enemigos duplican su ataque!
+5 4 32	¡Tu ataque se duplica!
+6 4 35	¡Defensa doble para todos!
+7 4 28	¡Los enemigos duplican su defensa!
+8 4 33	¡Tu defensa se duplica!
+9 4 23	¡El piso está resbaladizo!
+10 4 31	¡Los enemigos se mueven más rápido!
+11 4 36	¡Te mueves más rápido!
+12 4 38	¡Todos se mueven más rápido!
+13 4 35	¡Los consumibles tienen doble efecto!
+14 4 34	¡Los consumibles surten medio efecto!
+15 4 41	¡Doble experiencia de mazmorra!
+16 4 29	¡Hay poca visibilidad!
+17 4 44	¡Hay gas venenoso por todas partes!
+18 4 25	¡Sopla un viento feroz!
+19 4 40	¡Ves todo el mapa desde el inicio!
+20 4 27	¡Apareció un enemigo formidable!
+21 4 35	¡Este piso está lleno de trampas!
+22 4 34	¡Los enemigos son invisibles!
+23 4 37	¡Recuperas tantos PV como daño haces!
+24 4 41	¡El mapa automático no funciona aquí!
+25 4 38	¡Fuegos fatuos en la mitad del tiempo!

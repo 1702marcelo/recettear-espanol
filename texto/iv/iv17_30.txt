@@ -1,0 +1,24 @@
+@iv/iv17_30.ivt
+=1 31
++msg:4:8:Ay, hola, señorita<BR>Recette, señorita Tear.<KEY><W><C>
+=33 2
++msg:0:2:Veo que trae algo bastante<BR>grande en los brazos...<BR>¿Qué es?<KEY><W><C>
+=36 2
++msg:4:8:Ah, ¿esto?<KEY>
++msg:4:8:Se lo acabo de comprar<BR>a una señora muy bonita.<KEY>
+=26 1
++msg:4:8:Es una máquina que rompe<BR>huevos por sí sola.<BR>Increíble, ¿no?<KEY><W><C>
+=42 15
++msg:1:1:...¿Rompe los huevos<BR>ella sola?<KEY><W><C>
+=30 1
++msg:4:8:Sí... Y dicen que si<BR>los rompes con esto,<BR>cambia el sabor.<KEY>
+=60 1
++msg:4:8:Fue una muy buena compra.<KEY>
++msg:4:8:Bueno, con su permiso.<KEY><W><C>
+=63 6
++msg:0:2:¿A ti no te parece<BR>un poquito sospechoso?<KEY><W><C>
+=70 1
++msg:1:1:¿Será que cambia el sabor<BR>porque caen trocitos<BR>de cáscara también?<KEY><W><C>
+=72 1
++msg:0:2:...<KEY><W><C>
+=74 8

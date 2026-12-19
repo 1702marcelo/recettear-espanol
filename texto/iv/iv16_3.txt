@@ -1,0 +1,4 @@
+@iv/iv16_3.ivt
+=1 11
++msg:1:1:Parece que no hay nadie.<KEY><W><C>
+=13 5

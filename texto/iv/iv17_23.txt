@@ -1,0 +1,29 @@
+@iv/iv17_23.ivt
+=1 25
++msg:2:6:...Oye, Recette. ¡¡Ya<BR>lo decidí!!<KEY><W><C>
+=27 1
++msg:1:1:Tielle...<KEY><W><C>
+=4 1
++msg:2:6:Las fuerzas rivales son<BR>poderosas y puede que<BR>flaquee mil veces...<KEY>
++msg:2:6:¡pero no voy a traicionar<BR>mis convicciones!<KEY><W><C>
+=32 2
++msg:1:1:Tielle, no sabía que<BR>estabas tan decidida...<KEY><W><C>
+=35 2
++msg:1:1:Está bien... ¡Te deseo<BR>la mejor de las suertes!<KEY><W><C>
+=38 2
++msg:2:6:Gracias, Recette.<KEY><W><C>
+=41 2
++msg:2:6:¡Haré ocho horas de fila<BR>por la tarta de fresa<BR>de Morita, en la zona sur!<KEY><W><C>
+=45 2
++msg:1:1:¡Ánimo, Tielle!<KEY><W><C>
+=4 1
++msg:2:6:¡Sí, daré lo mejor de mí!<KEY><W><C>
+=50 3
++msg:2:6:¡Bueno, allá voy!<KEY><W><C>
+=54 5
++msg:1:1:¡¡Tieeeelle!!<KEY><W><C>
+=60 13
++msg:0:2:...De veras, ¿a qué viene<BR>todo ese teatro?<KEY><W><C>
+=74 3
++msg:1:1:Je, je. ¡Es para entrar<BR>en ambiente, Tear!<KEY><W><C>
+=78 6

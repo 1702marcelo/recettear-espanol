@@ -1,0 +1,33 @@
+@iv/iv17_7.ivt
+=1 14
++msg:4:10:...<KEY><W><C>
+=16 3
++msg:4:10:Ya veo... ¿Ya estás mejor?<KEY>
+=10 1
++msg:4:10:...Pero aún no debes<BR>hacer esfuerzos.<KEY>
++msg:4:10:Necesitas otras 21 horas<BR>y 32 minutos de reposo...<KEY><W><C>
+=23 32
++msg:1:1:¡Ah, Arma! ¿Qué haces?<KEY><W><C>
+=56 2
++msg:1:1:¡Ay, qué ardillita<BR>tan linda!<KEY><W><C>
+=59 6
++msg:4:10:Ah...<KEY><W><C>
+=4 1
++msg:1:1:...Se escapó.<KEY>
+=68 2
++msg:1:1:Perdón, es que grité<BR>tan fuerte...<KEY><W><C>
+=71 2
++msg:4:10:No hay problema.<KEY>
++msg:4:10:Las ardillas son animales<BR>cautelosos por naturaleza.<KEY><W><C>
+=75 2
++msg:1:1:Ah, ya veo...<KEY>
++msg:1:1:No sabía que una ardilla<BR>salvaje podía confiar<BR>así en una persona.<KEY>
+=57 1
++msg:1:1:¡Eres increíble, Arma!<KEY><W><C>
+=81 2
++msg:4:10:Yo no soy una "persona"...<KEY><W><C>
+=4 1
++msg:1:1:Seguro que hasta las<BR>ardillas saben quién<BR>las trata con cariño.<KEY><W><C>
+=86 3
++msg:4:10:¿Con cariño...?<KEY><W><C>
+=90 8

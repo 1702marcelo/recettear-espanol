@@ -1,0 +1,136 @@
+@kyaku/f3.txt
+=1 5
++msg00:00:sno:¿Me comprarías esto,<BR>querida?
++msg00:00:sno:No es gran cosa, pero<BR>¿se podrá vender?
++msg00:00:sno:Tengo algo que quisiera<BR>venderte.
++msg00:00:sno:Esto de aquí... ¿Crees<BR>que valga algo?
++msg00:00:sno:Resulta que me hace falta<BR>un poco de dinero.
++msg00:00:sno:Me gustaría que me<BR>compraras esto, querida.
++msg00:01:sno:Pensé que mejor venderlo<BR>que tirarlo.
++msg00:03:sno:Mi marido tenía esto<BR>escondido en casa.
++msg00:01:sno:Con lo que me costó<BR>comprarlo y nadie lo<BR>usa...
++msg00:04:sno:Lo encontré limpiando<BR>el depósito.<C>Me preguntaba si tendría<BR>algún valor.
++msg00:01:sno:Apareció cuando estaba<BR>haciendo limpieza.<C>No creo que vuelva<BR>a usarlo...
++msg00:01:sno:Me trae muchos recuerdos,<BR>¿sabes?
++msg00:01:sno:Mi difunto abuelo lo<BR>usaba mucho en vida.
++msg00:03:sno:Me lo regaló la vecina<BR>de al lado,<C>pero no es de mi gusto...
++msg00:03:sno:Me lo regaló el vecino<BR>de al lado,<C>pero no es de mi gusto...
++msg00:03:sno:Me lo compró mi suegra,<BR>pero...
++msg01:00:sno:¿Me darías esto?
++msg01:01:sno:¿Me das esto, querida?
++msg01:04:sno:Ay, qué bonito esto.
++msg01:01:sno:Justo lo que estaba<BR>buscando.
++msg01:01:sno:Vaya, ¿así que también<BR>venden estas cosas?
++msg01:01:sno:Me vendría bien esto.
++msg01:01:sno:Pensaba regalárselo<BR>a mi suegra.
++msg01:01:sno:Tener uno de estos te saca<BR>de más de un apuro.
++msg01:03:sno:Por fin lo encuentro...<BR>Así que lo tenían aquí.
++msg01:04:sno:Dame esto, querida.
++msg01:01:sno:Esto, por favor.
++msg01:01:sno:Ay, qué bien.
++msg01:04:sno:Hacía tiempo que le tenía<BR>echado el ojo a esto.
++msg02:01:sno:Ay, me gusta. ¿En cuánto<BR>me lo dejas?
++msg02:04:sno:¡Eso, eso mismo!
++msg02:01:sno:Sí, eso está bien.
++msg02:01:sno:Mmm, sí. Me parece bien.
++msg02:01:sno:Eso está bien, querida.
++msg02:01:sno:Sí, con eso me basta.
++msg02:04:sno:¡Vaya, si lo tienes!
++msg02:01:sno:Sí... Dame uno de esos.
++msg02:01:sno:Veo que sí tienes.
++msg02:00:sno:Ay... Así que sí lo<BR>tenías.
++msg02:00:sno:Vaya, qué bueno<BR>que pregunté.
++msg03:03:sno:¿No podrías pagarme<BR>un poquito más?
++msg03:02:sno:Puedes subir más la<BR>oferta, ¿verdad?
++msg03:04:sno:No subestimes a un ama<BR>de casa.
++msg03:02:sno:¡Vamos, un poquito más!
++msg03:02:sno:¿No te parece demasiado<BR>poco?
++msg03:02:sno:Soy la que lleva las<BR>cuentas de la casa.<C>No puedo ceder tan<BR>fácilmente.
++msg03:02:sno:No puedo ceder tan<BR>fácilmente.
++msg03:03:sno:¿No me lo comprarías<BR>por algo más?
++msg03:01:sno:Ay, en realidad puedes<BR>pagarme más, ¿verdad?
++msg03:04:sno:Entre nosotras, ¿puedes<BR>subir un poquito más?
++msg03:01:sno:Sé un poquito más<BR>generosa.
++msg04:03:sno:¿No podrías bajarlo<BR>un poquito?
++msg04:03:sno:Puedes rebajarlo más,<BR>¿verdad?
++msg04:04:sno:No subestimes a un ama<BR>de casa.
++msg04:02:sno:¡Vamos, otra rebajita!
++msg04:02:sno:¿No te parece demasiado<BR>caro?
++msg04:02:sno:Soy la que lleva las<BR>cuentas de la casa.<C>No puedo ceder tan<BR>fácilmente.
++msg04:02:sno:No puedo ceder tan<BR>fácilmente.
++msg04:03:sno:¿No me lo venderías<BR>un poco más barato?
++msg04:01:sno:Ay, en realidad puedes<BR>rebajarme más, ¿verdad?
++msg04:04:sno:Entre nosotras, ¿puedes<BR>bajar un poquito más?
++msg04:01:sno:Ten una atención conmigo,<BR>anda.
++msg05:01:sno:De acuerdo. Ese precio<BR>está bien.
++msg05:01:sno:Sí, eso será más o menos.
++msg05:04:sno:Je, je. Hice una buena<BR>compra.
++msg05:04:sno:Qué buena compra hice.
++msg05:00:sno:Bueno, algo así me<BR>imaginaba.
++msg05:01:sno:Así está bien.
++msg05:01:sno:Por ahí debe de andar<BR>la cosa.
++msg05:01:sno:Está bien, gracias.
++msg05:01:sno:Sí, así está bien.
++msg05:01:sno:Tampoco voy a pedirte<BR>lo imposible, ¿no?<C>Está bien así.
++msg06:03:sno:...Me temo que eso es<BR>imposible.
++msg06:00:sno:No parece que haya nada<BR>que negociar.
++msg06:03:sno:No puede ser... Me voy.
++msg06:00:sno:Mejor busco otra tienda.
++msg07:00:sno:Ya veo que no hay margen<BR>para negociar...
++msg07:03:sno:Pensé que podríamos hablar<BR>un poquito más.
++msg08:00:sno:Eso no me interesa.
++msg08:00:sno:Yo no pedí nada de eso.
++msg08:03:sno:No es exactamente lo<BR>que quería.
++msg08:03:sno:Ay, qué problema...
++msg08:00:sno:Buscaba otra cosa,<BR>querida.
++msg08:03:sno:¿Será que no me<BR>entendiste?
++msg09:00:sno:Ya veo. Qué remedio,<BR>entonces.
++msg09:00:sno:Si no tienes, no hay<BR>nada que hacer.
++msg09:00:sno:Perdona la molestia.
++msg09:00:sno:Lo que no hay, no hay.
++msg09:01:sno:Si no tienes, está bien.
++msg09:03:sno:Ah... Y yo que creía<BR>que aquí sí habría.
++msg09:01:sno:Son cosas que pasan,<BR>no te preocupes.
++msg09:00:sno:Qué se le va a hacer...
++msg09:00:sno:Entiendo, querida.<BR>Si no hay, no hay.
++msg10:00:sno:Voy a buscar una tienda<BR>barata.
++msg10:00:sno:Voy a buscar una tienda<BR>más barata.
++msg10:00:sno:Probaré en otra tienda.
++msg10:03:sno:Por mucho que insista,<BR>no hay manera.
++msg10:03:sno:Una lástima, pero hasta<BR>aquí llegamos.
++msg10:00:sno:Iré a otro lado.
++msg10:00:sno:¿Será mejor ir a una<BR>tienda más grande?
++msg10:00:sno:Vine para nada...
++msg10:00:sno:Pensé que me lo dejarías<BR>más barato,<C>pero qué le vamos a hacer.
++msg11:00:sno:A ese precio no te lo<BR>puedo vender.
++msg11:00:sno:Probaré en otra tienda.
++msg11:00:sno:Me voy a otra parte.
++msg11:00:sno:Buscaré una tienda mejor.
++msg11:03:sno:Es una lástima, pero<BR>creo que insistir es<BR>perder el tiempo.
++msg11:00:sno:Creí que me pagarías<BR>un poquito más,<C>pero qué le vamos a hacer.
++msg12:00:sno:Quería comprar<BR><S>.
++msg12:00:sno:Estoy buscando<BR><S>...
++msg12:00:sno:¿Tendrás<BR><S><BR>por casualidad?
++msg12:00:sno:Resulta que necesito<BR><S>.
++msg12:00:sno:Ahora me hace falta<BR><S>.
++msg12:00:sno:Me urge conseguir<BR><S>.
++msg12:00:sno:En casa nos hace falta<BR><S>.
++msg13:01:sno:De acuerdo. Ese precio<BR>está bien.
++msg13:01:sno:Sí, eso será más o menos.
++msg13:04:sno:Je, je. Hice un buen<BR>negocio.
++msg13:04:sno:Qué buen negocio hice.
++msg13:00:sno:Bueno, algo así me<BR>imaginaba.
++msg13:01:sno:Así está bien.
++msg13:01:sno:Por ahí debe de andar<BR>la cosa.
++msg13:01:sno:Está bien, gracias.
++msg13:01:sno:Sí, así está bien.
++msg13:01:sno:Tampoco voy a pedirte<BR>lo imposible...<C>Está bien así.
++msg15:01:sno:Quisiera <D1><BR><S>.<C><DA> vuelvo.<BR>¿Me lo puedes preparar?
++msg15:03:sno:<DA> necesito<BR><D1> <S>.<C>¿Podrás tenerlo listo?
++msg15:00:sno:Necesito <D1><BR><S>.<C><DA> vuelvo.<BR>Déjamelo listo, ¿sí?
++msg16:01:sno:¿Ya preparaste mi pedido<BR>de <S>?
++msg16:01:sno:¿Tienes mi pedido de<BR><S>?
++msg17:03:sno:Ya veo... Qué se le<BR>va a hacer.
++msg17:03:sno:Ah... Y yo que creía<BR>que aquí sí habría.
++msg18:02:sno:Ni siquiera abren<BR>el día de mi encargo.<BR>Qué mala tienda.
++msg19:03:sno:Hoy no traje mucho<BR>dinero, querida.

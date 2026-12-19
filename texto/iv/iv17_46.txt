@@ -1,0 +1,65 @@
+@iv/iv17_46.ivt
+=1 22
++msg:1:1:¡Qué rico es cenar<BR>en la taberna!<KEY><W><C>
+=24 1
++msg:0:2:Sí. Aunque no podemos<BR>permitirnos hacerlo<BR>todas las noches.<KEY><W><C>
+=27 2
++msg:1:1:Ya entendííí. ¡Desde<BR>mañana me conformo<BR>con arroz con sal!<KEY><W><C>
+=30 1
++msg:0:2:...¡Tampoco he dicho eso!<KEY><W><C>
+=32 4
++msg:3:0:¡¿Qué?! ¡¿Dice que la ha<BR>visto?!<KEY><W><C>
+=37 16
++msg:1:1:...¿Qué pasará? Qué<BR>alboroto.<KEY><W><C>
++msg:0:2:Tratándose de una taberna,<BR>no es nada fuera de lo<BR>común...<KEY><W><C>
+=35 1
++msg:3:0:¡Vamos, haga memoria!<KEY>
++msg:3:0:¡¿O acaso pretende hacerse<BR>el desentendido?!<KEY><W><C>
+=21 1
++msg:0:2:Aunque parece que aquí<BR>hay algo más que un<BR>simple borracho.<KEY><W><C>
++msg:1:1:Parece que está buscando<BR>a alguien.<KEY><W><C>
+=62 31
++msg:1:1:Ah, Charme. ¿Usted<BR>también vino?<KEY><W><C>
+=94 26
++msg:2:4:¡¿R-Recette...?!<KEY><W><C>
+=21 1
++msg:1:1:¿Qué le pasa? ¿Qué hace<BR>ahí escondida...?<KEY><W><C>
+=123 6
++msg:1:1:¡¿Eh?! ¡¿Qué pasaaaa?!<KEY><W><C>
++msg:2:4:¡¡Shhh!! ¡Silencio!<KEY><W><C>
++msg:1:1:¿Mmmffff...?<KEY><W><C>
++msg:2:4:¡Te lo ruego, ni una<BR>palabra! ¿Entendido?<KEY><W><C>
++msg:1:1:Mmm, mmm...<KEY><W><C>
++msg:2:4:¿De verdad? ¡Ni una, eh!<KEY><W><C>
+=135 5
++msg:1:1:¡Puf! ¿Qué le pasó?<KEY>
++msg:1:1:¿Será que se olvidó<BR>la billetera?<KEY><W><C>
+=142 3
++msg:2:4:Ah, no, es que...<KEY><W><C>
+=91 2
++msg:1:1:No se preocupe. Parece<BR>que a Louie le pasa<BR>todo el tiempo.<KEY><W><C>
+=35 1
++msg:3:0:Que esa persona frecuenta<BR>este establecimiento<KEY>
++msg:3:0:¡es algo que ya tengo<BR>averiguado!<KEY>
++msg:3:0:¡¡Vamos, dígame dónde<BR>está!!<KEY><W><C>
+=153 14
++msg:2:4:Ah, Recette, gracias<BR>por preocuparte por mí.<KEY>
++msg:2:4:Pero de verdad que estoy<BR>bien...<KEY><W><C>
+=35 1
++msg:3:0:¡¿No estará acaso<BR>escondida?!<KEY>
++msg:3:0:¡Ya no caeré en sus<BR>trucos de siempre!<KEY><W><C>
+=172 22
++msg:2:4:Ay, ay, ay... ¡Recette,<BR>nos vemos luego!<KEY><W><C>
+=195 5
++msg:1:1:...<KEY>
++msg:1:1:¿Qué le habrá pasado<BR>a Charme?<KEY><W><C>
++msg:0:2:No sabría decirte. Parecía<BR>bastante alterada.<KEY><W><C>
++msg:1:1:¿Se sentiría mal?<KEY><W><C>
+=35 1
++msg:3:0:¡Por todos los cielos!<BR>¡¿Dónde se ha metido?!<KEY>
++msg:3:0:¡¡Princesaaaa!!<KEY><W><C>
+=207 2
++msg:0:2:...<KEY><W><C>
+=92 1
++msg:1:1:No será que... ¿verdad?<KEY><W><C>
+=212 8

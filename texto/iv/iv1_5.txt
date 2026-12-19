@@ -1,0 +1,15 @@
+@iv/iv1_5.ivt
+=1 12
++msg:0:2:¿Tienes un momento?<KEY><W><C>
+=14 10
++msg:1:1:¿Eh? ¿Qué pasa?<KEY><W><C>
+=2 1
++msg:0:2:Esa es la mesa que mejor<BR>se ve desde la calle.<KEY>
++msg:0:2:Ahí debes poner tu<BR>producto estrella, lo<BR>que más quieras vender.<KEY>
++msg:0:2:Es también la cara<BR>de nuestro negocio,<KEY>
++msg:0:2:así que pon especial<BR>cuidado al elegir qué<BR>vas a exponer.<KEY><W><C>
+=23 1
++msg:1:1:Ahhh, ya veo.<KEY>
+=36 2
++msg:1:1:¡Sí, entendido!<KEY><W><C>
+=39 6

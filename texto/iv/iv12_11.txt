@@ -1,0 +1,66 @@
+@iv/iv12_11.ivt
+=1 10
++msg:3:25:Je, je, je. No lo haces<BR>mal, monstruo.<KEY>
++msg:3:25:¡Pero yo tampoco puedo<BR>echarme atrás!<KEY><C><W>
+=13 2
++msg:3:0:¡Piiigaaaa!<KEY><C><W>
+=2 2
++msg:3:25:¡¡Toma esto!!<KEY><C><W>
+=19 22
++msg:3:25:¡¡Yaaaaah!!<KEY><C><W>
+=42 1
++msg:0:2:Lo está dando todo, pero<BR>lleva las de perder.<KEY>
++msg:0:2:¿Lo ayudamos?<KEY><C><W>
+=45 14
++msg:1:1:...Este...<KEY><C><W>
++msg:0:2:¿Pasa algo?<KEY><C><W>
+=61 3
++msg:3:25:¡Ja, ja, ja! ¡Voy a<BR>convertirme en un héroe<KEY>
++msg:3:25:para que mi hija vuelva<BR>a admirarmeeee!<KEY><C><W>
+=42 1
++msg:1:1:...<KEY><C><W>
+=39 1
++msg:3:25:¡Tu papá se está<BR>esforzando mucho,<BR>Recetteeee!<KEY><C><W>
+=70 24
++msg:0:2:¡¿Qué?!<KEY><C><W>
+=42 1
++msg:1:1:...<KEY><C><W>
+=97 2
++msg:1:1:V-vamos, tenemos prisa.<KEY>
+=100 1
++msg:1:1:¡Rápido, Tear, sigamos!<KEY><C><W>
+=42 1
++msg:0:2:¡¿Eh?! Un momento...<BR>¿Estás segura?<KEY><C><W>
+=104 1
++msg:1:1:Yo no vi nada de nada,<BR>nada de nada.<KEY>
++msg:1:1:Y menos a un señor<BR>peleando en calzoncillos<BR>y con máscara.<KEY><C><W>
+=107 1
++msg:0:2:...<KEY><C><W>
+=109 3
++msg:3:25:¡Guaaa! ¡Peligro! ¡El<BR>héroe está en peligro!<KEY><C><W>
++msg:3:25:¡Uaaah, escupe fuego!<BR>¡Quema, quema!<KEY><C><W>
++msg:3:25:¡Rayos! Se me olvidó<BR>comprar algo para<BR>recuperar PV.<KEY><C><W>
+=118 2
++msg:0:2:Este... ¿Estás segura<BR>de que no deberíamos<BR>ayudarlo?<KEY><C><W>
+=97 1
++msg:1:1:¡Está bien, está bien!<BR>¡Mientras no se muera,<BR>todo perfecto!<KEY><C><W>
+=107 1
++msg:0:2:Pues parece estar en un<BR>apuro bastante serio.<KEY><C><W>
+=38 2
++msg:3:25:¡Guah!<KEY>
++msg:3:25:...S-si hay alguien ahí,<BR>le ruego que le diga...<KEY>
++msg:3:25:a mi hija... que su padre<BR>luchó con valentía...<KEY><C><W>
+=131 3
++msg:0:2:Nos acercamos al<BR>desenlace.<KEY><C><W>
+=135 2
++msg:1:1:Qué vergüenza me da...<KEY><C><W>
+=39 1
++msg:3:25:...<KEY>
++msg:3:25:Zzz...<KEY><C><W>
+=141 4
++msg:1:1:¡Muy bien, en marcha! ¡Que<BR>estamos perdiendo tiempo!<KEY><C><W>
+=146 2
++msg:0:2:Ah, sí...<KEY><C><W>
+=149 4
++msg:3:25:Zzz...<KEY><C><W>
+=154 2

@@ -1,0 +1,33 @@
+@iv/iv10_4.ivt
+=1 21
++msg:4:19:¿Qué le ocurre, padre?<BR>Eso de que quiere hablar<BR>seriamente...<KEY><W><C>
+=23 1
++msg:1:26:...Sí, Alouette.<KEY>
++msg:1:26:Pensé que tú también<BR>debías saberlo...<KEY><W><C>
+=6 1
++msg:4:19:Qué raro oírle decir<BR>algo así, padre.<KEY><W><C>
+=23 1
++msg:1:26:El caso es que...<KEY><W><C>
+=30 7
++msg:4:19:...¿Qué está diciendo?<KEY>
++msg:4:19:¡¿Que han comprado<BR>nuestra empresa?!<KEY><W><C>
+=23 1
++msg:1:26:Sé que a ti también<BR>podría causarte problemas,<BR>pero...<KEY><W><C>
+=41 2
++msg:4:19:¡No lo permitiré! ¡De<BR>ninguna manera!<KEY>
++msg:4:19:¡Iré yo misma a poner<BR>las cosas en claro!<KEY><W><C>
+=45 4
++msg:1:26:...Alouette.<KEY><W><C>
+=50 11
++msg:3:20:...<KEY><W><C>
+=23 1
++msg:1:26:Ah, Prime... Cuida de<BR>Alouette, por favor.<KEY><W><C>
+=64 3
++msg:3:20:Sí, sí...<KEY>
++msg:3:20:Siendo un hada, puedo<BR>ir por ahí y hacer lo<BR>que me da la gana.<KEY>
++msg:3:20:Te lo debo a ti y te lo<BR>agradezco, pero...<KEY>
+=70 2
++msg:3:20:yo no puedo parar<BR>a la señorita.<KEY><W><C>
+=75 2
++msg:3:20:La única que podría<BR>pararla... seguramente<BR>sea...<KEY><W><C>
+=78 6

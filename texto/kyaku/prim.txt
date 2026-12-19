@@ -1,0 +1,76 @@
+@kyaku/prim.txt
+=1 61
++msg00:00:s50:¿Me compras esto, anda?
++msg00:01:s26:Oye... ¿No me comprarías<BR>esto?
++msg00:04:s23:¡Lo tenía bien guardado!<BR>Está bueno, ¿eh?
++msg00:01:s25:Esto de aquí...<BR>Cómpramelo.
++msg00:01:s50:Ya no necesito estooo.
++msg00:01:s22:¡Buenas! Tengo algo que<BR>quiero que me compres.
++msg01:03:s20:Ay, qué flojera. Hoy me<BR>toca hacer mandados.
++msg01:01:s48:¡Eh! Oye, ¿no me<BR>vendes eso?
++msg01:05:s52:¡Pero mira! ¡Justo lo<BR>que estaba buscando!
++msg01:04:s50:¡Buenasss! Dame esto.
++msg01:03:s20:Ay, qué flojera. Me<BR>mandaron a comprar esto.
++msg01:03:s19:Que venga la señorita<BR>en persona. Siempre me<BR>deja lo pesado...
++msg02:00:s37:Bueno, eso sirve.
++msg02:01:s38:Bueeeno, eso me vale.
++msg02:01:s39:Me conformaré con eso.
++msg02:01:s40:Me aguantaré con eso.
++msg02:00:s11:Sí, sí. Será eso, supongo.
++msg02:00:s01:Mmm... Sí, algo así será.
++msg02:01:s37:Seguro es eso, aunque ni<BR>idea, la verdad.
++msg03:02:s33:¡Muy pocooo! ¿Qué es eso?
++msg03:05:s27:¿Qué dices? ¡Ni de broma<BR>vale tan poco!
++msg03:07:s28:¿De qué hablas?<BR>¡Conmigo no te vas<BR>a pasar de lista!
++msg03:02:s35:¡Eso es muy poco! ¿Me<BR>tomas el pelo?
++msg03:02:s36:Pero si es poquísimo.<BR>¿Lo dices en serio?
++msg03:06:s34:¡Muy poco! A mí no<BR>me engañas.
++msg03:06:s45:¿De verdad crees que yo<BR>traería una baratija así?
++msg04:02:s29:Qué carooo. ¿En serio?
++msg04:02:s30:¡Ca-rí-si-mo!
++msg04:06:s31:Oye, oye, eso está caro...
++msg04:06:s32:Por donde lo mires,<BR>está carísimo...
++msg04:02:s46:¡Esto no vale tanto! ¿Qué<BR>parte no se entiende?
++msg04:02:s29:¡Carísimo! ¡Supercaro!
++msg04:02:s03:¿Qué es eso? ¡Qué carooo!
++msg04:03:s10:¿Pero qué clase de precio<BR>es eseee?
++msg05:01:s37:Bueno, por ahí andará.
++msg05:01:s38:Bueeeno, ¡me sirve!
++msg05:07:s04:¡Je, je, je! ¡Salió mejor<BR>de lo que pensaba!
++msg05:07:s05:¡Je! ¡Te gané por la mano!
++msg05:04:s23:Bueno, fue una buena<BR>compra.
++msg05:07:s04:¡Qué ganga, qué ganga!
++msg06:02:s41:¡¿De dónde voy a sacar<BR>tanto dinero?!
++msg06:05:s24:¡N-no pidas imposibles!
++msg06:02:s42:¿Estás tonta o qué?<BR>¡Ni loca compro eso!
++msg06:02:s18:Como comerciante eres<BR>un desastre.
++msg06:07:s19:¡Y se acabó! Muy mal,<BR>muy mal.
++msg07:06:s20:¡Qué pérdida de tiempo!
++msg07:06:s20:Ayyy, ya me cansé...
++msg08:03:s43:Eso no es.
++msg08:02:s44:¡Que nooo!
++msg08:03:s46:Mira que no entenderlo...
++msg08:03:s13:¿No puedes elegir algo que<BR>valga un poco más la pena?
++msg08:02:s09:¿Qué pasa? ¿No me<BR>entendiste?
++msg09:03:s09:Ayyy, así que no hay...
++msg09:01:s02:¿Y esto se hace llamar<BR>tienda de objetos?
++msg09:05:s24:¿Eeeh? ¿Ni eso tienes?
++msg10:06:s10:¡Me sale más barato<BR>comprar en Bicbashi!
++msg10:05:s31:¡Así no puedo comprar!
++msg10:00:s00:Conque no puedes ofrecer<BR>mejor precio...
++msg11:02:s33:¡¿Cómo quieres que te<BR>lo venda por eso?!
++msg09:02:s03:¿Qué es eso? ¡Ya, déjalo!
++msg09:06:s00:¡Cambié de idea! ¡Ya,<BR>dejémoslo!
++msg12:00:sno:¿Venden<BR><S>?
++msg13:04:s06:¡Ja, ja, lo logré!<BR>¡Me pagaste más de lo<BR>que pensaba!
++msg13:04:s07:¡Ja, ja, ja! ¡Es que no<BR>puedo parar de reír!
++msg13:01:s37:Bueno, por ahí andará...
++msg13:01:s40:Me conformaré con eso.
++msg13:03:s49:¿Qué pasa? Ya te lo vendí.<BR>¡No te devuelvo el dinero!
++msg15:01:s25:Quiero <D1><BR><S>.<C><DA> vengo<BR>a comprar. Tenlo listo.
++msg16:04:s50:¡Buenas! ¿Ya<BR>está mi pedido de<BR><S>?
++msg16:04:s47:¡Eh! Vengo por mi pedido<BR>de <S>.
++msg17:03:s05:¡Pero bueeeno!
++msg18:02:s05:Te hice un encargo,<BR>¿no? ¡Pues quédate en la<BR>tienda! En serio...
++msg19:03:s03:¿De verdad crees que yo<BR>llevo tanto dinero encima?
++msg19:06:s43:¡Dinero tengo! ¡Solo que<BR>hoy no lo traigo encima!

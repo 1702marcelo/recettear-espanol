@@ -1,0 +1,24 @@
+@iv/iv4_6.ivt
+=1 22
++msg:1:1:Bienveni...<KEY>
++msg:1:1:¡Ah, Tielle!<KEY><W><C>
+=25 3
++msg:2:6:Je, je...<KEY><W><C>
+=3 1
++msg:1:1:¿Qué pasa? Te ves muy<BR>contenta.<KEY><W><C>
+=31 9
++msg:2:6:¡Tachááán!<KEY><W><C>
+=41 23
++msg:1:1:Ah... Esto es...<KEY><W><C>
+=65 2
++msg:2:6:Antes solo podía explorar<BR>mazmorras con mi hermana,<KEY>
++msg:2:6:¡pero el otro día aprobé<BR>el examen y ya puedo<BR>ir solita!<KEY>
++msg:2:6:Y, oye, oye... Me dijeron<BR>que se dan tarjetas<BR>a quienes te ayudan.<KEY>
++msg:2:6:Así que pensé "¡Le<BR>daré una a Recette!"<BR>y te la traje.<KEY><W><C>
+=71 2
++msg:1:1:Así que era eso...<KEY>
+=74 4
++msg:1:1:Gracias, Tielle.<KEY><W><C>
+=79 3
++msg:2:6:¡Qué bueno que te gustó!<BR>¡Úsala cuando quieras!<KEY><W><C>
+=83 8

@@ -1,0 +1,47 @@
+@iv/iv8_2.ivt
+=1 13
++msg:4:0:...<KEY><W><C>
+=15 5
++msg:4:0:...<KEY><W><C>
+=21 7
++msg:4:0:...<KEY><W><C>
+=29 19
++msg:1:1:...Disculpe.<KEY><W><C>
+=49 30
++msg:4:0:Ay, ¿no nos conocemos<BR>de alguna parte?<KEY><W><C>
+=80 2
++msg:1:1:Sí, y creo que la otra<BR>vez pasó casi lo mismo.<KEY><W><C>
+=83 2
++msg:4:0:¡Vaya! ¿De veras?<KEY><W><C>
+=86 2
++msg:0:2:...En fin, esta vez<BR>también estamos en<BR>una mazmorra.<KEY><W><C>
+=89 15
++msg:4:0:¿Qué acaba de decir...?<KEY><W><C>
+=105 2
++msg:0:2:Ya me imaginaba que no se<BR>había dado cuenta...<KEY>
+=34 1
++msg:0:2:Está dentro de una<BR>mazmorra.<KEY><W><C>
+=110 3
++msg:4:0:Je, je, je... Pero si voy<BR>del mercado a mi casa.<KEY>
++msg:4:0:¿Ve? Hasta compré<BR>un puerro y todo.<KEY><W><C>
+=115 2
++msg:1:1:¡Guau, qué pedazo<BR>de puerro!<KEY><W><C>
+=118 3
++msg:4:0:Fue una muy buena compra.<KEY><W><C>
+=122 3
++msg:0:2:¡Pero qué importa<BR>el puerro!<KEY><W><C>
+=126 16
++msg:0:2:Creo que aquí falla<BR>algo más que el sentido<BR>de la orientación...<KEY><W><C>
+=110 2
++msg:4:0:Pensaba preparar sukiyaki<BR>para cenar.<KEY><W><C>
+=147 22
++msg:1:1:¡¿S-sukiyaki?!<KEY><W><C>
+=170 2
++msg:1:1:Qué suerte... Tear,<BR>¿y nosotras?<KEY><W><C>
+=173 2
++msg:0:2:Lo de siempre. Gachas<BR>de arroz con sal.<KEY><W><C>
+=176 1
++msg:1:1:Ayyyy...<KEY><W><C>
+=13 1
++msg:4:0:Je, je, je... Qué par<BR>tan divertido.<KEY><W><C>
+=181 11

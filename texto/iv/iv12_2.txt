@@ -1,0 +1,13 @@
+@iv/iv12_2.ivt
+=1 30
++msg:1:1:¡Bienvenida!<KEY><W><C>
+=32 1
++msg:4:10:...He venido.<KEY>
++msg:4:10:Hoy...<KEY><W><C>
+=35 1
++msg:4:10:...<KEY><W><C>
+=37 16
++msg:1:1:...¿Arma?<KEY><W><C>
+=54 4
++msg:0:2:¡¿Eh?!<KEY><W><C>
+=59 3

@@ -1,0 +1,94 @@
+@data/news.txt
+2 0 5	Caramelo
+2 12 33	Sube el precio de los caramelos.
+4 11 35	Sube el precio de las armas.
+5 12 35	Baja el precio de las armas.
+6 11 33	Sube el precio del equipo defensivo.
+7 12 33	Baja el precio del equipo defensivo.
+8 11 43	Sube el precio de los metales preciosos.
+9 12 43	Baja el precio de los metales preciosos.
+10 11 39	Sube el precio de los objetos de metal.
+11 12 39	Baja el precio de los objetos de metal.
+12 11 34	Sube el precio de los dulces.
+13 12 34	Baja el precio de los dulces.
+14 19 39	Sube el precio de los accesorios.
+15 20 39	Baja el precio de los accesorios.
+16 11 64	¡Mala cosecha! Sube el precio de la comida.
+17 12 32	Baja el precio de la comida.
+18 0 6	Espadas
+18 13 38	Sube el precio de las espadas.
+19 0 6	Espadas
+19 14 38	Baja el precio de las espadas.
+20 0 7	Dagas
+20 14 35	Sube el precio de las dagas.
+21 0 7	Dagas
+21 15 35	Baja el precio de las dagas.
+22 0 7	Escudos
+22 14 35	Sube el precio de los escudos.
+23 0 7	Escudos
+23 15 35	Baja el precio de los escudos.
+24 0 5	Corazas
+24 12 39	Sube el precio de las armaduras.
+25 0 5	Corazas
+25 13 39	Baja el precio de las armaduras.
+28 11 52	¡Los dulces causan furor entre las amas de casa!
+30 11 69	Empieza a refrescar. Abrígate bien si eres friolento.
+32 11 76	Las amas de casa descubren las finanzas y acaparan los metales preciosos.
+34 0 6	Espadas
+34 13 67	Las espadas se ponen de moda entre los hombres de buen gusto.
+36 11 79	Los objetos siniestros hacen furor entre los hombres.
+38 18 47	<I> es la nueva moda entre los hombres de éxito.
+40 18 59	¡Triunfa la dieta de <I> entre las amas de casa!
+42 18 39	¡<I> es lo último entre los ancianos!
+44 11 66	Los objetos sagrados causan furor entre los ancianos.
+46 0 11	Materiales
+46 24 56	¡Las niñas leen el futuro con <I>!
+48 0 4	Gorros
+48 11 55	El sol aprieta. ¡Cuidado con la insolación!
+50 0 5	Libros
+50 12 69	Las niñas se suman a la fiebre de la lectura.
+52 12 35	¡Se desploma el precio de <I>!
+53 12 61	¡Increíble caída en el precio de <I>!
+55 4 75	Ha desaparecido Tama. Es el gato de Bob.
+56 4 49	Encuentran sano y salvo a Tama. Bob ya tiene a su gato.
+58 4 54	La esposa del jefe del Gremio de Mercaderes lo está buscando.
+59 4 66	El tabernero ruega a los que beben a cuenta que paguen cuanto antes.
+60 4 79	La iglesia recuerda que está prohibido practicar o traer maleficios.
+61 4 69	Quien compró puerros en el mercado se olvidó del cambio.
+62 4 45	Avisa antes de salir de casa y cierra con llave.
+63 4 51	El Gremio de Aventureros recibe pedidos de misiones.
+64 4 61	Otro duro año de formación sacerdotal. Abandonos en masa.
+65 4 68	Ahorra agua. Cierra la llave mientras te cepillas los dientes.
+66 4 27	Probabilidad de cenar estofado hoy... 20 %
+67 4 64	¿Problemas con un aventurero? Acude al Gremio de Aventureros.
+68 4 47	¿Vas de compras? ¡En Bicbashi siempre te esperamos!
+69 4 65	Busco el primer número de la revista Entre copas.
+70 4 73	Cuidado con los que te presionan para comprar artículos carísimos.
+71 4 65	De la cuna a la lápida. ¡Bicbashi lo tiene todo!
+72 4 34	Tu horóscopo de hoy... Una pizca de buena suerte.
+73 4 78	Preocupa a los comensales la ola de fraudes en restaurantes de lujo.
+74 4 52	Se espera que la temporada de resfriados se retrase este año.
+75 4 64	Está por abrirse la temporada de pesca tradicional de pan de nuez.
+76 4 64	¿Se anunciará pronto otra entrega de la exitosa saga de las hermanas?
+77 4 64	Los vecinos desconfían de los últimos movimientos de la iglesia...
+78 4 26	Índice de mazmorras de hoy... 70 %
+79 4 55	Salen a la luz indicios de un conflicto entre razas en el norte.
+80 4 36	Cuida tus pertenencias en el mercado. Hay ladrones al acecho.
+81 4 78	¿Quieres ser aventurero? Consulta al Gremio de Aventureros.
+82 4 57	Quienes deseen instalarse en la ciudad deben pasar por la alcaldía.
+83 4 61	El Gremio de Aventureros advierte sobre falsos aventureros sin tarjeta.
+84 4 60	Se debatió en un simposio si la ciudad necesita aventureros.
+85 4 59	La plaza es de todos. Recoge tu basura.
+86 4 37	Ten mucho cuidado al caminar de noche.
+87 4 81	Carrera de carruajes con ruedas de rábano. ¡Hay rábano rallado por todas partes!
+88 4 82	Cobra fuerza la petición de llamar "pan de lonchera" a la tostada con huevo.
+89 4 87	Nace el comité de seguridad alimentaria entre grandes expectativas.
+90 4 79	¿Se está creando el pan de nuez omega? El fabricante lo niega.
+91 4 56	El Gremio de Mercaderes advierte contra las falsificaciones.
+92 4 74	¿Ves bien con tus lentes? Consulta a la óptica de la calle Oeste.
+93 4 50	El conflicto entre razas en el oeste parece llegar a su fin.
+94 4 27	Cuidado con el fuego en los días secos.
+95 4 81	Hoy hará sol o estará nublado. Lluvias aisladas con posibles tormentas.
+96 4 76	Exámenes en la Academia de Heartsease. Todos quieren estudiar mazmorras.
+97 4 59	¿En apuros? Financiera Terme te presta dinero en cualquier momento.
+98 4 90	La cadena Kojiyama sube sus previsiones de ventas y pisa los talones a Bicbashi.

@@ -1,0 +1,39 @@
+@ ivent/time01
+o 94 25 41 41 ffffff ffffff
+o 26 70 41 41 ffffff ffffff
+o 27 153 41 41 ffffff ffffff
+o 84 196 41 41 ffffff ffffff
+t 95 32 39 25 sol 10 Mañana
+t 27 78 39 25 sol 10 Mediodía
+t 28 161 39 25 sol 10 Tarde
+t 85 205 39 25 sol 10 Noche
+chip 148 114 43 25 252242 1b122b c4934a 5
+t 152 114 36 25 diat 13 Día
+@ ivent/time02
+o 96 42 62 29 c1110b fc210c ffffff 1.2
+t 97 42 60 29 ok 14,tilt=-4 ¡Sí!
+@ ivent/time03
+chip 148 55 43 25 252242 1b122b c4934a 5
+t 152 55 36 25 diat 13 Día
+p 114 137 94 34 fff5db 4
+p 118 169 78 4 fff4db 4
+t 113 135 98 40 turno 12.7,font,gap=14 Abrir la tienda|toma un turno
+@ ivent/news_bel
+x 48 0 154 64
+t 52 4 149 56 titular 21 Última hora
+@ ivent/bg_memory.bmp
+p 230 358 141 55 d8cbbe 3
+t 197 350 223 65 sepia 20,gap=28 ¡¡ESTÁ TODO|EN BLANCO!!
+@ ivent/bg_memory
+p 144 224 88 35 80eee0b2 2
+t 130 219 129 44 emph 12,gap=18 ¡¡ESTÁ TODO|EN BLANCO!!
+alpha 130 219 129 44 128
+@ ivent/bg_gameover.bmp
+material 88 282 70 45 8a713e 7d6535 90
+t 88 281 70 46 casa 13.5,gap=19,skew=0.08 Casa de|Recette
+@ ivent/bg_ichiba.bmp
+material 273 0 192 77 75421b b67940 3 268 -1 413 -1 465 23 465 76 263 4
+t 261 0 207 78 verdul 35,fit,p=5,skew=0.35,dy=-20,nocheck VERDULERÍA
+@ ivent/bg_ichiba2.bmp
+material 273 0 192 77 bc381d e67435 3 268 -1 413 -1 465 23 465 76 263 4
+t 261 0 207 78 verduv 35,fit,p=5,skew=0.35,dy=-20,nocheck VERDULERÍA

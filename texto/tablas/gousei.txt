@@ -1,0 +1,368 @@
+@data/gousei.txt
+2 5 12	Espada ostentosa
+2 18 9	Espada fina
+2 30 13	Cristal de hielo
+3 5 14	Navaja multiusos
+3 20 15	Daga artesanal
+3 38 7	Abanico de aleta
+4 5 12	Gran sacudidor
+4 18 16	Bastón de mago
+4 37 14	Rascaespaldas
+4 54 8	Ala de murciélago
+5 5 12	Arco de flores
+5 18 7	Arco largo
+5 28 9	Semilla medicinal
+6 5 12	Lanza de plata
+6 18 10	Lanza de hierro
+6 31 18	Reloj de estrellas
+7 5 11	Guante de poder
+7 17 12	Guantelete robusto
+7 32 5	Tarro de miel
+8 5 12	Garra mecánica
+8 18 10	Garra de hierro
+8 31 9	Tornillo enorme
+9 5 12	Lanzallamas
+9 18 10	Brazo de boxeo
+9 31 9	Carga de pólvora
+9 44 12	Cristal de fuego
+10 5 17	Traje aventurero
+10 23 13	Ropa resistente
+10 39 8	Bola de pelo
+11 5 9	Abrigo acolchado
+11 15 8	Gorro abrigado
+11 26 8	Bola de pelo
+11 37 14	Calentador natural
+12 5 15	Cota de malla
+12 21 17	Traje aventurero
+12 41 13	Amuleto popular
+12 57 8	Castaña espinosa
+13 5 12	Arnés de caballero
+13 18 10	Armadura de hierro
+13 31 10	Gato de la suerte
+14 5 17	Pulsera de dama
+14 23 12	Pulsera de hierro
+14 38 11	Espiral repelente
+15 5 10	Paellera
+15 16 9	Salvamanteles
+15 28 9	Aleta de tiburón
+15 40 12	Hongo expansivo
+16 5 9	Sombrero de Sam
+16 15 9	Sombrero de tela
+16 27 16	Bufanda tejida
+16 46 8	Bola de pelo
+17 5 13	Yelmo de caballero
+17 19 14	Casco de guerrero
+17 36 15	Estatua venerable
+17 54 11	Hígado de limo
+18 5 14	Amuleto misterioso
+18 20 14	Amuleto clásico
+18 37 12	Brote carnívoro
+18 52 11	Fluido de limo
+19 5 14	Collar de magia
+19 20 14	Collar de conchas
+19 37 14	Carbón ritual
+20 5 15	Capa de hiedra
+20 21 10	Capa de tela
+20 34 15	Tintero
+21 5 13	Bufanda de cuadros
+21 19 16	Bufanda tejida
+21 38 10	Palillo de dientes
+21 51 7	Aceite rojo
+22 5 13	Zapatos de sirena
+22 19 13	Botas de cuero
+22 35 13	Cristal de hielo
+23 5 12	Anillo sanador
+23 18 11	Anillo roto
+23 32 18	Base antiparálisis
+23 53 7	Frutos secos
+25 5 11	Cortatunes
+25 17 13	Espada de los Diez
+25 33 11	Cristal de viento
+25 47 12	Arroz con mariscos
+26 5 13	Serpentina
+26 19 9	Filo agudo
+26 31 13	Cristal de tierra
+27 5 12	Bastón espiritual
+27 18 12	Gran sacudidor
+27 33 12	Rollo caligrafiado
+27 48 14	Cristal de veneno
+28 5 11	Partemanzanas
+28 17 11	Arco de Cupido
+28 31 5	Manzana
+28 40 11	Cristal de viento
+29 5 12	Tridente sagrado
+29 18 10	Enseña del alma
+29 31 11	Candelero de plata
+29 45 18	Reloj de estrellas
+30 5 12	Puño destructor
+30 18 14	Guante del campeón
+30 35 9	Carga de pólvora
+30 48 7	Aceite rojo
+31 5 14	Garra despierta
+31 20 9	Garra hechizada
+31 32 11	Piedra de limo
+31 46 12	Grano de café
+32 5 13	Cañón de crisis
+32 19 10	Artefacto insólito
+32 32 17	Gema de parálisis
+32 52 9	Tornillo enorme
+33 5 10	Chaleco de gloria
+33 16 17	Traje aventurero
+33 36 11	Corazón peludo
+34 5 17	Hábito bendito
+34 23 10	Abrigo de Santa
+34 36 11	Talismán rasgado
+34 51 12	Cristal de vacío
+35 5 17	Coraza blanca
+35 23 16	Peto de caparazón
+35 42 11	Caparazón duro
+36 5 10	Placa sagrada
+36 16 15	Arnés de armadillo
+36 34 11	Piedra robusta
+37 5 11	Pulsera solar
+37 17 11	Pulsera de fuerza
+37 31 12	Cristal de fuego
+37 46 14	Calentador natural
+38 5 14	Escudo rúnico
+38 20 17	Escudo volcánico
+38 40 17	Coraza de insecto
+39 5 9	Gorro alado
+39 15 12	Zapatos de plumas
+39 30 8	Ala de murciélago
+39 42 9	Aleta de tiburón
+40 5 16	Yelmo de paladín
+40 22 13	Yelmo de caballero
+40 38 9	Casco de hueso
+40 50 11	Hígado de limo
+41 5 13	Amuleto milagroso
+41 19 11	Amuleto de tortuga
+41 33 13	Hierba pestilente
+41 49 11	Hielo perpetuo
+42 5 11	Dije rúnico
+42 17 14	Collar de magia
+42 34 10	Lágrima espectral
+43 5 13	Capa de cruzada
+43 19 12	Capa de druida
+43 34 12	200 samuráis
+43 49 10	Piedra de medusa
+44 5 16	Bufanda sagrada
+44 22 15	Bufanda del gremio
+44 40 4	Cola larga
+44 47 5	Tarro de miel
+45 5 14	Botas con alza
+45 20 12	Botas de combate
+45 35 11	Corazón peludo
+46 5 12	Anillo misterioso
+46 18 11	Anillo roto
+46 33 13	Hierba pestilente
+48 5 9	Botas a reacción
+48 15 14	Botas con alza
+48 32 10	Vitalmina L
+48 45 12	Anillo misterioso
+49 5 12	Incensario onírico
+49 18 13	Bastón aromático
+49 34 11	Espiral repelente
+49 49 14	Carbón ritual
+50 5 18	Caleidoscopio
+50 24 17	Pulsera de dama
+50 44 13	Pecera reluciente
+50 60 10	Piedra de medusa
+51 5 11	Ultrahamburguesa
+51 17 9	Tostada con huevo
+51 29 11	Gran katsudon
+51 43 9	Aleta de tiburón
+52 5 9	Tarta de manzana
+52 15 10	Paellera
+52 28 5	Tarro de miel
+52 36 7	Aceite rojo
+53 5 9	Pizza mixta
+53 15 13	Pollo asado
+53 31 12	Brote carnívoro
+53 46 9	Semilla medicinal
+54 5 13	Tronco navideño
+54 19 13	Barra de chocolate
+54 35 12	Grano de café
+54 51 7	Frutos secos
+55 5 11	Menú infantil
+55 17 12	Arroz de camarón
+55 32 13	Flan de mango
+55 48 12	Hongo expansivo
+56 5 17	Poción de Idaten
+56 23 13	Base medicinal
+56 39 11	Cristal de viento
+57 5 17	Poción de Raijin
+57 23 13	Base medicinal
+57 39 12	Cristal de fuego
+58 5 16	Poción de Fujin
+58 22 13	Base medicinal
+58 38 13	Cristal de hielo
+59 5 15	Piso celestial
+59 21 17	Coraza de insecto
+59 41 5	Pedernal
+59 49 13	Cristal de tierra
+60 5 15	Pared de 8 bits
+60 21 9	Gramófono antiguo
+60 33 10	Palillo de dientes
+61 5 14	Pupitre escolar
+61 20 15	Niños que saludan
+61 38 9	Tornillo enorme
+62 5 17	Pared de fiesta
+62 23 13	Pared de estuco
+62 39 15	Capa de hiedra
+62 57 8	Bola de pelo
+63 5 12	Altar
+63 18 11	Vara de disciplina
+63 33 15	Niños que saludan
+63 51 14	Rascaespaldas
+64 5 12	Alfombra de tigre
+64 18 11	Garra anfibia
+64 32 10	Gato de la suerte
+64 45 8	Bola de pelo
+66 5 10	Excalibur
+66 16 9	Sable de arco
+66 28 12	Cristal de fuego
+67 5 10	Daga invisible
+67 16 4	Atu
+67 23 11	Cristal de viento
+68 5 16	Vara restaurada
+68 22 15	Vara de astrónomo
+68 40 11	Vara de cristal
+68 54 16	Cristal de sombra
+69 5 12	Arco de luna
+69 18 9	Kaus Media
+69 30 12	Cristal de vacío
+70 5 11	Multumura
+70 17 6	Lesath
+70 26 12	Caña del anciano
+70 41 17	Gema de parálisis
+71 5 12	Puño de hombre
+71 18 12	Fuerza
+71 33 11	Piedra de limo
+71 47 11	Piedra robusta
+72 5 11	Garra del olvido
+72 17 10	Devoralmas
+72 30 9	Lemegeton
+72 42 11	Corazón peludo
+73 5 10	Artífice del caos
+73 16 12	Mesías
+73 31 10	Elixir de Susanoo
+73 44 14	Cristal de veneno
+74 5 10	Traje de panda
+74 16 13	Perfección
+74 32 8	Bola de pelo
+74 44 14	Carbón ritual
+75 5 10	Gabán del puerto
+75 16 11	Abrigo de Goetia
+75 30 14	Calentador natural
+76 5 13	Barrera puntual
+76 19 14	Belenus
+76 36 7	Abanico de aleta
+76 46 17	Coraza de insecto
+77 5 11	Traje de combate
+77 17 14	Guardiana
+77 34 16	Escama ígnea
+77 53 11	Piedra robusta
+78 5 15	Fortuna
+78 21 14	Aureola de ángel
+78 38 18	Reloj de estrellas
+79 5 12	Escudo de ámbar
+79 29 13	Cristal de tierra
+80 5 11	Sombrero con moño
+80 28 15	Tintero
+81 5 17	La fortaleza
+81 23 6	Areus
+81 32 17	Coraza de insecto
+82 5 13	Amuleto ancestral
+82 19 10	Amuleto de maná
+82 32 12	Anillo misterioso
+83 5 12	Botas cohete
+83 18 9	Botas a reacción
+83 30 18	Caleidoscopio
+84 5 15	Olla de sumo
+84 21 12	Arroz con mariscos
+84 36 7	Langosta
+84 46 9	Aleta de tiburón
+86 5 14	Cielo y Tierra
+86 20 10	Excalibur
+86 33 10	Filo del soberano
+86 46 12	Emblema de fuego
+87 5 15	Paranoia
+87 21 10	Daga invisible
+87 34 14	Dimensión
+87 51 12	Emblema de agua
+88 5 12	Cataclismo
+88 18 16	Vara restaurada
+88 37 12	Necronomicón
+88 52 12	Emblema de tierra
+89 5 15	Flecha mortal
+89 21 12	Arco de luna
+89 36 12	Arco del abismo
+89 51 10	Gran colmillo
+90 5 14	Flores al viento
+90 20 11	Multumura
+90 34 14	Lanza infernal
+90 51 15	Caña de arrastre
+91 5 10	Legión espectral
+91 16 12	Puño de hombre
+91 31 13	Dios y demonio
+91 47 10	Elixir de Susanoo
+92 5 15	Vida y muerte
+92 21 11	Garra del olvido
+92 35 13	Garra del caído
+92 51 10	Cuerno negro
+93 5 12	Sin igual
+93 18 12	Pandora
+93 33 9	Cuerno dorado
+93 45 16	Escama ígnea
+94 5 16	Porte majestuoso
+94 22 10	Traje de panda
+94 35 12	Vestido de fénix
+94 50 9	Anillo del alma
+95 5 11	Desfile espectral
+95 17 10	Gabán del puerto
+95 30 15	Abrigo de Fausto
+95 48 16	Cristal de sombra
+96 5 14	Mil flores
+96 20 13	Barrera puntual
+96 36 14	Peto del lamento
+96 53 11	Emblema de viento
+97 5 16	Inexpugnable
+97 22 11	Traje de combate
+97 37 12	Bishamón
+97 52 14	Última Vitalmina
+98 5 12	Cuatro estaciones
+98 18 15	Fortuna
+98 36 15	Pulsera de Nevan
+98 54 11	Cuerno de guiverno
+99 5 9	Dominio absoluto
+99 15 12	Escudo de ámbar
+99 30 13	Escudo de ogro
+99 46 16	Escama ígnea
+100 5 16	Inocencia
+100 22 11	Sombrero con moño
+100 36 15	Capucha sombría
+100 54 11	Emblema de dinero
+101 5 13	Reino ideal
+101 19 17	La fortaleza
+101 39 11	Asura
+101 53 16	Castillo diminuto
+102 5 9	El universo
+102 15 13	Amuleto ancestral
+102 31 13	Talismán oscuro
+102 47 12	Cristal de vacío
+103 5 15	Eterno retorno
+103 21 15	Magatama sagrado
+103 39 16	Collar del mal
+103 58 10	Lágrima espectral
+104 5 13	Inmensidad
+104 19 13	Capa imperial
+104 35 16	Ala de dracozombi
+104 54 10	Piedra blanda
+105 5 14	Espíritu de lucha
+105 20 13	Corazón de Diana
+105 36 15	Bufanda de Sariel
+105 54 11	Emblema de comida
+106 5 13	Paso libre
+106 19 12	Correcaminos
+106 34 12	Zuecos de hierro
+106 49 14	Tacones de luz

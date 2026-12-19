@@ -1,0 +1,59 @@
+@iv/iv1_21.ivt
+=1 30
++msg:4:1:Oye, Tear... ¿No te<BR>olvidas de nada?<KEY><C><W>
+=32 12
++msg:3:2:No. Tampoco traje gran<BR>cosa cuando vine...<KEY><W><C>
+=29 1
++msg:4:1:Ah, claro...<KEY><C><W>
+=42 2
++msg:3:2:...Bueno, será mejor<BR>que me vaya.<KEY><W><C>
+=50 2
++msg:4:1:Sí... Gracias por todo,<BR>Tear.<KEY><C><W>
+=43 1
++msg:3:2:...<KEY>
+=55 2
++msg:3:2:Adiós, Recette. Espero<BR>que llegues a ser<BR>una gran tendera.<KEY><W><C>
+=58 4
++msg:4:1:Ah...<KEY><C><W>
+=63 5
++msg:4:1:¡Teeeear!<KEY><C><W>
+=69 61
++msg:3:2:¿Eh? Se te cayó algo.<KEY><W><C>
+=131 5
++msg:3:2:¿Qué son todos estos<BR>papeles...?<KEY><W><C>
+=137 22
++msg:4:1:¡Ah!<KEY><C><W>
+=160 5
++msg:4:1:Eeeh... Eso es...<KEY><C><W>
+=166 6
++msg:3:2:Inventario, asientos,<BR>cuentas, balances, libro<BR>mayor, auxiliares...<KEY>
++msg:3:2:...Pero si esto es...<KEY><C><W>
+=29 1
++msg:4:1:O-oye, Tear, verás...<KEY><C><W>
+=177 3
++msg:3:2:¡Con la de veces que te<BR>pedí que los llevaras<BR>al día...!<KEY>
+=182 5
++msg:3:2:¡¡ESTÁ TODO EN BLANCO!!<KEY><C><W>
+=188 17
++msg:4:1:Es que... sí pensaba<BR>hacerlo, de verdad,<BR>pero...<KEY>
++msg:4:1:Lo que puedo hacer hoy<BR>también lo puedo hacer<BR>mañana, ¿no?<KEY>
+=207 2
++msg:4:1:Y cuando me quise dar<BR>cuenta, ya no sabía<BR>por dónde empezar...<KEY><C><W>
+=210 2
++msg:3:2:...Basta de excusas.<KEY><C><W>
+=213 3
++msg:4:1:P-perdón...<KEY><W><C>
+=217 2
++msg:3:2:¡En fin! Ahora mismo<BR>revisaremos el inventario<BR>y las ganancias.<KEY>
++msg:3:2:¡Vamos, vuelve enseguida<BR>a la tienda!<KEY><W><C>
+=221 16
++msg:4:1:¿Eh?... ¿Tear?<KEY><W><C>
+=238 16
++msg:3:2:...Lo que quiero decir<BR>es que,<KEY>
++msg:3:2:si me voy, la tienda<BR>se irá a pique en dos<BR>días, ¿verdad?<KEY>
++msg:3:2:¡Todavía te queda mucho<BR>que aprender y voy a ser<BR>muy exigente!<KEY><W><C>
+=137 2
++msg:4:1:Ah...<KEY><W><C>
+=260 3
++msg:4:1:¡¡Sí!!<KEY><W><C>
+=264 26

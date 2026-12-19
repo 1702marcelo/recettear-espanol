@@ -1,0 +1,15 @@
+@iv/iv2_6.ivt
+=1 21
++msg:1:1:...A ver, ¿qué tenía<BR>que hacer hoy?<KEY><W><C>
+=24 2
++msg:0:2:Lo que tú quieras.<KEY>
++msg:0:2:Si te pones detrás<BR>del mostrador, podrás<BR>abrir la tienda.<KEY>
++msg:0:2:También puedes volver<BR>a acomodar la mercancía<KEY>
++msg:0:2:o salir a la ciudad<BR>a comprar más.<KEY><W><C>
+=30 15
++msg:1:1:Uy... Si me dices tantas<BR>cosas de golpe, yo...<KEY><W><C>
+=3 1
++msg:0:2:Se aprende con la<BR>práctica. Empieza<BR>por hacer algo.<KEY><W><C>
+=21 1
++msg:1:1:S-sí...<KEY><W><C>
+=52 6

@@ -1,0 +1,25 @@
+@iv/iv16_6.ivt
+=1 12
++msg:1:1:Parece que no hay nadie.<KEY><W><C>
+=14 10
++msg:2:4:¿Y yo qué, corazón?<KEY><W><C>
+=25 13
++msg:0:2:Ahí estaba...<KEY>
++msg:0:2:Se confunde tanto<BR>con el decorado que no<BR>la había visto.<KEY><W><C>
+=40 2
++msg:2:4:Ayyy, qué cosas tan<BR>feas me dices.<KEY>
++msg:2:4:Si vas por ahí diciendo<BR>esas cosas,<KEY>
++msg:2:4:¡no te cuento la última<BR>novedad en licores<BR>deliciosos!<KEY><W><C>
+=45 2
++msg:0:2:¡No tengo el menor interés<BR>en esa información!<KEY><W><C>
+=48 2
++msg:2:4:Últimamente hay uno<BR>que llaman "ponshu"...<KEY><W><C>
+=51 3
++msg:0:2:¿No dijo que no me lo<BR>contaría?<KEY><W><C>
+=23 1
++msg:2:4:La verdad es que el ponshu<BR>se hace con arroz y...<KEY><W><C>
+=57 3
++msg:0:2:¡Le estoy diciendo<BR>que no me interesa esa<BR>información!<KEY><W><C>
+=61 15
++msg:1:1:Je, je...<KEY><W><C>
+=77 11

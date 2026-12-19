@@ -1,0 +1,29 @@
+@iv/iv1_1.ivt
+=1 22
++msg:0:2:...Sigue dormida.<KEY><W><C>
+=24 14
++msg:0:2:¿Acaso no se da cuenta<BR>de lo importante que es<BR>el día de hoy?<KEY><W><C>
+=39 25
++msg:1:1:Mmmñam... Ya no me cabe<BR>ni un bocado más...<KEY><C><W>
+=50 13
++msg:1:1:Mmm... Pero para los<BR>dulces tengo otro<BR>estómago...<KEY><C><W>
+=79 2
++msg:0:2:...<KEY><C><W>
+=82 4
++msg:0:2:¡¡DESPIERTAAA!!<KEY><C><W>
+=87 9
++msg:1:1:¡¿Eh?! ¿Q-qué pasa?<KEY><C><W>
+=97 24
++msg:1:1:Ah... Tear. Buenos<BR>díaaas...<KEY><C><W>
+=10 1
++msg:0:2:¡Nada de "buenos díaaas"!<KEY>
++msg:0:2:¿Hasta cuándo piensas<BR>dormir? ¡Hoy abrimos<BR>la tienda!<KEY><C><W>
+=126 2
++msg:1:1:Ah, es verdad.<KEY><C><W>
+=129 16
++msg:0:2:De veras...<KEY>
+=16 1
++msg:0:2:Ve a lavarte la cara<BR>y baja enseguida a la<BR>tienda, por favor.<KEY><C><W>
+=149 3
++msg:1:1:¡Sí, ya vooooy!<KEY><C><W>
+=153 8

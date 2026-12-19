@@ -1,0 +1,31 @@
+@iv/iv6_3.ivt
+=1 17
++msg:1:1:¡Paquete entregado!<BR>¡Hasta lueguito!<KEY><W><C>
+=21 11
++msg:0:2:Con eso terminamos el<BR>encargo sin problemas.<KEY><W><C>
+=33 5
++msg:1:1:¡Sí!<KEY>
+=39 1
++msg:1:1:Pero quién se iba<BR>a imaginar que el paquete<BR>traía eso...<KEY><W><C>
+=41 15
++msg:0:2:De veras, ese jefe<BR>del gremio...<KEY><W><C>
+=58 2
++msg:1:1:Sea como sea, ¡misión<BR>cumplida!<KEY><W><C>
+=61 3
++msg:0:2:Así es...<KEY><W><C>
+=65 2
++msg:0:2:...¿Eh?<KEY><W><C>
+=68 2
++msg:1:1:¿Qué pasa?<KEY><W><C>
+=30 1
++msg:0:2:Nada... Ese de ahí es...<KEY><W><C>
+=73 5
++msg:1:1:Ah...<KEY>
++msg:1:1:Es el señor de la taberna,<BR>¿no? El que debe tanto<BR>dinero.<KEY><W><C>
+=30 1
++msg:0:2:Sí. ¿Qué hará ahí,<BR>escondido detrás<BR>del muro...?<KEY><W><C>
+=82 2
++msg:1:1:Mmm... ¡Aquí hay algo<BR>sospechoso!<KEY><W><C>
+=86 4
++msg:0:2:¡Ah, espera!<KEY><W><C>
+=91 6

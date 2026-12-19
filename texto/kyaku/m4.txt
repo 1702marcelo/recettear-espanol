@@ -1,0 +1,62 @@
+@kyaku/m4.txt
+=1 5
++msg00:00:sno:Venía a venderte esto,<BR>hija.
++msg00:03:sno:Con la pensión sola,<BR>cuesta llegar a fin<BR>de mes.
++msg00:01:sno:¿No querrías comprarme<BR>esto?
++msg01:01:sno:¿Me darías esto, hija?
++msg01:01:sno:¿Me vendes esto?
++msg01:04:sno:Andaba yo buscando esto.
++msg01:04:sno:¡Esto es, esto!
++msg01:00:sno:Me lo encargó mi nuera.
++msg02:01:sno:¡Eso, eso!
++msg02:04:sno:¡Oh, eso es!
++msg03:03:sno:¿No lo comprarías<BR>por algo más?
++msg03:00:sno:Qué poquito, hija.
++msg03:03:sno:¿Tan poco vale?
++msg03:03:sno:Eso es demasiado poco.
++msg03:03:sno:¿No podría ser algo más?
++msg03:03:sno:¿No me pagarías un poquito<BR>más, hija?
++msg03:03:sno:¿Es algo de tan poco<BR>valor?
++msg03:00:sno:¿No se puede subir<BR>un poco?
++msg04:03:sno:Quisiera que me lo<BR>dejaras más barato.
++msg04:03:sno:¿Tanto cuesta?
++msg04:02:sno:¡Caro, caro! ¡Más<BR>barato, hija!
++msg04:03:sno:Es demasiado caro. ¿No me<BR>harías una rebajita?
++msg04:03:sno:¿Es tan caro? ¿No podría<BR>ser menos?
++msg04:03:sno:A ese precio no lo<BR>puedo comprar.
++msg04:03:sno:¿No me lo rebajarías<BR>un poquito, hija?
++msg04:03:sno:¿Es algo tan costoso?
++msg04:00:sno:¿No se puede bajar<BR>un poco?
++msg05:01:sno:Ese precio estará bien.
++msg05:01:sno:Qué remedio, hija.
++msg05:00:sno:Creo que me conformaré<BR>con ese precio.
++msg05:01:sno:Qué buen negocio hice.
++msg05:00:sno:...Bueno, por ahí andará.
++msg06:03:sno:Eso es imposible.
++msg06:03:sno:...Este viejo se va<BR>a casa.
++msg06:02:sno:¡Ni hablar!
++msg07:03:sno:Eso es imposible.
++msg07:03:sno:...Este viejo se va<BR>a casa.
++msg07:03:sno:Ni hablar...
++msg08:03:sno:No es eso, hija.
++msg08:03:sno:No lo necesito.
++msg08:00:sno:No quiero nada de eso.
++msg09:03:sno:¿No había...?
++msg09:03:sno:Si no hay, qué se le<BR>va a hacer.
++msg10:00:sno:No va a poder ser.
++msg10:03:sno:De ninguna manera, hija.
++msg11:00:sno:Por eso no lo vendo.
++msg11:03:sno:De ninguna manera, hija.
++msg12:00:sno:Quisiera comprar<BR><S>.
++msg12:00:sno:¿No tendrás<BR><S>?
++msg12:04:sno:Mi nieta me pide<BR><S>.
++msg12:00:sno:Quería comprar<BR><S>.
++msg13:01:sno:Entendido, entendido.
++msg13:00:sno:Por ahí andará.
++msg13:00:sno:Eso debe de valer.
++msg13:00:sno:Bueno... Sí, algo así.
++msg15:00:sno:Quisiera <D1><BR><S>...<C><DA> vendré a<BR>comprar. ¿Me lo preparas?
++msg16:00:sno:¿Ya está mi pedido de<BR><S>?
++msg17:03:sno:Qué remedio, hija.
++msg18:02:sno:¡No estabas el día<BR>de mi encargo! Eso no<BR>está bien, hija.
++msg19:03:sno:Este viejo... no tiene<BR>tanto dinero.

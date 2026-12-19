@@ -1,0 +1,97 @@
+@iv/iv12_20.ivt
+=1 20
++msg:2:1:Ah... Lo logramos,<BR>volvimos.<KEY>
+=22 2
++msg:2:1:...Estoy tan, pero tan<BR>cansadaaa...<KEY><W><C>
+=25 18
++msg:2:1:Alouette y las demás<BR>también salieron bien.<KEY><W><C>
+=44 3
++msg:4:19:...<KEY><W><C>
+=48 2
++msg:2:1:¿Qué pasa, Alouette?<KEY><W><C>
+=46 1
++msg:4:19:En esta ocasión...<BR>Bueno... Este...<KEY><W><C>
+=3 1
++msg:2:1:...¿Sí?<KEY><W><C>
+=55 2
++msg:4:19:...<KEY>
+=58 2
++msg:4:19:¡N-no creas que me<BR>siento en deuda contigo<BR>por las molestias!<KEY>
++msg:4:19:Y-yo sola podría haber<BR>resuelto algo así...<KEY>
+=62 1
++msg:4:19:¡Que no se te suba<BR>a la cabeza!<KEY><W><C>
+=64 14
++msg:2:1:Sí... Tendré cuidado.<KEY><W><C>
+=46 1
++msg:4:19:¡Más te vale! ¡Y aunque<BR>nos hayan arrebatado<BR>Bicbashi,<KEY>
++msg:4:19:yo misma la recuperaré en<BR>un abrir y cerrar de ojos!<KEY>
+=82 1
++msg:4:19:¡Vamos! ¡No es momento<BR>de perder el tiempo aquí!<KEY>
+=84 2
++msg:4:19:¡En marcha!<KEY><W><C>
+=87 19
++msg:3:20:...Ay, ay.<KEY>
+=107 1
++msg:3:20:Aunque diga eso,<BR>la señorita les está muy<BR>agradecida... Gracias.<KEY><W><C>
+=110 2
++msg:4:19:¡Prime! ¿Qué estás<BR>haciendo?<KEY><W><C>
+=113 2
++msg:3:20:Sí, sí, ya voy...<KEY>
+=116 1
++msg:3:20:¡Hasta otra! ¡Voy<BR>a pasarme por la tienda<BR>a comprar algo!<KEY><W><C>
+=3 1
++msg:1:2:Aquí la esperamos.<KEY><W><C>
+=120 5
++msg:2:1:Nunca cambian, ¿eh?<KEY><W><C>
+=126 1
++msg:1:2:En efecto.<KEY><W><C>
+=128 12
++msg:2:1:¡Ah, Arma! Gracias<BR>por lo de hoy...<KEY><W><C>
+=141 2
++msg:4:10:Soy yo quien debe dar<BR>las gracias...<KEY>
+=145 1
++msg:4:10:Toma...<KEY><W><C>
+=147 12
++msg:2:1:¡¿Eh?! ¡¿Una tarjeta?!<KEY>
++msg:2:1:¿Cuándo...? Espera,<BR>¡no me digas que...!<KEY><W><C>
+=161 2
++msg:4:10:No hice trampa. La<BR>conseguí por la vía<BR>oficial.<KEY><W><C>
+=164 15
++msg:2:1:Ja, ja... Ah, bueno.<KEY><W><C>
+=180 5
++msg:2:1:¡Gracias, Arma!<BR>Seguiremos haciendo<BR>cosas juntas, ¿sí?<KEY><W><C>
+=141 2
++msg:4:10:...Ahora tengo tiempo<BR>libre. Cuando quieras.<KEY><W><C>
+=190 5
++msg:2:1:...<KEY>
++msg:2:1:¿Nos vamos a casa<BR>nosotras también?<KEY><W><C>
+=197 6
++msg:1:2:...<KEY><W><C>
+=204 5
++msg:2:1:Tear... ¿Qué te pasa?<KEY><W><C>
+=210 2
++msg:1:2:...Yo...<KEY>
++msg:1:2:Ya no puedo volver a la<BR>Financiera Terme...<KEY>
++msg:1:2:Si se sabe que desobedecí<BR>a un humano, tampoco podré<BR>ir con las hadas.<KEY>
+=216 1
++msg:1:2:...Me quedé sin un lugar<BR>al que volver.<KEY><W><C>
+=46 1
++msg:2:1:Tear...<KEY><W><C>
+=220 3
++msg:2:1:¡Oye, tú!<KEY><W><C>
+=224 2
++msg:1:2:...¿Recette?<KEY><W><C>
+=46 1
++msg:2:1:¡Si tienes un hogar<BR>aquí mismo, Tear!<KEY>
++msg:2:1:¡Y no me vengas con que no<BR>te habías dado cuenta!<KEY><W><C>
+=230 2
++msg:1:2:Pero... yo...<KEY><W><C>
+=233 2
++msg:2:1:¡Vamos juntas!<KEY>
++msg:2:1:Al lugar donde todos se<BR>reúnen... y donde tenemos<BR>nuestro hogar.<KEY>
++msg:2:1:¡A Recettear!<KEY><W><C>
+=224 2
++msg:1:2:...Recette.<KEY><W><C>
+=243 3
++msg:1:2:Tienes razón...<KEY><W><C>
+=247 27

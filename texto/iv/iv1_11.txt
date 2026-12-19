@@ -1,0 +1,9 @@
+@iv/iv1_11.ivt
+=1 6
++msg:2:11:Aquí en el gremio siempre<BR>podrás comprar mercancía<BR>a precio fijo.<KEY>
++msg:2:11:Vendemos sobre todo<BR>útiles para aventureros<BR>y artículos para tiendas.<KEY>
++msg:2:11:Eso sí, aquí no tenemos<BR>objetos raros.<KEY>
++msg:2:11:Para eso, busca en las<BR>mazmorras o cómpraselos<BR>a tus clientes.<KEY>
++msg:2:11:¡Ah, sí! También compramos<BR>lo que ya no necesites.<KEY>
++msg:2:11:Pero pagamos poco.<BR>Quizá te convenga más<BR>venderlo en tu tienda.<KEY><W><C>
+=18 1

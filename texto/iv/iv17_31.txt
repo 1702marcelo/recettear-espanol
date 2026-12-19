@@ -1,0 +1,28 @@
+@iv/iv17_31.ivt
+=1 22
++msg:1:1:Dicen que en la taberna<BR>hay una señora que da<BR>consejos.<KEY><W><C>
+=21 1
++msg:0:2:¿Consejos sobre la vida?<BR>Muchos adivinos se<BR>dedican a eso.<KEY>
++msg:0:2:...Pero ¿en una taberna?<KEY><W><C>
++msg:1:1:Cuentan que resuelve<BR>un problema tras otro,<BR>sea el que sea.<KEY>
+=29 2
++msg:1:1:Da un poquito de<BR>curiosidad, ¿no?<KEY><W><C>
+=32 15
++msg:2:4:...<KEY>
++msg:2:4:Últimamente está pasando<BR>algo raro...<KEY><W><C>
+=49 10
++msg:0:11:Oye, quería pedirte<BR>un consejo.<KEY><W><C>
+=60 2
++msg:2:4:Sí, sí, te escucho.<BR>Cuéntame.<KEY><W><C>
+=21 1
++msg:0:11:Le tengo tanto miedo<BR>a mi mujer que no puedo<BR>ni beber en paz.<KEY><W><C>
+=66 2
++msg:2:4:Ah, mira, a una mujer<BR>basta con ponerla un<BR>poquito de buen humor...<KEY><W><C>
+=69 1
++msg:2:4:...En fin, con eso<BR>estará todo bien.<KEY><W><C>
+=71 2
++msg:0:11:¡Oh, ya veo! ¡Voy<BR>a probarlo ahora mismo!<KEY><W><C>
+=74 5
++msg:2:4:...<KEY>
++msg:2:4:Últimamente no hago otra<BR>cosa. ¿Qué estará pasando?<KEY><W><C>
+=81 5

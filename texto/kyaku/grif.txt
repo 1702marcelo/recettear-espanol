@@ -1,0 +1,68 @@
+@kyaku/grif.txt
+=1 27
++msg00:00:s16:¡Cómprame esto!
++msg00:00:s18:¿Puedes comprarlo?
++msg00:05:s18:¿Se puede vender... esto?
++msg00:06:s16:Donde viven los humanos,<BR>sin dinero no se puede<BR>hacer nada.
++msg00:00:s16:Te dejaré comprarme esto.
++msg01:00:s17:¡Véndeme esto!
++msg01:00:s17:Esto... Te dejaré que me<BR>lo vendas.
++msg01:04:s15:Todo sigue igual...<BR>Véndeme esto.
++msg02:01:s05:Eso servirá... ¿Cuánto?
++msg02:01:s05:Bueno, me sirve.
++msg02:01:s05:Sí, eso servirá.
++msg02:01:s09:Bien... ¿Cuánto?
++msg02:06:s09:Está bien. Me conformaré<BR>con eso.
++msg03:02:s13:¿De qué hablas? Esto debe<BR>de valer mucho más.
++msg03:06:s19:Demasiado poco.
++msg03:02:s13:Imposible que valga<BR>tan poco.
++msg03:02:s08:¡¿Qué clase de precio<BR>es ese?! ¿Crees que te<BR>traje una imitación?
++msg03:02:s08:Puedes ofrecer más.
++msg03:06:s19:Jamás traería una baratija<BR>semejante.
++msg04:02:s13:¿De qué hablas? Esto debe<BR>de ser más barato.
++msg04:02:s08:¡Qué disparate! ¡Es<BR>carísimo!
++msg04:02:s08:Imposible que cueste<BR>tanto.
++msg04:06:s19:Sigue siendo muy caro.
++msg04:06:s07:¡No lo digo por falta<BR>de dinero! ¡Es demasiado<BR>caro!
++msg04:02:s06:Dinero tengo. Simplemente<BR>no estoy de acuerdo.
++msg05:00:s11:Entendido. Acepto ese<BR>precio.
++msg05:00:s09:Está bien. Me conformaré<BR>con eso.
++msg05:00:s09:Bueno, me sirve.
++msg05:00:s05:Así está bien...
++msg06:02:s02:Tú... ¿Quieres decirme<BR>que no deseas venderlo?
++msg06:02:s08:Te estás burlando de mí,<BR>¿verdad?
++msg06:05:s02:¡Tú...!<C>Más que el precio, me<BR>sorprende tu estupidez.
++msg06:06:s19:...Olvida que tuvimos<BR>esta conversación.
++msg07:06:s14:Fui un necio por<BR>pedírtelo a ti.
++msg07:06:s14:Insistir será inútil.
++msg08:00:s14:Veo que no has entendido.<BR>Supongo que no das<BR>para más.
++msg08:03:s02:Eso... no es exactamente<BR>lo que pedí.
++msg08:06:s19:No has entendido...
++msg08:02:s08:¿Estabas prestando<BR>atención a lo que dije?<C>No pedí nada semejante.
++msg08:06:s14:No entiendes nada.
++msg09:03:s03:Ya veo... No tienes.
++msg09:03:s03:¿No hay?
++msg09:00:s12:¿Acaso pedí demasiado...?
++msg09:06:s19:Consíguelo para la<BR>próxima vez.
++msg10:06:s19:Absurdo.
++msg10:00:s11:En ese caso, no tiene<BR>sentido seguir aquí.
++msg11:02:s02:No tienes intención<BR>de comprarlo, ¿verdad?
++msg11:02:s02:Te estás burlando de mí,<BR>¿verdad?
++msg11:06:s19:...Olvida que tuvimos<BR>esta conversación.
++msg12:00:s15:Vine a comprar<BR><S>.
++msg12:00:s17:Necesito<BR><S>.
++msg12:00:s17:Dame <S>.
++msg12:00:s17:¡Véndeme<BR><S>!
++msg12:01:s15:Aquí me tienes. ¡Véndeme<BR><S>!
++msg13:01:s11:Entendido. Acepto ese<BR>precio.
++msg13:04:s09:Está bien. Me conformaré<BR>con eso.
++msg13:00:s09:Bueno, me sirve.
++msg13:00:s05:Así está bien...
++msg15:00:s17:Necesito <D1><BR><S>.<C><DA> vendré.<BR>Tenlo listo.
++msg16:00:s15:¿Ya está listo mi pedido<BR>de <S>?
++msg16:00:s15:Vine a recoger mi pedido<BR>de <S>.
++msg17:02:s02:¿Piensas negarte a lo<BR>que te pido...?
++msg17:02:s14:Eres una inútil.
++msg18:06:s14:¿Ni siquiera cumples<BR>los plazos? Qué poco podía<BR>esperar de ti...
++msg19:06:s19:...Olvida que tuvimos<BR>esta conversación.
++msg19:03:s04:Jamás imaginé que costara<BR>tanto...

@@ -1,0 +1,82 @@
+@iv/iv2_14.ivt
+=1 22
++msg:1:1:Uy, ¿ya es tan tarde?<KEY><W><C>
+=24 1
++msg:3:2:Hablando de la hora...<KEY>
++msg:3:2:Para aprovechar bien<BR>el tiempo y poder saldar<BR>la deuda,<KEY>
++msg:3:2:me encargaré de<BR>organizarte un horario<BR>sencillo.<KEY><W><C>
+=22 1
++msg:1:1:¿Un horario?<KEY><W><C>
+=30 10
++msg:3:2:Sí. Dividiremos el día<BR>en mañana, mediodía,<BR>tarde y noche.<KEY>
++msg:3:2:En cada período habrá<BR>ciertos límites a lo<BR>que puedes hacer.<KEY><W><C>
+=22 1
++msg:1:1:¡Ah, por eso el reloj está<BR>dividido en cuatro partes!<KEY><W><C>
+=24 1
++msg:3:2:A cada una de esas cuatro<BR>partes la llamaremos<BR>"turno".<KEY><W><C>
+=22 1
++msg:1:1:Un turno... ¿Como en un<BR>juego de mesa?<KEY><W><C>
+=49 2
++msg:3:2:Exactamente.<KEY>
++msg:3:2:Me pareció que sería más<BR>fácil de entender si lo<BR>ves como un juego.<KEY><W><C>
+=22 1
++msg:1:1:Un turno por la mañana,<BR>otro al mediodía... ¿Así?<KEY><W><C>
+=24 1
++msg:3:2:Así es.<KEY><W><C>
+=57 5
++msg:3:2:Permíteme explicártelo<BR>con más detalle.<KEY>
++msg:3:2:En principio solo puedes<BR>actuar de la mañana<BR>a la noche.<KEY>
++msg:3:2:De ahí hasta la mañana<BR>siguiente es hora<BR>de dormir.<KEY>
++msg:3:2:Así que al terminar<BR>la noche tendrás que<BR>cerrar la tienda.<KEY><W><C>
+=66 3
++msg:1:1:Sí, entendido.<KEY><W><C>
+=24 1
++msg:3:2:Bien. Lo que puedes hacer<BR>en un turno es<KEY>
++msg:3:2:abrir la tienda o salir<BR>a la ciudad.<KEY>
++msg:3:2:Esas dos actividades<BR>no se pueden hacer<BR>en el mismo turno.<KEY>
++msg:3:2:En concreto, si abres<BR>la tienda, pasa un turno.<KEY>
++msg:3:2:Y si sales a la ciudad,<BR>al volver a la tienda<BR>también pasa un turno.<KEY><W><C>
+=77 2
++msg:1:1:A ver... ¿Y si voy de la<BR>plaza a la iglesia?<KEY><W><C>
+=80 9
++msg:3:2:Mientras te limites<BR>a ir de un sitio a otro<BR>en la ciudad,<KEY>
++msg:3:2:no importa cuántos<BR>lugares visites ni cuántas<BR>veces lo hagas.<KEY>
++msg:3:2:Si sales, el turno solo<BR>pasa cuando regresas<BR>a la tienda.<KEY><W><C>
+=91 2
++msg:1:1:Entonces, ¡cuantos más<BR>rodeos dé, mejor!<KEY><W><C>
+=8 1
+=24 1
++msg:3:2:Bueno, visto de cierta<BR>manera, sí.<KEY><W><C>
+=57 4
+=101 2
++msg:3:2:Y atención, que esto<BR>es importante.<KEY>
++msg:3:2:Ir a una mazmorra consume<BR>dos turnos de golpe.<KEY><W><C>
+=105 3
++msg:1:1:¿Ah, sí? ...Entonces...<KEY>
++msg:1:1:Si voy a la mazmorra<BR>por la mañana, ¿vuelvo<BR>por la tarde?<KEY><W><C>
+=24 1
++msg:3:2:En efecto.<KEY>
++msg:3:2:O sea que solo puedes<BR>ir a una mazmorra hasta<BR>la tarde.<KEY>
++msg:3:2:Por la noche ya no<BR>puedes ir.<KEY><W><C>
+=22 1
++msg:1:1:Si voy por la tarde,<BR>al volver ya me tocará<BR>cerrar la tienda.<KEY><W><C>
+=24 1
++msg:3:2:Sí. Ya será hora de<BR>acostarte, así que ve<BR>a dormir.<KEY><W><C>
+=120 3
++msg:1:1:Mmm... Cuántas cosas.<BR>Es un poco complicado.<KEY><W><C>
+=124 2
++msg:3:2:Puedes ir acostumbrándote<BR>poco a poco.<KEY>
++msg:3:2:Pronto lo harás casi<BR>sin darte cuenta.<KEY><W><C>
+=128 2
++msg:1:1:¿Tú crees?<KEY><W><C>
+=131 9
++msg:3:2:Además, antes de elegir<BR>una actividad que consuma<BR>tiempo,<KEY>
++msg:3:2:el reloj te indicará<BR>cuántos turnos van<BR>a pasar. Descuida.<KEY><W><C>
+=142 4
++msg:3:2:...Eso es todo. Si se<BR>te olvida algo,<KEY>
++msg:3:2:habla conmigo en la<BR>tienda.<KEY>
+=148 1
++msg:3:2:Te lo explicaré cuantas<BR>veces quieras.<KEY><W><C>
+=150 3
++msg:1:1:¡Sí, entendido!<KEY><W><C>
+=154 6

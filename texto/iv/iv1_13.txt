@@ -1,0 +1,10 @@
+@iv/iv1_13.ivt
+=1 6
++msg:2:11:En las mazmorras<BR>abundan los objetos sin<BR>identificar.<KEY>
++msg:2:11:Pero si te compras<BR>antes un catálogo<BR>de identificación,<KEY>
++msg:2:11:¡podrás identificar<BR>los objetos en el momento<BR>de recogerlos!<KEY>
++msg:2:11:Si no identificas algo,<BR>hasta que vuelvas<BR>a la ciudad<KEY>
++msg:2:11:no sabrás ni cómo se<BR>llama, y mucho menos<BR>podrás usarlo.<KEY>
++msg:2:11:Compra un catálogo y<BR>estúdialo antes de salir.<KEY>
++msg:2:11:...Aunque barato, lo<BR>que se dice barato, no es.<KEY><W><C>
+=16 1

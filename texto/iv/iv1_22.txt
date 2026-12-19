@@ -1,0 +1,65 @@
+@iv/iv1_22.ivt
+=1 17
++msg:4:19:...Así que ya has<BR>terminado de pagar<BR>tu deuda.<KEY>
+=19 1
++msg:4:19:Supongo que debo<BR>felicitarte.<KEY>
+=21 1
++msg:4:19:¡Aunque es lo mínimo<BR>que cabía esperar de ti!<KEY><W><C>
+=24 14
++msg:4:19:...Y ahora, sin más<BR>preámbulos,<KEY>
++msg:4:19:¡disfruten de la segunda<BR>parte, "La espléndida<BR>vida de Alouette"!<KEY><W><C>
+=40 11
++msg:1:20:¡Pero si eso ni existe!<KEY><W><C>
+=52 23
++msg:4:19:¡¿C-cómo dices?!<KEY><W><C>
+=76 3
++msg:1:20:Oye, tampoco te lo tomes<BR>tan a pecho.<KEY>
+=80 1
++msg:1:20:¡Anda, déjate de historias<BR>y explícales lo que toca!<KEY><W><C>
+=82 3
++msg:4:19:¿Y por qué he de hacerlo<BR>yo...?<KEY><W><C>
+=86 3
++msg:1:20:Señoritaaa...<KEY><W><C>
+=90 3
++msg:4:19:...D-de acuerdo.<KEY><W><C>
+=94 2
++msg:4:19:Procedamos, pues...<KEY>
++msg:4:19:Les explicaré cómo seguir<BR>disfrutando del juego<BR>tras el final.<KEY><W><C>
+=99 2
++msg:1:20:...Eso, eso.<KEY><W><C>
+=16 1
++msg:4:19:Para empezar, si cargan<BR>la partida que acaban<BR>de guardar,<KEY>
++msg:4:19:¡podrán jugar a su antojo,<BR>sin la presión de pagar<BR>la deuda!<KEY>
+=37 1
++msg:4:19:Dedíquense a su tiendecita<BR>hasta quedar satisfechos.<KEY><W><C>
+=108 2
++msg:1:20:Y a lo mejor...<KEY>
+=111 1
++msg:1:20:¿No les quedarán escenas<BR>por ver o mazmorras<BR>por descubrir?<KEY><W><C>
+=113 2
++msg:4:19:En "Nueva partida" podrán<BR>elegir entre empezar<BR>con ventaja<KEY>
++msg:4:19:o comenzar desde cero.<KEY>
++msg:4:19:Si eligen empezar<BR>con ventaja, se usará<BR>una partida completada.<KEY>
++msg:4:19:Conservarán los objetos,<BR>el nivel mercantil y el<BR>de los aventureros.<KEY><W><C>
+=99 2
++msg:1:20:¡Eso sí, les toca pagar la<BR>deuda enterita otra vez!<KEY><W><C>
+=82 2
++msg:4:19:Supervivencia es una dura<BR>prueba. La deuda jamás<BR>se acaba.<KEY>
++msg:4:19:¿Cuánto aguantarán si<BR>la cuota sube semana<BR>tras semana?<KEY><W><C>
+=127 3
++msg:1:20:¡Ah, cierto! Puede que les<BR>hayan dado una "tarjeta<BR>de platino".<KEY>
++msg:1:20:Es del aventurero con el<BR>que mejor se llevan.<KEY>
++msg:1:20:Si la tienen, en las<BR>partidas con ventaja<BR>y en Supervivencia<KEY>
++msg:1:20:pueden contratarlo desde<BR>el principio.<KEY>
++msg:1:20:¡A mí ni me pregunten<BR>por qué!<KEY><W><C>
+=134 2
++msg:4:19:...Y bien, eso es todo.<KEY>
+=137 1
++msg:4:19:¡Conformarse con acabar<BR>el juego una vez sería<BR>propio de novatos!<KEY>
+=83 1
++msg:4:19:¡Al menos demuestren<BR>que pueden reunir todos<BR>los objetos!<KEY><W><C>
+=141 3
++msg:4:19:Y ahora, con su permiso...<KEY><W><C>
+=127 2
++msg:1:20:¡Nos vemos!<KEY><W><C>
+=148 6

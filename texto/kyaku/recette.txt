@@ -1,0 +1,54 @@
+@kyaku/recette.txt
+=1 25
++msg00:04:s00:¡Adelante! ¡Le doy la<BR>bienvenida a Recettear!
++msg00:04:s00:¡Adelaaaante!
++msg00:01:s00:¡Pase, por favor!
++msg00:04:s00:Ah... ¡Pase, pase!
++msg00:04:s00:¡Adelante! ¿En qué<BR>puedo ayudarle?
++msg00:04:s00:¡Pase, pase! Pídame lo<BR>que necesite.
++msg00:01:s02:Hola, ¿qué le doy hoy?
++msg00:04:s02:¡Holaaa! ¿Busca algo?
++msg01:01:s09:¿Qué le parece algo así?
++msg01:01:s09:¿Qué tal esto de aquí?
++msg01:01:s09:Mire, encontré esto.
++msg01:00:s09:¿Qué le parece esto?
++msg01:04:s12:¡Justo esto! ¡Esto<BR>de aquí!
++msg01:04:s09:¿No le vendría bien<BR>algo así?
++msg01:00:s09:A ver... ¿Qué le<BR>parece esto?
++msg01:04:s09:¡Mire lo que encontrééé!
++msg01:04:s09:¿Le gusta algo así?
++msg01:04:s12:¡Tachááán! ¿Es esto<BR>o no es esto?
++msg01:01:s09:Mmm, a ver... ¿Qué<BR>tal algo así?
++msg01:04:s12:¡Para eso, nada como esto!
++msg01:04:s09:¿Qué le parece algo<BR>de este tipo?
++msg01:04:s09:Ah, ¿era esto?
++msg02:03:s11:Perdón, justo ahora<BR>no tengo...
++msg02:00:s11:No tengo nada que se<BR>parezca.
++msg02:00:s11:Mmm, creo que de eso<BR>no tengo.
++msg02:03:s11:Parece que no hay...<BR>Lo siento.
++msg03:03:s07:...Se fue.
++msg03:03:s08:...¿Se habrá enojado<BR>por mi culpa?
++msg03:03:s14:No me sale bien...
++msg03:05:s14:¿Lo habré hecho mal?
++msg03:05:s14:¿Será que no tengo<BR>talento?
++msg04:00:s07:...Se fue.
++msg04:03:s14:No me sale bien...
++msg04:03:s14:¿Lo habré hecho mal?
++msg05:04:s01:¡Muchas graciaaas!
++msg05:04:s01:¡Muchas graciaaas!<BR>¡Vuelva pronto!
++msg06:04:s01:¡Muchas graciaaas!
++msg06:04:s01:¡Muchas graciaaas!<BR>¡Vuelva pronto!
++msg07:01:s06:¡Conseguí<BR><I><BR>por <Y>!
++msg07:04:s05:¡Compré<BR><I><BR>por <Y>!
++msg08:04:s04:¡Vendí<BR><I><BR>por <Y>!
++msg08:04:s04:¡Qué bien! Vendí<BR><I><BR>por <Y>.
++msg09:04:s10:¿Cuánto le pido?
++msg09:00:s10:¿A cuánto lo vendo?
++msg10:01:s10:¿Cuánto le ofrezco?
++msg10:00:s10:¿Cuánto pago por esto?
++msg11:04:s16:¡Acepté el encargo!
++msg12:03:s11:Lo siento mucho.
++msg12:03:s11:No puedo aceptar el<BR>encargo... Perdón.
++msg13:00:sno:¿Acepto? Serían <D1><BR><S>.<BR><DA>.
++msg14:03:s11:Dije que no...
++msg14:03:s14:Rechacé el encargo.

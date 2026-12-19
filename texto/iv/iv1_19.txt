@@ -1,0 +1,23 @@
+@iv/iv1_19.ivt
+=1 23
++msg:3:2:Muy bien. Confirmo que he<BR>recibido el pago.<KEY><W><C>
+=25 3
++msg:3:2:Felicidades.<KEY>
+=29 1
++msg:3:2:Con esto, la deuda queda<BR>saldada por completo.<KEY><W><C>
+=31 1
++msg:1:1:Ah...<KEY><W><C>
+=33 2
++msg:3:2:Has trabajado muy duro.<KEY><W><C>
+=31 1
++msg:1:1:...Ya veo. Entonces<BR>se acabó.<KEY>
+=38 1
++msg:1:1:Todavía me cuesta creerlo.<KEY><C><W>
+=40 2
++msg:3:2:...A mí también.<KEY><W><C>
+=43 3
++msg:3:2:Oye, ¿tienes un momento?<KEY>
++msg:3:2:¿Qué te parece si salimos<BR>un rato a tomar el aire?<KEY><W><C>
+=48 3
++msg:1:1:¡Sí, vamos!<KEY><W><C>
+=52 6

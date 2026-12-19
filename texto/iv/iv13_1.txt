@@ -1,0 +1,19 @@
+@iv/iv13_1.ivt
+=1 11
++msg:4:5:...<KEY><W><C>
+=13 19
++msg:1:1:¿Eh? ¿Caillou?<KEY>
++msg:1:1:¿Qué haces por aquí?<KEY><W><C>
+=34 29
++msg:4:5:¡Ah! ¡¿T-tú...?!<KEY><W><C>
+=13 1
++msg:1:1:Esto es el orfanato,<BR>¿no? ¿Conoces a alguien<BR>de aquí?<KEY><W><C>
+=66 2
++msg:4:5:¡N-no!<KEY>
++msg:4:5:¡Pasaba por aquí<BR>de casualidad!<KEY><W><C>
+=70 6
++msg:1:1:Ah...<KEY><W><C>
++msg:0:2:¿Qué le ocurrirá?<KEY><W><C>
+=78 1
++msg:1:1:Mmm...<KEY><W><C>
+=80 8

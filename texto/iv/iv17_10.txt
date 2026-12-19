@@ -1,0 +1,25 @@
+@iv/iv17_10.ivt
+=1 24
++msg:1:1:¡Ah, Tielle!<KEY><W><C>
+=26 3
++msg:2:6:¡Holaaa! ¡Yujuuu!<BR>¿Cómo estás?<KEY><W><C>
+=30 2
++msg:1:1:Qué contenta te veo.<BR>¿Te pasó algo bueno?<KEY>
++msg:1:1:...<KEY><W><C>
+=34 14
++msg:1:1:¡Un momento! ¡¿Ese olor?!<KEY>
++msg:1:1:¡Es el flan de almendras<BR>de Komen, el del ramen<BR>de la calle Este!<KEY><W><C>
+=50 2
++msg:2:6:¡Qué increíble, Recette!<BR>¡Adivinaste solo<BR>por el olor!<KEY><W><C>
+=53 3
++msg:1:1:Ayyy, yo también quiero<BR>comer...<KEY><W><C>
+=57 2
++msg:2:6:Ahora que lo pienso,<BR>creo que nunca probé<BR>el ramen de ahí.<KEY>
++msg:2:6:Es que si como ramen,<BR>luego no me va a caber<BR>el flan...<KEY><W><C>
+=61 2
++msg:1:1:Ah, creo que a mí me<BR>pasa lo mismo...<KEY><W><C>
+=26 1
++msg:2:6:Y eso que es una tienda<BR>de ramen.<KEY><W><C>
+=4 1
++msg:1:1:Qué tienda tan curiosa,<BR>¿verdad?<KEY><W><C>
+=68 6

@@ -1,0 +1,27 @@
+@iv/iv0_17.ivt
+=1 23
++msg:3:2:Ah, ¿tienes un momento?<KEY><W><C>
+=25 1
++msg:1:1:¿Qué pasa? ¿A qué viene<BR>eso de repente?<KEY><W><C>
+=27 2
++msg:3:2:Verás, hace un instante...<KEY><W><C>
+=30 10
++msg:3:2:¡Completaste la<BR>enciclopedia de objetos!<KEY><W><C>
+=41 3
++msg:1:1:¡¿Eh?!<KEY>
++msg:1:1:¿De verdad?<KEY><W><C>
+=46 2
++msg:3:2:Sí, has trabajado<BR>muy duro.<KEY><W><C>
+=49 3
++msg:1:1:¡Lo logréee!<KEY>
++msg:1:1:¡Ya puedo decir que soy<BR>toda una comerciante!<KEY><C><W>
+=54 2
++msg:3:2:...<KEY><W><C>
+=57 16
++msg:1:1:Ejem...<KEY><C><W>
+=74 9
++msg:3:2:¿De qué estás hablando?<KEY>
++msg:3:2:Tú todavía eres una simple<BR>aprendiz de comerciante.<KEY><W><C>
+=85 3
++msg:1:1:Ya me parecía... que ibas<BR>a decir eso.<KEY><W><C>
+=89 6

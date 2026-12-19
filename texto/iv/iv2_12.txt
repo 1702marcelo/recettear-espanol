@@ -1,0 +1,27 @@
+@iv/iv2_12.ivt
+=1 20
++msg:3:2:¿Qué hay en el cofre?<KEY><W><C>
+=22 2
++msg:2:3:Esperen un poquito...<KEY><W><C>
+=25 10
++msg:2:3:¡Oh!<KEY><W><C>
+=36 14
++msg:4:1:¡Guau...! ¡Tarjetas!<KEY><W><C>
+=51 2
++msg:2:3:Así que estas son<BR>las tarjetas del Gremio<BR>de Aventureros...<KEY><W><C>
+=54 7
++msg:2:3:Tomen. Lo prometido<BR>es deuda. Aquí tienen<BR>mi tarjeta.<KEY><W><C>
+=62 2
++msg:4:1:¿Eh? Ah... ¡Sí!<KEY><W><C>
+=65 1
++msg:3:2:Cierto que nos prometió<BR>una tarjeta, pero no<BR>hay tanta prisa...<KEY>
++msg:3:2:No nos importa ser<BR>las segundas.<KEY>
++msg:3:2:Piénselo bien antes<BR>de darle a alguien<BR>su primera...<KEY><W><C>
+=23 1
++msg:2:3:Ya lo pensé.<KEY>
++msg:2:3:Es a ustedes a quienes<BR>quiero darles la primera.<KEY><W><C>
+=73 2
++msg:4:1:¡Muchas gracias, Louie!<KEY><W><C>
+=76 3
++msg:2:3:¡De nada! ¡Y que<BR>trabajemos juntos<BR>mucho tiempo!<KEY><W><C>
+=84 11

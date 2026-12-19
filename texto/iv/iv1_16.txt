@@ -1,0 +1,17 @@
+@iv/iv1_16.ivt
+=1 37
++msg:2:11:¿Ya compraron todo lo<BR>que necesitaban?<KEY><W><C>
+=39 3
++msg:1:1:¡Je, je! ¡Ya tenemos<BR>de todo!<KEY><W><C>
+=43 1
++msg:0:2:Cuando nos falte<BR>mercancía, volveremos.<KEY><W><C>
+=45 2
++msg:2:11:Ja, ja, ja. Así que ya<BR>está...<KEY>
++msg:2:11:¡Entonces esto va por<BR>cuenta de la casa!<KEY><W><C>
+=49 11
++msg:1:1:¡Pan de nuez! ¡Muchas<BR>gracias!<KEY><W><C>
+=61 5
++msg:2:11:¡Ánimo, pequeña tendera!<KEY><W><C>
+=39 2
++msg:1:1:¡Sí, señor!<KEY><W><C>
+=72 8

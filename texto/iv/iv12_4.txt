@@ -1,0 +1,36 @@
+@iv/iv12_4.ivt
+=1 59
++msg:4:19:¡¿R-Recette?!<KEY><W><C>
+=3 1
++msg:1:1:Alouette... ¿Qué haces<BR>en un sitio así?<KEY><W><C>
+=63 2
++msg:4:19:Explorando la mazmorra.<BR>Salta a la vista,<BR>¿no te parece?<KEY><W><C>
+=67 2
++msg:1:1:Ah, ya veo... Ten<BR>cuidado, ¿sí?<KEY><W><C>
+=70 2
++msg:4:19:No hace falta que tú<BR>me lo digas.<KEY>
++msg:4:19:Te faltan un millón<BR>de años luz para poder<BR>preocuparte por mí.<KEY><W><C>
+=74 2
++msg:1:1:Je, je... Es verdad.<KEY><W><C>
+=77 5
++msg:4:19:...Recette.<KEY><W><C>
+=83 2
++msg:1:1:¿Sí?<KEY><W><C>
+=63 2
++msg:4:19:...Na...<KEY>
++msg:4:19:¡Nada, absolutamente nada!<KEY>
++msg:4:19:¡Hazlo lo mejor<BR>que puedas!<KEY>
+=91 2
++msg:4:19:¡Con tu permisooo!<KEY><W><C>
+=94 25
++msg:3:20:¡¿Eh?! ¿Pero qué...?<KEY>
+=120 1
++msg:3:20:¡Oye, señorita!<KEY><W><C>
+=122 5
++msg:3:20:¿No tenías algo que<BR>decirle a Recette?<KEY>
++msg:3:20:¡Eeeh! ¡Espérameee!<KEY><W><C>
+=129 3
++msg:1:1:...Alouette.<KEY>
++msg:1:1:¿Querría algo de mí?<KEY><W><C>
++msg:0:2:Quién sabe... ¿Qué sería?<KEY><W><C>
+=135 6

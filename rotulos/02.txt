@@ -1,0 +1,88 @@
+@ pause
+x 396 0 312 290
+c 134 337 108 21 133 337 3 21
+t 133 334 110 25 cal 14 Calendario
+x 3 380 54 18
+t 6 382 51 16 hoy 10 Hoy
+x 64 380 235 44
+t 65 381 234 39 pausa 23,w=1.1 MENÚ DE PAUSA
+x 721 360 133 58
+t 724 368 130 43 nvmerc 15,gap=18 Nivel|mercantil
+x 862 396 107 23
+t 865 396 105 22 cuota 13 ¡Vence la cuota!
+p 749 448 203 42 175eb4
+t 746 448 208 44 estado 23,w=1.2 ESTADO
+q 745 158 40 25 0f589a 746 174 777 159 781 167 750 181
+t 745 157 36 26 libro 6,tilt=-26 Diario
+t 400 3 126 34 reposo 16 Estado
+t 548 1 151 36 activo 21,p=3 Estado
+t 400 43 126 34 reposo 16 Objetos
+t 548 41 151 36 activo 21,p=3 Objetos
+t 400 83 126 34 reposo 16 Opciones
+t 548 81 151 36 activo 21,p=3 Opciones
+t 400 123 126 34 reposo 16 Guardar
+t 548 121 151 36 activo 21,p=3 Guardar
+t 400 163 126 34 reposo 16 Salir
+t 548 161 151 36 activo 21,p=3 Salir
+t 400 203 126 34 reposo 16 Equipo
+t 548 201 151 36 activo 21,p=3 Equipo
+t 400 243 126 34 reposo 16 Enciclopedia
+t 548 241 151 36 activo 21,p=3 Enciclopedia
+@ pause_endless
+x 396 0 312 290
+c 134 337 108 21 133 337 3 21
+t 133 334 110 25 cal 14 Calendario
+x 3 380 54 18
+t 6 382 51 16 hoy 10 Hoy
+x 64 380 235 44
+t 65 381 234 39 pausa 23,w=1.1 MENÚ DE PAUSA
+x 721 360 133 58
+t 724 368 130 43 nvmerc 15,gap=18 Nivel|mercantil
+x 862 396 107 23
+t 865 396 105 22 cuota 13 ¡Vence la cuota!
+p 749 448 203 42 175eb4
+t 746 448 208 44 estado 23,w=1.2 ESTADO
+q 745 158 40 25 0f589a 746 174 777 159 781 167 750 181
+t 745 157 36 26 libro 6,tilt=-26 Diario
+t 400 3 126 34 reposo 16 Estado
+t 548 1 151 36 activo 21,p=3 Estado
+t 400 43 126 34 reposo 16 Objetos
+t 548 41 151 36 activo 21,p=3 Objetos
+t 400 83 126 34 reposo 16 Opciones
+t 548 81 151 36 activo 21,p=3 Opciones
+t 400 123 126 34 reposo 16 Guardar
+t 548 121 151 36 activo 21,p=3 Guardar
+t 400 163 126 34 reposo 16 Salir
+t 548 161 151 36 activo 21,p=3 Salir
+t 400 203 126 34 reposo 16 Equipo
+t 548 201 151 36 activo 21,p=3 Equipo
+t 400 243 126 34 reposo 16 Enciclopedia
+t 548 241 151 36 activo 21,p=3 Enciclopedia
+@ ene_hp2
+x 291 0 124 96
+t 292 0 92 23 crit 11,w=1.2 ¡CRÍTICO!
+t 292 24 92 23 esp 11 ¡Por detrás!
+t 292 48 92 23 lado 11 ¡De lado!
+t 292 72 119 23 contra 11 ¡Contraataque!
+x 0 192 24 24
+t 0 193 24 23 nv 12,p=1 Nv
+x 320 220 96 36
+t 321 222 94 34 racha 17 ¡Racha!
+@ pc_gage
+x 0 96 117 96
+t 3 96 94 23 crit 11 ¡Exacto!
+t 3 120 94 23 esp 11 Racha
+t 3 144 94 23 lado 11 ¡Casi!
+t 4 168 110 23 contra 11 EXP TOTAL
+@ hpmp_base
+p 473 57 31 14 ffffff
+t 472 55 32 17 accion 11 ¡Ya!
+c 24 217 24 10 24 237 24 10 v
+t 24 217 23 10 nv 7,p=1 Nv
+x 260 304 58 48
+t 262 304 52 16 pot 9 CARGA
+t 262 320 52 16 rec 9 RECARGA
+t 262 336 52 16 listo 9 ¡LISTO!
+x 192 431 96 24
+t 192 432 46 23 pv 13 PV
+t 240 432 46 23 pv 13 PH

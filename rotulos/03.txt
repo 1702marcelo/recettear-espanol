@@ -1,0 +1,66 @@
+@ item_win
+o 563 53 45 25 543324 271e30 e5a951 1
+t 564 54 42 22 titular 12 Día
+p 849 28 96 37 fff8d6 3
+t 849 28 96 37 texto 11,gap=16 Mazmorra|2 turnos
+p 849 108 96 37 fff8d6 3
+t 849 108 96 37 texto 11,gap=16 Volver al local|1 turno
+p 849 188 96 37 fff8d6 3
+t 849 188 96 37 texto 11,gap=16 Abrir la tienda|1 turno
+p 849 268 96 37 fff8d6 3
+t 849 268 96 37 texto 11,gap=16 Volver ahora|no gasta turnos
+p 849 348 96 37 fff8d6 3
+t 849 348 96 37 texto 11,gap=16 Ir ahora no|gasta turnos
+p 849 428 96 37 fff8d6 3
+t 849 428 96 37 texto 11,gap=16 Ir allí cuesta|1 turno
+x 643 239 115 100
+t 645 239 88 24 crit 11 ¡Exacto!
+t 645 263 88 24 esp 11 Racha
+t 645 287 88 24 lado 11 ¡Casi!
+t 645 311 107 24 contra 11 EXP TOTAL
+x 641 344 100 46
+t 641 349 98 36 mazmo 11,gap=14 Pesadilla|de Cristal
+x 639 403 187 52
+t 640 410 184 44 nivel 21,p=4 ¡NIVEL SUPERIOR!
+x 48 478 132 36
+t 46 480 132 32 titular 19 Noticias
+c 76 525 66 24 76 579 66 24 v
+t 73 521 75 31 objetivop 11,tilt=-11 ¡Encargo!
+x 288 480 96 96
+o 294 486 84 84 00000000 00000000 fe2000 2.5
+t 292 489 88 76 aprobado 17,tilt=-32 ¡Listo!
+x 309 614 38 9
+t 311 614 34 10 aviso 6 AVISO
+x 449 521 119 211
+t 452 524 94 32 mazmo 12,l Sala de Pruebas
+t 452 564 94 32 mazmo 12,l Senda de Jade
+t 452 604 94 32 mazmo 12,l Jardín de Ámbar
+t 452 644 94 32 mazmo 12,l Torre de Obsidiana
+t 452 684 94 32 mazmo 12,l Ruinas de Lapislázuli
+p 269 724 138 24 fff9d8 2
+t 269 724 138 24 letra 12 Poner máquina
+p 269 788 138 24 fff9d8 2
+t 269 788 138 24 letra 12 ¿Por cuál la cambias?
+p 845 580 137 24 fff9d8 2
+t 845 580 137 24 letra 12 ¿Qué vas a poner?
+c 699 641 91 14 801 641 7 14
+t 698 639 95 18 barrita 10 Nivel mercantil
+x 640 683 141 49
+t 646 690 129 40 nvmerc 14,gap=17 Nivel|mercantil
+x 701 735 28 25
+t 701 736 27 24 nv 12 Nv
+x 703 767 123 97
+t 706 768 96 23 crit 11,w=1.2 ¡CRÍTICO!
+t 706 792 96 23 esp 11 ¡Por detrás!
+t 706 816 96 23 lado 11 ¡De lado!
+t 706 840 116 23 contra 11 ¡Contraataque!
+x 947 864 27 32
+t 947 864 26 31 piso 17 P
+x 572 899 125 26
+t 579 901 103 22 cargando 12,w=1.6 CARGA
+c 795 900 112 17 769 900 7 17
+t 796 900 110 19 guardando 11 GUARDANDO
+x 321 901 68 52
+t 321 906 64 41 abrev 22 Día
+x 321 963 97 57
+t 322 967 92 35 racha 17 ¡Racha!

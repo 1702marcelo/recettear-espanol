@@ -1,0 +1,27 @@
+@iv/iv4_3.ivt
+=1 13
++msg:2:6:Hermani...<KEY><W><C>
+=15 13
++msg:5:1:¡¿Estás bien?!<KEY><W><C>
+=29 1
++msg:5:1:Oye, Tear... ¿Se<BR>pondrá bien?<KEY><W><C>
+=31 12
++msg:1:2:...Está bastante<BR>malherida.<KEY>
+=44 1
++msg:1:2:Pero si volvemos ya y le<BR>damos primeros auxilios,<BR>se salvará.<KEY><W><C>
+=48 1
++msg:5:1:¡Ah, bueno! ¡Vamos,<BR>rápido!<KEY><W><C>
+=50 15
++msg:5:1:...¿Eh?<KEY><W><C>
+=66 1
++msg:1:2:Un cofre... ¿Por qué<BR>apareció así de pronto?<KEY><W><C>
+=68 11
++msg:5:1:...<KEY>
++msg:5:1:Es como si nos dijera<BR>"¡Ábranme!"...<KEY><W><C>
++msg:1:2:...Eso parece.<KEY><W><C>
+=82 42
++msg:5:1:¡Ah! Esto es...<KEY><W><C>
+=125 2
++msg:5:1:¿Es medicina?<KEY><W><C>
++msg:1:2:Este remedio es... ¡No,<BR>no puede ser...!<KEY><W><C>
+=129 16

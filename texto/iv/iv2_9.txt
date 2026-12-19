@@ -1,0 +1,24 @@
+@iv/iv2_9.ivt
+=1 11
++msg:2:3:Esto es...<KEY>
++msg:2:3:¿Lo conseguí? ¿Por<BR>fin lo hice?<KEY><W><C>
+=14 3
++msg:2:3:¡Por fin superé la<BR>mazmorra de prueba!<KEY><W><C>
+=19 13
++msg:1:1:¡Muchas felicidades!<KEY><W><C>
+=33 2
++msg:2:3:¡Sí! Y todo gracias a ti<BR>y a Tear, Recette.<KEY><W><C>
+=36 14
++msg:0:2:Dejando eso de lado,<BR>allí hay un cofre.<KEY>
++msg:0:2:Apresurémonos a abrirlo.<KEY><W><C>
+=52 2
++msg:1:1:Tear... A ti te gustan<BR>bastante los cofres,<BR>¿verdad?<KEY><W><C>
+=55 3
++msg:0:2:¡N-nada de eso!<KEY>
++msg:0:2:Lo dices como si fuera<BR>la codicia en persona...<KEY><W><C>
+=11 1
++msg:2:3:Vamos, vamos.<KEY>
++msg:2:3:¡A mí también me encantan<BR>los cofres!<KEY><W><C>
+=63 3
++msg:0:2:Pero si acabo de decir<BR>que no...<KEY><W><C>
+=67 11

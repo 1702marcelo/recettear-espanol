@@ -1,0 +1,6 @@
+@iv/iv1_9.ivt
+=1 12
++msg:0:2:¡Un momento, por favor!<KEY>
++msg:0:2:¿Adónde crees que vas sin<BR>haber comprado nada?<KEY>
++msg:0:2:¡Primero hay que abastecer<BR>la tienda!<KEY><W><C>
+=16 4

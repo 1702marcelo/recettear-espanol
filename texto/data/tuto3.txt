@@ -1,0 +1,50 @@
+@data/tuto3.txt
++0,CHR1,1,Veo que ya te<BR>acostumbraste a comprar<BR>y vender objetos.
++0,CHR0,4,Je, je... ¿Tú crees?
++0,CHR1,0,...Pero los clientes no<BR>siempre vienen con la<BR>compra decidida.
++0,CHR0,0,¿Qué quieres decir?
++0,CHR1,0,Por ejemplo, alguien<BR>podría venir pensando<BR>"¿Qué preparo de cena?".
++0,CHR1,0,Hay gente que llega sin<BR>saber exactamente qué<BR>quiere comprar.
++0,CHR1,0,En ese caso, te toca<BR>elegir un artículo<BR>y aconsejar al cliente.
++0,CHR0,3,¿S-seré capaz de hacer<BR>eso...?
++0,CHR1,0,Si no ven lo que buscan<BR>en las mesas, muchos se<BR>dan por vencidos.
++0,CHR1,0,Los clientes habituales<BR>saben que quizá guardes<BR>más mercancía
++0,CHR1,0,y te preguntarán por algo<BR>concreto. Por ejemplo,<BR>si tienes espadas.
++0,CHR1,0,Entonces, ofréceles<BR>un objeto que creas<BR>que les gustará.
++0,CHR1,1,Es la ocasión de lucirte<BR>como dueña de una tienda<BR>de objetos.
++0,CHR0,3,P-parece difícil...
++0,CHR1,0,De momento, vamos<BR>a practicar.
++0,CHR1,0,Es una venta normal,<BR>con la diferencia de que<BR>tú eliges el objeto.
++0,CHR1,0,Empecemos.
++0,CHR0,4,¡Sííí!
+=25 1
++0,CHR0,4,¡Bienvenida!
++0,CHR1,0,Quisiera una espada.
++0,CHR0,0,...¿Servirá cualquier<BR>espada?
++0,CHR1,0,Tienes que elegir algo<BR>que creas que esa persona<BR>querría comprar.
++0,CHR1,0,Por cierto, si vendes<BR>a un aventurero armas<BR>o defensas que pueda usar,
++0,CHR1,0,ese será su equipo inicial<BR>cuando vayas con él<BR>a una mazmorra.
++0,CHR1,0,Es decir, si le vendes<BR>buen equipo de antemano,
++0,CHR1,0,te ahorrarás tener<BR>que llevarle equipo<BR>para la expedición
++0,CHR1,0,y podrás llevarte más<BR>objetos de vuelta a casa.
++0,CHR1,0,Además, aunque caiga<BR>en la mazmorra, no<BR>perderá ese equipo.
++0,CHR1,1,Véndele buen equipo aunque<BR>debas hacerle una rebaja.
++0,CHR1,0,También se aplica a los<BR>accesorios. Piénsalo bien<BR>antes de vender.
++0,CHR0,3,¿Seré capaz de acordarme<BR>de todo eso...?
++0,CHR1,0,Al consultar la ficha<BR>de una pieza de equipo,
++0,CHR1,0,podrás ver qué llevan<BR>puesto los aventureros<BR>en ese momento.
++0,CHR1,0,Sigamos donde lo dejamos.
++0,CHR0,1,¡Sííí!
++0,CHR1,0,Quisiera una espada.
+=47 2
++10,CHR1,0,Sí, muy bien. De aquí<BR>en adelante, es una venta<BR>como cualquier otra.
+=50 1
++11,CHR1,0,Alguien que pide una<BR>espada no va a comprarte<BR>semejante cosa.
+=53 1
++19,CHR1,0,Como repaso final,<BR>haremos todo el proceso<BR>de principio a fin.
++0,CHR1,0,La lección termina cuando<BR>logres venderme un objeto.
++0,CHR1,0,Comencemos.
+=57 1
++-2,Inténtalo otra vez.<BR>Practica vendiéndome<BR>algo a mí.
++-3,Muy bien. Practiquemos<BR>una vez más.
++-4,Perfecto. Si quieres<BR>volver a practicar,<C>habla conmigo en la<BR>tienda.

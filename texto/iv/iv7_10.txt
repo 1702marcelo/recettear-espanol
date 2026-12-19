@@ -1,0 +1,58 @@
+@iv/iv7_10.ivt
+=1 29
++msg:5:1:¡Bienvenidooo!<KEY>
+=31 1
++msg:5:1:Ah, Griff.<KEY><W><C>
+=33 2
++msg:4:9:...<KEY><W><C>
+=36 2
++msg:4:9:...¿Tienes un momento?<KEY><W><C>
+=39 2
++msg:5:1:¿Qué pasa? Qué serio<BR>viene hoy...<KEY>
+=42 1
++msg:5:1:¿N-no será que viene<BR>a pedirme la mano de Tear?<KEY><W><C>
+=45 4
++msg:4:9:...¿De qué hablas?<KEY><W><C>
+=50 2
++msg:5:1:¡De eso nada! Mientras<BR>yo viva...<KEY><W><C>
+=53 3
++msg:4:9:Contigo no se puede<BR>hablar... Toma.<KEY><W><C>
+=57 11
++msg:5:1:¡¿Eh?! ...¡¿Quééé?!<KEY><W><C>
+=69 2
++msg:4:9:¿Por qué te sorprende<BR>tanto...?<KEY>
++msg:4:9:¿Acaso esto no es "algo<BR>que se da a los humanos"?<KEY>
++msg:4:9:Eso me dijo la mujer<BR>que se pasa el día<BR>en la taberna...<KEY><W><C>
+=28 1
++msg:5:1:Pero... Griff,<BR>¡¿cuándo entró al Gremio<BR>de Aventureros?!<KEY><W><C>
+=76 2
++msg:4:9:Para moverse por la<BR>ciudad, el título de<BR>aventurero resulta útil.<KEY>
+=47 1
++msg:4:9:¿Tan raro... te parece?<KEY><W><C>
+=81 2
++msg:5:1:Ah, no... No me parece<BR>nada raro.<KEY><W><C>
+=8 1
++msg:3:2:Veo que se ha informado<BR>bien... Me sorprende<BR>un poco.<KEY><W><C>
+=86 3
++msg:4:9:¡Es que no quiero que<BR>cierta persona vuelva<BR>a darme un sermón!<KEY><W><C>
+=91 15
++msg:5:1:Ah... ¿Todavía está<BR>pensando en lo que le<BR>dije ese día?<KEY><W><C>
+=33 2
++msg:4:9:No sé... ¿De qué me<BR>hablas?<KEY><W><C>
+=110 2
++msg:5:1:Este...<KEY><W><C>
+=76 2
++msg:4:9:...En fin, ¿la quieres<BR>o no la quieres?<KEY><W><C>
+=39 2
++msg:5:1:¡C-claro que la quiero!<BR>¡Sí, por favor!<KEY><W><C>
+=119 6
++msg:5:1:Muchas gracias, Griff.<KEY><W><C>
+=33 2
++msg:4:9:Jum... ¡No necesito que me<BR>des las gracias!<KEY><W><C>
+=110 2
++msg:5:1:...<KEY>
+=16 1
++msg:5:1:Por cierto... ¿Cuándo<BR>le va a pedir matrimonio<BR>a Tear?<KEY><W><C>
+=134 4
++msg:4:9:Qué insistente eres...<KEY><W><C>
+=139 11

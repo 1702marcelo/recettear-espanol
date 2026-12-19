@@ -1,0 +1,67 @@
+@ title01
+p 162 197 192 28 fff6c1 3 5.2
+t 153 192 206 34 lema 16,sin=5.2 Cómo abrir tu tienda
+@ title_fuki
+x 0 992 416 32
+t 6 993 249 29 credito 14,fit,p=3 2007-2010 EasyGameStation / Carpe Fulgur
+t 263 993 148 29 credito 14,fit,p=3 Traducido por Tacamine
+x 222 0 162 288
+t 224 0 156 30 titulo 18,p=3,hor NUEVA PARTIDA
+t 224 32 156 30 titulo 18,p=3,hor CARGAR
+t 224 64 156 30 titulo 18,p=3,hor OPCIONES
+t 224 96 156 30 titulo 18,p=3,hor SALIR
+t 224 128 156 30 titulo 18,p=3,hor CON VENTAJA
+t 224 160 156 30 titulo 18,p=3,hor DESDE CERO
+t 224 192 156 30 titulo 18,p=3,hor SUPERVIVENCIA
+t 224 224 156 30 titulo 18,p=3,hor ENCICLOPEDIA
+t 224 256 156 30 titulo 18,p=3,hor INFORME
+x 0 320 512 575
+t 12 358 172 84 burbuja 15,gap=20 Empieza una|nueva partida
+t 12 486 172 84 burbuja 15,gap=20 Elige la partida|que quieres cargar
+t 12 614 172 84 burbuja 15,gap=20 Cambia los|ajustes
+t 12 742 172 84 burbuja 15,gap=20 Cierra el juego y|vuelve a Windows
+t 246 358 156 84 burbuja 14,gap=19 Conserva objetos|y niveles al empezar
+t 246 486 156 84 burbuja 14,gap=19 Consulta tus|récords de juego
+t 246 614 156 84 burbuja 14,gap=19 Consulta los objetos|que has reunido
+t 246 742 156 84 burbuja 14,gap=19 Paga la deuda cada|semana sin descanso
+@ brave_sel
+c 24 33 284 31 24 84 284 31
+t 18 29 298 38 papiro 23,w=1.16 Elige un aventurero
+x 283 320 92 44
+t 283 321 93 39 tarifa 21 Tarifa
+c 26 380 183 24 26 332 183 24
+t 28 379 180 25 grabado 16,w=1.35 Equipo
+@ dungeonbord
+x 322 0 244 63
+glow 322 1 244 62 df7a0039 0.54 0.24
+t 328 9 232 44 mundo 22 Mazmorras del mundo
+@ data_win
+p 33 136 247 35 175eb4
+t 35 136 245 34 equipado 15 Quién puede usarlo y qué lleva
+x 288 186 224 299
+t 293 192 150 28 tecla 15,l Botón 1 · Aceptar
+t 293 224 150 28 tecla 15,l Botón 1 · Controles
+t 293 256 150 28 tecla 15,l Botón 2 · Cancelar
+t 293 288 150 28 tecla 15,l Botón 2 · Volver
+t 293 320 150 28 tecla 15,l Botón 3 · Detalles
+t 293 352 150 28 tecla 15,l Botón 4 · Cámara
+t 293 384 150 28 tecla 15,l Esc · Saltar escena
+t 293 416 150 28 tecla 15,l Botón 1 · Siguiente
+t 293 448 150 28 tecla 15,l Botón 4 · Anterior
+@ dungeon_clear
+x 0 0 512 512
+t 118 45 230 48 exito 24,fit,p=5 ¡SUPERADA!
+t 8 172 455 48 salida 24,fit,p=5 ¡DE VUELTA CON VIDA!
+t 80 300 324 48 fracaso 24,fit,p=5 DERROTA...
+@ gameover
+x 0 0 512 128
+t 26 8 460 112 fin 62,fit,p=9 Fin de partida
+@ nowloading
+x 64 12 126 52
+t 68 21 119 39 carga 22 Cargando...
+@ shopmode
+x 448 12 145 56
+o 461 32 118 118 b06c25 934800 864318 1
+o 473 44 94 94 f7e6b5 f9e8bd 6a350c 1
+orig 424 117 192 52
+t 447 8 146 63 objetivo 16,w=1.04,arc=67,dy=-13 ¡OBJETIVO!

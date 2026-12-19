@@ -1,0 +1,10 @@
+@iv/iv1_24.ivt
+=1 6
++msg:2:11:En las mazmorras<BR>abundan los objetos sin<BR>identificar.<KEY>
++msg:2:11:Seguro que ya has visto<BR>algún que otro material<BR>misterioso.<KEY>
++msg:2:11:Al principio todo<BR>será un misterio y te<BR>resultará incómodo,<KEY>
++msg:2:11:pero al subir tu nivel<BR>mercantil aprenderás<BR>a reconocer más cosas.<KEY>
++msg:2:11:Y aunque no sepas qué<BR>es algo, si lo traes<BR>a la ciudad,<KEY>
++msg:2:11:el tasador del Gremio<BR>de Aventureros lo<BR>identificará por ti.<KEY>
++msg:2:11:Se agradece el servicio,<BR>¿eh?<KEY><W><C>
+=18 1

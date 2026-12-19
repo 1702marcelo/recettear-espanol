@@ -1,0 +1,28 @@
+@iv/iv17_27.ivt
+=1 13
++msg:2:6:Uuuh...<KEY><W><C>
+=15 13
++msg:1:1:Ah, Tielle. ¡Hola!<KEY><W><C>
+=29 2
++msg:2:6:Recette...<KEY><W><C>
+=32 2
++msg:1:1:¿Qué te pasa? Tienes<BR>mala cara.<KEY><W><C>
+=3 1
++msg:2:6:Me comí la copa de helado<BR>infernal del Mountain<BR>en media hora...<KEY><W><C>
+=37 3
++msg:1:1:¡¿Quééé?!<KEY><W><C>
+=26 1
++msg:1:1:¡Si ni Louie con el<BR>estómago vacío pudo<BR>terminársela!<KEY><W><C>
+=3 1
++msg:2:6:La verdad es que me<BR>costó un poquito...<KEY>
+=45 2
++msg:2:6:Pero estaba riquísima.<BR>Y como me la terminé,<BR>me salió gratis.<KEY><W><C>
+=48 2
++msg:1:1:Con lo chiquita que eres,<BR>¿dónde te cabe tanta<BR>comida?<KEY><W><C>
+=3 1
++msg:2:6:Dicen que para los dulces<BR>una tiene otro estómago.<KEY><W><C>
+=26 1
++msg:1:1:...Sí, pero...<KEY><W><C>
+=55 2
++msg:2:6:¿Qué comeré la próxima<BR>vez?<KEY><W><C>
+=58 6

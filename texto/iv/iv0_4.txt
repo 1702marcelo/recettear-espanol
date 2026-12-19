@@ -1,0 +1,13 @@
+@iv/iv0_4.ivt
+=1 15
++msg:3:2:Muy bien. Esta es la cuota<BR>de la semana.<KEY><W><C>
+=17 3
++msg:3:2:¡Felicidades!<KEY>
+=21 1
++msg:3:2:He cobrado la cuota<BR>de esta semana en su<BR>totalidad.<KEY>
+=23 1
++msg:3:2:¡Sigamos esforzándonos<BR>la semana que viene!<KEY><W><C>
+=25 11
++msg:1:1:¡Lo logréee!<KEY>
++msg:1:1:¡La semana que viene<BR>también cuento contigo,<BR>Tear!<KEY><C><W>
+=38 6

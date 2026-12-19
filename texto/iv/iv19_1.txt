@@ -1,0 +1,41 @@
+@iv/iv19_1.ivt
+=1 12
++msg:0:2:¿Tienes un momento?<KEY><W><C>
+=14 10
++msg:1:1:¿Qué pasa?<KEY><W><C>
+=2 1
++msg:0:2:Creo que ya es hora<BR>de empezar a aceptar<BR>encargos.<KEY><W><C>
+=23 1
++msg:1:1:...¿Encargos?<KEY><W><C>
+=2 1
++msg:0:2:Hasta ahora entregábamos<BR>la mercancía en el acto.<KEY>
++msg:0:2:Con un encargo, la entrega<BR>se hace unos días después.<KEY>
++msg:0:2:Los clientes no siempre<BR>te indicarán una fecha<BR>de entrega,<KEY>
++msg:0:2:pero si te piden algo<BR>para dentro de unos días,<BR>prueba a aceptarlo.<KEY>
+=37 1
++msg:0:2:Eso sí, siempre que creas<BR>que puedes tenerlo<BR>listo a tiempo.<KEY><W><C>
+=23 1
++msg:1:1:¿Y si ya tengo lo que me<BR>piden? ¿Puedo entregárselo<BR>en el momento?<KEY><W><C>
+=41 2
++msg:0:2:No, me temo que eso no<BR>es posible.<KEY>
++msg:0:2:Los clientes suelen<BR>elegir la fecha que más<BR>les conviene.<KEY>
++msg:0:2:Si te dicen "dentro<BR>de tantos días", lo mejor<BR>es respetarlo.<KEY>
+=37 1
++msg:0:2:Asegúrate de abrir la<BR>tienda el día acordado.<KEY>
++msg:0:2:De lo contrario, no podrás<BR>entregar el encargo.<KEY><W><C>
+=50 2
++msg:1:1:¡Ah, claro! Tengo que<BR>abrir la tienda.<KEY><W><C>
+=41 2
++msg:0:2:Además... Muchos clientes<BR>hacen encargos de varias<BR>cosas a la vez.<KEY>
++msg:0:2:Es una buena oportunidad<BR>para vender muchos<BR>artículos,<KEY>
+=57 1
++msg:0:2:así que procura<BR>aprovecharla.<KEY><W><C>
+=59 3
++msg:1:1:...Parece difícil.<KEY><W><C>
+=63 2
++msg:0:2:Si hablas conmigo<BR>en la tienda,<KEY>
++msg:0:2:podrás consultar<BR>los encargos que tengas<BR>pendientes.<KEY>
++msg:0:2:Si se te olvida alguno,<BR>acuérdate de revisarlos,<BR>¿sí?<KEY><W><C>
+=68 3
++msg:1:1:¡Sí, entendido! Voy<BR>a hacer todo lo que pueda.<KEY><W><C>
+=72 6

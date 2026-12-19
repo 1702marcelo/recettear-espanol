@@ -1,0 +1,24 @@
+@iv/iv17_38.ivt
+=1 29
++msg:2:20:¡Buenasss, parejita!<KEY><W><C>
+=31 1
++msg:1:1:¿Eh? ¿Hoy viniste sola?<BR>¿Y Alouette?<KEY><W><C>
+=33 2
++msg:2:20:Tampoco estamos pegadas<BR>todo el santo día, ¿sabes?<KEY><W><C>
+=36 3
++msg:1:1:¿Ah, no?<KEY><W><C>
+=40 2
++msg:2:20:Conozco a la señorita<BR>desde niña. Antes éramos<BR>inseparables,<KEY>
++msg:2:20:pero bueno... eso no puede<BR>durar para siempre.<KEY><W><C>
+=46 2
++msg:2:20:...Aunque, a ver,<KEY>
+=49 1
++msg:2:20:no es que me parezca<BR>mal que ustedes estén<BR>siempre juntas.<KEY>
++msg:2:20:Son tan tiernas que da<BR>gusto verlas.<KEY><W><C>
+=52 3
++msg:0:2:N-no es...<KEY><W><C>
+=56 2
++msg:2:20:Mira, se puso colorada.<KEY><W><C>
+=59 2
++msg:0:2:En absoluto. Deje<BR>de tomarme el pelo,<BR>por favor.<KEY><W><C>
+=62 11

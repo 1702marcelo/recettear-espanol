@@ -1,0 +1,32 @@
+@iv/iv17_3.ivt
+=1 22
++msg:4:19:Vaya, Recette. Como<BR>siempre, al pie del<BR>mostrador. Muy loable.<KEY><W><C>
+=24 2
++msg:1:1:Alouette, te veo muy<BR>contenta.<KEY><W><C>
+=27 2
++msg:4:19:Sí. Ahora voy a ir a comer<BR>foie gras con padre.<KEY><W><C>
+=30 15
++msg:1:1:¿Qué es el "fuá gras"?<KEY><W><C>
+=46 2
++msg:4:19:¡Qué horror! ¡No conocer<BR>el foie gras! La pobreza<BR>es un pecado.<KEY><W><C>
+=49 3
++msg:1:1:Uuuh... ¡Teeeear!<KEY><W><C>
+=53 12
++msg:0:2:Ya voy, ya voy...<KEY><W><C>
+=66 2
++msg:0:2:El foie gras es un<BR>ingrediente de lujo.<BR>Es hígado de ganso.<KEY>
++msg:0:2:Alimentan al ganso en<BR>exceso para que acumule<BR>grasa en el hígado.<KEY>
+=72 1
++msg:0:2:Lo más común es comerlo<BR>salteado.<KEY><W><C>
+=31 1
++msg:1:1:Ahhh... ¿Será rico?<KEY><W><C>
+=27 2
++msg:4:19:Es un manjar de lujo. Por<BR>supuesto que es delicioso.<KEY>
++msg:4:19:No tiene consistencia<BR>alguna,<KEY>
++msg:4:19:resulta extrañamente<BR>empalagoso y grasiento...<KEY>
++msg:4:19:Una exquisitez sin igual.<KEY><W><C>
+=3 1
++msg:1:1:...¿Dijiste que era<BR>rico, verdad?<KEY><W><C>
+=84 15
++msg:4:19:P-por supuesto.<KEY><W><C>
+=100 8

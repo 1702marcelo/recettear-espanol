@@ -1,0 +1,32 @@
+@iv/iv7_11.ivt
+=1 13
++msg:4:9:...Sabía que vendrían.<KEY><W><C>
+=15 18
++msg:1:1:¡¿Griff?! Entonces,<BR>¿esta torre...?<KEY><W><C>
+=13 1
++msg:4:9:Con mi poder desperté<BR>las ruinas que dormían<BR>aquí desde antaño.<KEY><W><C>
+=3 1
++msg:0:2:Las ruinas de la<BR>antigüedad... Jamás<BR>imaginé que existieran.<KEY><W><C>
+=38 3
++msg:1:1:Pero... ¿por qué?<KEY><W><C>
+=42 2
++msg:4:9:¿Acaso no sienten algo<BR>que viene de la cima<BR>de esta torre?<KEY><W><C>
+=45 15
++msg:0:2:Esta fuerza mágica...<BR>¡No puede ser!<KEY><W><C>
+=61 3
++msg:1:1:...Disculpen, pero yo no<BR>siento nada de nada.<KEY><W><C>
+=65 2
++msg:4:9:Es natural. Solo lo<BR>perciben quienes poseen<BR>poder mágico.<KEY><W><C>
+=68 2
++msg:1:1:Me siento un poquito<BR>excluida...<KEY><W><C>
+=71 3
++msg:4:9:Bien... Se acabó<BR>la charla.<KEY>
++msg:4:9:¡Su viaje termina aquí!<KEY><W><C>
+=76 2
++msg:1:1:¿Eh?<KEY><W><C>
+=79 2
++msg:4:9:¡No puedo permitir que se<BR>sigan entrometiendo<BR>en mis planes!<KEY><W><C>
+=82 7
++msg:1:1:¡G-Griff!<KEY><W><C>
++msg:0:2:¡Cuidado! ¡Apártate!<KEY><W><C>
+=91 8

@@ -1,0 +1,68 @@
+@iv/iv7_4.ivt
+=1 13
++msg:4:9:...Así que es aquí.<KEY><W><C>
+=15 11
++msg:1:1:¡Sííí, bienveni...!<KEY>
+=27 22
++msg:1:1:¡¿G-Griff...?!<KEY><W><C>
+=50 3
++msg:4:9:Je... Me recuerdas.<KEY><W><C>
+=54 2
++msg:1:1:¿Vino a comprarnos algo?<KEY>
++msg:1:1:¿Qué clase de artículo<BR>busca?<KEY><W><C>
+=57 2
++msg:4:9:...No. Espera un momento.<KEY><W><C>
+=60 2
++msg:1:1:¿Sí?<KEY><W><C>
+=13 1
++msg:4:9:Vine a hacerte una<BR>advertencia.<KEY><W><C>
+=65 2
++msg:1:1:¿Una advertencia?<KEY><W><C>
+=68 2
++msg:4:9:¡Sal de esta ciudad<BR>ahora mismo!<KEY><W><C>
+=60 2
++msg:1:1:¿Eh?<KEY><W><C>
+=13 1
++msg:4:9:¡Te he dicho que salgas de<BR>esta ciudad ahora mismo!<KEY><W><C>
+=76 2
++msg:1:1:¿P-por qué?<KEY><W><C>
+=57 2
++msg:4:9:El motivo... no te lo<BR>puedo decir.<KEY><W><C>
+=83 2
++msg:1:1:¡Entonces no quiero!<KEY>
++msg:1:1:No tengo ninguna intención<BR>de irme de esta ciudad.<KEY><W><C>
+=68 2
++msg:4:9:¡¿Qué?! ¡Con lo que me<BR>ha costado...!<KEY><W><C>
+=60 2
++msg:1:1:Le agradezco que se<BR>haya tomado la molestia<BR>de avisarme.<KEY>
++msg:1:1:Entiendo que debe<BR>de tener algún motivo<BR>especial... Pero...<KEY><W><C>
+=94 2
++msg:4:9:No te irás de la ciudad.<BR>¿Eso es?<KEY><W><C>
+=76 2
++msg:1:1:¡Sí!<KEY><W><C>
+=100 3
++msg:4:9:Ya veo...<KEY>
++msg:4:9:Entonces no tengo más<BR>que decirte.<KEY><W><C>
+=105 5
++msg:1:1:Pues yo...<KEY>
++msg:1:1:Yo sí tengo algo<BR>que decirle.<KEY><W><C>
+=94 2
++msg:4:9:¿Qué?<KEY><W><C>
+=54 2
++msg:1:1:¡Ya que se tomó<BR>la molestia de venir,<BR>cómpreme algo!<KEY><W><C>
+=13 1
++msg:4:9:...<KEY>
+=101 1
++msg:4:9:Si la próxima vez que nos<BR>veamos aún me consideras<BR>un cliente,<KEY>
++msg:4:9:tal vez te compre algo...<KEY><W><C>
+=60 2
++msg:1:1:Soy comerciante.<KEY>
++msg:1:1:Pase lo que pase,<BR>seguiré vendiéndoles<BR>cosas a mis clientes.<KEY><W><C>
+=50 2
++msg:4:9:...Ya veo.<KEY>
++msg:4:9:Mucha suerte, terca.<KEY><W><C>
+=131 6
++msg:1:1:...Griff.<KEY><W><C>
+=77 1
++msg:1:1:¡Ya verá cómo consigo<BR>que sea mi cliente!<KEY><W><C>
+=140 5

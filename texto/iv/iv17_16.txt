@@ -1,0 +1,27 @@
+@iv/iv17_16.ivt
+=1 31
++msg:1:1:Hola, ¿de compras?<KEY><W><C>
+=33 2
++msg:4:8:Ay, hola. Vine a comprar<BR>para la cena. ¿Qué<BR>prepararé hoy?<KEY>
++msg:4:8:Como solo cocino para mí,<BR>hago cosas muy sencillas.<KEY><W><C>
+=37 2
++msg:0:2:Cocinar para una sola<BR>persona es más difícil<BR>de lo que parece.<KEY><W><C>
+=40 2
++msg:1:1:¿Qué suele preparar?<KEY><W><C>
+=43 2
++msg:4:8:A ver... Ayer, si mal<BR>no recuerdo,<KEY>
++msg:4:8:fideos con dorada, tofu<BR>de sésamo, ciruelas fritas<BR>y guiso de congrio.<KEY><W><C>
+=48 2
++msg:4:8:Me da pena que sean cosas<BR>tan sencillitas...<KEY><W><C>
+=51 4
++msg:1:1:...Oye, Tear.<KEY>
++msg:1:1:Nosotras, ayer...<BR>¿qué cenamos?<KEY><W><C>
++msg:0:2:Una mezcla de arroz y tofu<BR>bañada en salsa de soja.<KEY><W><C>
++msg:1:1:...A mí me gusta bastante<BR>eso, ¿sabes?<KEY><W><C>
++msg:0:2:Sí... La verdad es<BR>que es rico.<KEY><W><C>
++msg:1:1:Sí... Aunque me hubiera<BR>gustado ponerle cebollín.<KEY><W><C>
++msg:0:2:Ahora el cebollín<BR>está caro.<KEY><W><C>
++msg:1:1:Sí, es verdad...<KEY><W><C>
+=63 16
++msg:4:8:¿Ay?<KEY><W><C>
+=80 11

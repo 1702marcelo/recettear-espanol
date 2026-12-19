@@ -1,0 +1,69 @@
+@kyaku/nagi.txt
+=1 30
++msg00:01:s01:Ay, ¿cuánto me pagaría<BR>por esto?
++msg00:05:s01:¿Se podrá vender esto?
++msg00:00:s03:¿Por cuánto podría<BR>venderlo?
++msg00:01:s03:Hay algo que quisiera<BR>que me comprara.
++msg00:00:s00:Ya no me cabe nada en casa<BR>y pensé en vender lo<BR>que no necesito.
++msg00:01:s00:Pensaba vender algunas<BR>cosas que ya no necesito.
++msg00:01:s01:Me han dicho que esto es<BR>una antigüedad, ¿sabe?
++msg01:04:s08:¿Me daría esto?
++msg01:01:s05:Ay, esto me gusta.
++msg01:01:s06:Eso es bonito, ¿verdad?
++msg01:01:s07:Me llevaré esto.
++msg01:04:s00:Hola. Hoy vine a hacer<BR>unas compras, ¿sabe?
++msg01:04:s07:Tardé tres días en llegar<BR>hasta aquí.<C>Es que quería esto<BR>a toda costa.
++msg01:01:s08:Estaba buscando esto.
++msg02:04:s05:Ay, eso mismo.
++msg02:04:s06:Veo que me entiende<BR>muy bien.
++msg02:04:s11:Je, je, je... Qué bien<BR>elige. Eso, por favor.
++msg02:01:s07:Eso de ahí... ¿Me lo<BR>vendería?
++msg03:03:s12:Qué problema... Es<BR>un poquito bajo.
++msg03:03:s13:A ese precio...
++msg03:03:s12:A ese precio no se lo<BR>puedo vender.
++msg03:03:s12:Ay, qué problema... Es<BR>menos de lo que esperaba.
++msg03:00:s10:Le agradecería mucho que<BR>me pagara un poquito más.
++msg03:03:s10:¿No sería tan amable<BR>de ofrecerme algo más?
++msg04:03:s12:Qué problema... Es<BR>un poquito caro.
++msg04:03:s13:A ese precio...
++msg04:00:s12:A ese precio no lo<BR>puedo comprar.
++msg04:03:s12:Ay, qué problema... Es más<BR>caro de lo que esperaba.
++msg04:00:s09:Le agradecería mucho que<BR>me lo dejara un poquito<BR>más barato.
++msg04:03:s09:¿No podría hacerme<BR>una pequeña rebaja?
++msg05:04:s05:Esa cantidad me parece<BR>bien.
++msg05:04:s04:Qué alivio. Eso sí<BR>puedo pagarlo.
++msg05:01:s14:Sí, está bien. Muchas<BR>gracias.
++msg05:01:s15:Sí, así está bien.
++msg05:04:s22:Fue una muy buena compra.
++msg06:03:s20:Me falta muchísimo dinero.
++msg06:03:s19:Parece que esta compra<BR>está fuera de mi alcance.
++msg06:03:s21:Me temo que no puedo<BR>comprarlo.
++msg07:03:s19:Estoy algo cansada...<BR>Me iré a casa por hoy.
++msg07:03:s19:Permítame volver en otra<BR>ocasión.
++msg08:03:s13:Eso es... un poco...
++msg08:03:s12:Ay, qué problema. No es<BR>eso lo que quería.
++msg08:03:s16:No es lo que busco...
++msg09:03:s21:¿No tiene...?
++msg09:00:s19:Ah, ¿no hay? Bueno,<BR>no hay nada que hacer.
++msg09:01:s19:No, no. Discúlpeme por<BR>pedirle algo tan difícil.
++msg10:03:s20:A ese precio no está<BR>a mi alcance. Probaré<BR>en otra tienda.
++msg10:03:s21:Me temo que no puedo<BR>pagar tanto.
++msg11:03:s21:A ese precio es imposible,<BR>me temo.
++msg11:02:s21:¡Debo decir que es...<BR>demasiado poco!
++msg11:06:s16:Ayyy...<C>...No, este... No va a ser<BR>posible, lo siento.
++msg12:01:s18:Quisiera comprar<BR><S>.
++msg12:00:s18:Estoy buscando<BR><S>.
++msg12:01:s08:¿Aquí venden<BR><S>?
++msg12:01:s00:¿Tienen<BR><S>?
++msg13:04:s14:Esa cantidad me parece<BR>bien.
++msg13:04:s15:Qué alivio. Por ese precio<BR>sí puedo venderlo.
++msg13:04:s14:De acuerdo. Muchas<BR>gracias.
++msg13:04:s15:Con mucho gusto se<BR>lo venderé.
++msg15:01:s18:Quisiera <D1><BR><S>.<C><DA> voy<BR>a venir. ¿Me lo prepara?
++msg16:04:s00:¿Tendrá mi pedido de<BR><S>?
++msg16:01:s00:Hoy vine por mi pedido<BR>de <S>.
++msg17:03:s21:Ah, ya veo... Qué pena.
++msg17:03:s19:En ese caso, no hay<BR>nada que hacer.
++msg18:03:s21:Le hice un encargo,<BR>pero ya pasó la fecha,<BR>así que voy a cancelarlo.
++msg19:06:s16:Ay, me falta muchísimo<BR>dinero.
++msg19:03:s19:Parece que esta compra<BR>está fuera de mi alcance.

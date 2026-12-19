@@ -1,0 +1,42 @@
+@iv/iv3_3.ivt
+=1 13
++msg:2:4:Ay, ay, ay... Que me<BR>pase esto a mí...<KEY><W><C>
+=16 13
++msg:1:1:Disculpe... ¿Está bien?<KEY><W><C>
+=30 3
++msg:2:4:Me temo... que hasta<BR>aquí llegué...<KEY><W><C>
+=34 23
++msg:1:1:Esto... Yo...<KEY><W><C>
+=58 2
++msg:2:4:...Es broma.<KEY>
++msg:2:4:Mira que preocuparte<BR>por la ladrona que acaba<BR>de atacarte...<KEY>
+=63 2
++msg:2:4:¡Ay!<KEY><W><C>
+=66 2
++msg:1:1:¡Ah, sí que está herida!<KEY>
+=69 1
++msg:1:1:Tome, use este ungüento.<KEY><W><C>
+=71 12
++msg:0:2:¿Eh? ¿Tenías eso<BR>escondido?<KEY><W><C>
+=84 2
++msg:1:1:Je, je... Perdóname, Tear.<KEY><W><C>
+=58 2
++msg:2:4:...<KEY>
+=90 1
++msg:2:4:Qué par de chicas tan<BR>raras, de veras.<KEY><W><C>
+=27 1
++msg:0:2:¡La única rara es ella!<BR>A mí no me meta en el<BR>mismo saco.<KEY><W><C>
+=95 2
++msg:2:4:¿Ah, sí? A mí me parece<BR>que hacen buena pareja.<KEY><W><C>
+=98 2
++msg:0:2:...<KEY><W><C>
+=101 2
++msg:2:4:Bueno, hasta otra,<BR>pequeñas.<KEY><W><C>
+=105 3
++msg:1:1:Yo soy Recette y ella<BR>es Tear.<KEY>
++msg:1:1:Tenemos una tienda<BR>en la colina. Se llama<BR>"Recettear".<KEY><W><C>
+=111 2
++msg:2:4:...Ah, ¿sí? Me acordaré.<KEY><W><C>
+=114 2
++msg:1:1:¡Muchas gracias!<KEY><W><C>
+=119 8

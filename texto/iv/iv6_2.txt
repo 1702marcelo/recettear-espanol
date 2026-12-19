@@ -1,0 +1,31 @@
+@iv/iv6_2.ivt
+=1 28
++msg:1:1:¡Holaaa!<KEY><W><C>
+=30 2
++msg:2:11:¡Eh! ¡Justo a tiempo!<KEY><W><C>
+=33 2
++msg:1:1:¿Justo a tiempo?<KEY><W><C>
+=36 2
++msg:2:11:Es que quería pedirles<BR>un favor.<KEY><W><C>
+=27 1
++msg:0:2:Si se trata de un lío,<BR>puede ahorrárnoslo.<KEY><W><C>
+=30 1
++msg:2:11:No, no, nada complicado.<KEY>
++msg:2:11:Quiero que lleven este<BR>paquete al orfanato<BR>cerca de la plaza.<KEY>
++msg:2:11:Ahora mismo no me puedo<BR>mover de aquí.<KEY><W><C>
+=46 2
++msg:1:1:Ah, ¿era eso? ¡Pan comido!<KEY><W><C>
+=30 2
++msg:2:11:Menos mal. Me sacan<BR>de un apuro.<KEY><W><C>
+=52 2
++msg:1:1:¿Vamos de una vez, Tear?<KEY><W><C>
+=55 3
++msg:0:2:De acuerdo.<KEY>
++msg:0:2:El Gremio de Mercaderes<BR>siempre nos ha ayudado<BR>mucho.<KEY>
+=60 1
++msg:0:2:Y tampoco está de más<BR>que nos deban un favor.<KEY><W><C>
+=62 2
++msg:2:11:Oigan, oigan...<BR>Tengan piedad de este<BR>pobre viejo.<KEY><W><C>
+=65 3
++msg:1:1:¡Bueno, allá vamooos!<KEY><W><C>
+=69 10

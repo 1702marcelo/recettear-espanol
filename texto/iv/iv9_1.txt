@@ -1,0 +1,38 @@
+@iv/iv9_1.ivt
+=1 14
++msg:1:1:¡Hoy también voy<BR>a darlo todo!<KEY><W><C>
+=16 22
++msg:1:1:¿Mmm? Esa chica...<KEY><W><C>
+=39 10
++msg:4:0:...<KEY><W><C>
+=50 2
++msg:1:1:...No me quita los ojos<BR>de encima.<KEY>
++msg:1:1:¿Tendrá ganas de entrar<BR>a la tienda?<KEY><W><C>
+=48 1
++msg:4:0:...<KEY><W><C>
+=56 2
++msg:1:1:Por si acaso, ¡a sonreír!<KEY>
+=59 2
++msg:1:1:Je, je...<KEY><W><C>
+=48 1
++msg:4:0:...<KEY><W><C>
+=64 14
++msg:1:1:Este... ¿Y ahora qué hago?<KEY><W><C>
+=79 12
++msg:0:2:...¿Se puede saber qué<BR>estás haciendo?<KEY><W><C>
+=93 6
++msg:1:1:...¡Ah, Tear!<KEY>
++msg:1:1:Una chica estaba mirando<BR>el interior desde<BR>la ventana,<KEY>
++msg:1:1:¡y con mi sonrisa le<BR>decía que aquí se puede<BR>entrar sin miedo!<KEY><W><C>
+=103 22
++msg:1:1:¿Eh? Ya no está...<KEY><W><C>
+=126 2
++msg:1:1:Seguro que...<KEY>
++msg:1:1:¡Seguro que le dio miedo<BR>esa cara tuya y salió<BR>corriendo!<KEY><W><C>
+=130 2
++msg:0:2:Ah, así que era eso...<KEY><W><C>
+=133 15
++msg:1:1:Este... Tear, ¿sabes<BR>que das miedo hasta<BR>cuando sonríes?<KEY><W><C>
+=149 3
++msg:1:1:¡Aaaah, que era bromaaaa!<KEY><W><C>
+=153 8

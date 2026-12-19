@@ -1,0 +1,24 @@
+@iv/iv17_6.ivt
+=1 25
++msg:1:1:¡Vivaaa! ¡Otro día<BR>precioso!<KEY>
++msg:1:1:El cielo azul, las nubes<BR>blancas...<KEY>
+=28 8
++msg:1:1:Y Louie tirado en el<BR>suelo...<KEY><W><C>
+=37 25
++msg:1:1:...Un momento.<KEY>
+=63 1
++msg:1:1:¡¿Está bien, Louie?!<KEY><W><C>
+=65 2
++msg:2:3:Un hongo anaranjado...<KEY>
++msg:2:3:Parecía que si me lo<BR>comía... iba a crecer...<KEY><W><C>
+=69 7
++msg:1:1:¡E-espere! ¿Adónde va,<BR>Louie?<KEY><W><C>
+=77 3
++msg:0:2:Antes de comer hongos<BR>hay que saber muy bien<BR>de qué tipo son...<KEY><W><C>
+=82 2
++msg:1:1:Pero... si son de los<BR>que crecen por aquí,<BR>creo que no pasa nada.<KEY><W><C>
+=85 2
++msg:0:2:¿Acaso tú ya hiciste... la<BR>investigación pertinente?<KEY><W><C>
+=88 2
++msg:1:1:Je, je.<KEY><W><C>
+=91 8

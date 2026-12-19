@@ -1,0 +1,14 @@
+@iv/iv15_2.ivt
+=1 19
++msg:1:1:Hola. Qué buen tiempo<BR>hace, ¿no?<KEY><W><C>
+=21 2
++msg:2:13:...Mmm, hasta un poquito<BR>de calor.<KEY>
+=16 1
++msg:2:13:En días así, a una se le<BR>antoja algo bien frío.<KEY><W><C>
+=26 3
++msg:1:1:¿Verdad que sí?<KEY><W><C>
+=30 12
++msg:0:2:¿Ampliamos la selección<BR>de artículos refrescantes<BR>en la tienda?<KEY><W><C>
+=43 2
++msg:1:1:¡Sí! Buena idea.<KEY><W><C>
+=46 11

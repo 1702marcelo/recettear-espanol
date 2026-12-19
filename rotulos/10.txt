@@ -1,0 +1,86 @@
+@ ivent/fairymeets
+x 0 0 640 64
+t 18 1 604 62 credits 22 Un hada y una niña · Segundo encuentro
+@ ivent/gorem_serif01
+x 0 0 640 64
+t 18 1 604 62 persona 24,font Con una piedra mágica que ha absorbido hadas
+@ ivent/gorem_serif02
+x 0 0 640 64
+t 18 1 604 62 persona 24,font puedo reconstruir un gólem
+@ ivent/gorem_serif03
+x 0 0 640 64
+t 18 1 604 62 persona 24,font y crear algo como esto.
+@ ivent/gorem_serif04
+x 0 0 640 64
+t 18 1 604 62 persona 24,font Bien, ya va siendo hora de que se retiren...
+@ ivent/hajimari
+x 0 0 640 128
+t 18 1 604 126 puesto 26,font,gap=39 La historia empieza el día|en que conocí a Tear...
+@ ivent/howto
+x 0 0 640 64
+t 18 1 604 62 credits 22 Cómo abrir tu tienda...
+@ ivent/jibunga
+x 0 0 640 128
+t 18 1 604 126 puesto 26,font,gap=39 Ah, ¿que por qué se nos ocurrió|abrir una tienda de objetos?
+@ ivent/kitanokuni01
+x 0 0 640 64
+t 18 1 604 62 puesto 25,font Después de tantas cosas, por fin pagué la deuda.
+@ ivent/kitanokuni02
+x 0 0 640 64
+t 18 1 604 62 puesto 25,font Sigo llenando papeles y llevándome regaños,
+@ ivent/kitanokuni03
+x 0 0 640 64
+t 18 1 604 62 puesto 25,font pero, a fin de cuentas...
+@ ivent/kitanokuni03_2
+x 0 0 640 128
+t 18 1 604 126 puesto 26,font,gap=38 Desde entonces, Tear y yo|seguimos con la tienda, como siempre...
+@ ivent/kousite
+x 0 0 640 128
+t 18 1 604 126 puesto 26,font,gap=39 Y así empezaron nuestros días|al frente de una tienda de objetos.
+@ ivent/moji_imauchi
+x 0 0 640 128
+t 18 1 604 126 puesto 25,font,gap=35 «Recettear»...|Disfruten mientras puedan|de esos aires de grandeza.
+@ ivent/moji_kokone
+x 0 0 640 128
+t 18 1 604 126 puesto 25,font ...Así que es aquí.
+@ ivent/moji_maiiwa
+x 0 0 640 128
+t 18 1 604 126 puesto 25,font,gap=35 ...En fin, da igual.|¡Yo les enseñaré lo que es|tener categoría!
+@ ivent/moji_nanahika
+x 0 0 640 128
+t 18 1 604 126 puesto 25,font,gap=38 Bueno, Alouette, en tu caso|la fama te viene de tus padres.
+@ ivent/moji_sateoki
+x 0 0 640 128
+t 18 1 604 126 puesto 25,font,gap=38 La tienda insolente que se atrevió|a robarnos el protagonismo...
+@ ivent/moji_shobo
+x 0 0 640 128
+t 18 1 604 126 puesto 25,font,gap=38 ¡Qué poca cosa!|¿Por qué vendrá tanta gente?
+@ ivent/moji_usai
+x 0 0 640 128
+t 18 1 604 126 puesto 25,font,gap=38 ¡Cállate! Algún día será mía,|así que viene a ser lo mismo.
+@ ivent/news_messe
+x 0 0 640 64
+t 18 1 604 62 titular 24,font Louie, el aventurero, se fuga sin pagar la comida
+@ ivent/nichijou
+x 0 0 640 64
+t 18 1 604 62 puesto 25,font le dio un toque de emoción a mi vida.
+@ ivent/owari
+x 0 0 640 128
+t 18 1 604 126 puesto 26,font,gap=39 Y así terminaron los días|en que tenía que pagar la deuda.
+@ ivent/recetter
+x 0 0 640 64
+t 18 1 604 62 credits 23 «RECETTEAR»
+@ ivent/totuzen
+x 0 0 640 64
+t 18 1 604 62 puesto 25,font Aquella hadita que apareció de repente...
+@ ivent/tuduku
+x 0 0 640 128
+t 18 1 604 126 puesto 26,font,gap=39 Y así siguieron nuestros días|al frente de una tienda de objetos.
+@ ivent/kitanokuni04
+x 0 0 640 128
+t 16 9 608 52 credits 30 Recettear sin fin
+t 16 65 608 46 puesto 23 ¿Días tranquilos?
+@ ivent/kitanokuni05
+x 0 0 640 128
+t 56 8 528 57 canta 26,tilt=-2 ♪ La, la, lalalá...
+t 56 66 528 56 canta 24,tilt=2 La, la, lalalá... ♪

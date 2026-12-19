@@ -1,0 +1,232 @@
+#Una tienda y una deuda
+1_1 Cinco minutos más
+1_2 Antes de levantar la persiana
+1_3 El Gremio de Mercaderes
+1_15 La primera compra
+1_16 Una atención de la casa
+1_4 Cómo llenar las mesas
+1_5 La mesa del escaparate
+1_6 Detrás del mostrador
+1_7 La hora de la verdad
+1_8 ¡Mi primera venta!
+2_1 Un hada y una niña
+2_2 Una visita a la hora de cenar
+2_3 El nombre de la tienda
+2_14 Las horas del día
+2_5 Hay que madrugar
+2_6 ¿Qué hago hoy?
+2_15 Una propuesta de Tear
+0_8 El precio de los caramelos
+0_6 Un vistazo al calendario
+0_4 La cuota de la semana
+#El gremio y las lecciones de Tear
+1_9 Con las manos vacías
+1_10 ¿Qué es un gremio?
+1_11 Los servicios del gremio
+1_12 El nivel mercantil
+1_13 Objetos desconocidos
+1_24 Identificar los hallazgos
+1_14 Un paseo por la ciudad
+1_25 Los secretos de la fusión
+19_1 Encargos y fechas de entrega
+19_2 Una máquina que vende sola
+19_3 La nube anaranjada
+#Louie y la Sala de Pruebas
+2_7 El Gremio de Aventureros
+2_8 Un espadachín sin un pix
+2_10 Con un hada de escolta
+2_11 Un portal muy práctico
+2_9 Al final de la prueba
+2_12 El contenido del cofre
+2_13 Una retirada a tiempo
+#Charme y la Senda de Jade
+3_1 La mazmorra viva
+3_2 Una ladrona se presenta
+3_3 La disputa por el tesoro
+3_8 Pensamientos de vuelta a casa
+3_4 Una visita inesperada
+3_5 La tarjeta de Charme
+3_6 ¡Espérame, hermanita!
+3_7 Noticias de una mazmorra
+#Tielle y el Jardín de Ámbar
+4_1 Alguien está llorando
+4_2 ¡No te acerques!
+4_3 El extraño remedio
+4_4 El despertar de la pequeña arquera
+4_5 ¿Ya estás bien?
+4_6 Una tarjeta para las amigas
+#Caillou y los objetos de hechicería
+5_6 Un pequeño devoto
+5_1 Quiero hablar con la dueña
+5_7 Una visita en otras circunstancias
+5_2 Dónde buscar los tres ingredientes
+5_3 Entrega rápida
+5_4 Una espera demasiado larga
+5_5 Entre el gremio y la iglesia
+#Elan y la gente del barrio
+6_1 La cuenta del tabernero
+6_2 Un encargo del gremio
+6_3 Tras la entrega
+6_4 El empleado más grande
+6_5 Un viejo conocido
+6_6 De vuelta a las mazmorras
+#Alouette y Prime
+0_3 La tienda de la competencia
+10_1 Una infiltración impecable
+10_2 La heredera de Bicbashi
+10_3 Al pie del mostrador
+10_4 Una conversación con padre
+10_6 Prime sabe dónde buscar
+#Euria y el arte de vender
+11_1 Un cuadro para toda la vida
+#Griff y la torre
+7_1 Los humanos y las hadas
+7_2 Un extraño en la noche
+7_3 Lo que piensan las hadas
+7_4 Un cliente difícil
+7_5 Louie trae noticias
+7_6 La entrada sellada
+7_11 Un antiguo poder
+7_12 Un desafío en las alturas
+7_7 El guardián del sello
+7_8 El combate da un vuelco
+7_9 El precio de la magia
+7_14 Lo que habría hecho Griff
+7_10 El título de aventurero
+7_15 Cuestión de suerte
+#Nagi y el camino a casa
+8_1 De la taberna a casa
+8_2 Un puerro para la cena
+8_3 Como en su propia casa
+8_4 Ya falta poquito
+8_5 ¿Quién ganó?
+8_6 Una petición muy cortés
+#Arma y el misterio de las ruinas
+9_1 Una presencia silenciosa
+9_2 Aprender a conversar
+12_1 Recettear sin fin
+12_2 Algo anda mal
+12_3 Intrusión detectada
+12_4 Rivales en la mazmorra
+12_21 Un encuentro con el financista
+12_6 Una voz conocida
+12_7 La cita en el último piso
+12_8 Piedras gigantes
+12_9 Parecidos de familia
+12_10 Alguien se adelantó
+12_11 Un héroe muy peculiar
+12_12 Parece un simple cadáver
+12_13 La pregunta de Avare
+12_14 Lo que guarda una piedra
+12_15 La reconstrucción
+12_16 A la cuenta de tres
+12_17 Voces a lo lejos
+12_18 Un reencuentro con Prime
+12_19 El lugar de Arma
+12_20 De vuelta a casa
+#A la puerta del orfanato
+13_1 Una casualidad
+13_2 El tiempo libre de Caillou
+13_3 ¡Estás rodeado!
+13_4 El arte del camuflaje
+#Unas vueltas por la ciudad
+14_1 El ladrón del barrio
+14_2 Olor a barril
+14_3 Aventureros de taberna
+14_4 Descanso en la plaza
+14_5 El aroma del atardecer
+14_6 Un asaltante picante
+14_11 El tablón de misiones
+14_12 Un negocio siempre lleno
+14_13 La canción del regreso
+14_14 Louie en la iglesia
+14_15 El trabajo de Tear
+14_16 Hierbas silvestres
+14_18 Las recetas del gran cocinero
+14_19 La suerte de hoy
+14_20 Una colección de sellos
+14_21 ¿Me lleva a casa?
+15_2 Algo bien frío
+15_4 El jefe gremial y su esposa
+15_5 Una muñeca descosida
+15_7 Las monedas de la fuente
+15_8 Un paseo al sol
+15_9 ¿Qué hay para cenar?
+15_10 Una noche despejada
+16_1 La plaza de día
+16_2 La plaza al atardecer
+16_3 La plaza de noche
+16_4 La taberna vacía
+16_5 La iglesia vacía
+16_6 Alguien en la taberna
+#Conversaciones entre amigos
+17_1 El pastel de Knulp
+17_2 El vino preferido de Charme
+17_3 Una lección de alta cocina
+17_4 Un paseo en dirigible
+17_5 La red de Euria
+17_6 Louie y el hongo anaranjado
+17_7 Una ardilla cautelosa
+17_8 Encuentro en la oscuridad
+17_9 ¿Qué le hace el sol a Griff?
+17_10 Un olfato infalible
+17_11 El orfanato vacío
+17_12 El negocio de cambiar pix
+17_13 La temporada del caviar
+17_14 Un mapa de postres
+17_15 La ropa de Nagi
+17_16 Cocinar para una sola persona
+17_17 ¡Que viva la cerveza!
+17_18 Un secreto de Caillou
+17_19 El futuro de Elan
+17_20 Arma y la lluvia
+17_21 ¡Estoy en la ruina!
+17_22 Comida del pueblo llano
+17_23 Ocho horas por una tarta
+17_24 El sueño de volar
+17_25 Un admirador del firmamento
+17_26 Madrugar en la iglesia
+17_27 El apetito de Tielle
+17_28 ¿Todo el día de paseo?
+17_29 La era de la inversión
+17_30 La máquina de Nagi
+17_31 Consejos de taberna
+17_33 El almuerzo compartido
+17_34 Concurso de catadores
+17_35 Un regalo para el nieto
+17_36 El broche extraviado
+17_37 Una mesa para cuatro
+17_38 Prime va por su cuenta
+17_39 La alumna modelo
+17_40 El misterio de las trufas
+17_41 La hermana de Tielle
+17_42 Noticias del bosque
+17_44 Preguntarle a Nagi por una calle
+17_46 El alboroto de la taberna
+17_47 Modales en la mesa
+17_48 Una pregunta para Charme
+17_49 El licor y la princesa
+#Historias que se cruzan
+18_1 La niña y la libélula
+18_2 Ajustes al atardecer
+18_3 Las penas de Griff
+18_4 Un interrogatorio con Charme
+18_5 Las reglas que nadie explica
+18_6 El invierno en el norte
+18_7 Dos amigos de la infancia
+18_8 Un remedio dulce
+18_9 La pesca del pan de nuez
+18_10 La fuerza de un sacerdote
+#La última cuota y otros desenlaces
+0_5 Cuando no alcanza el dinero
+0_1 La dureza del mundo
+0_2 ¿Habrá sido un sueño?
+1_17 La última semana
+1_18 El día señalado
+1_19 Un último pago
+1_20 La brisa de la noche
+1_21 ¿No te olvidas de nada?
+1_22 Un mensaje de Alouette y Prime
+0_18 Supervivencia con ventaja
+0_19 Supervivencia desde cero
+0_17 La enciclopedia completa

@@ -1,0 +1,49 @@
+@iv/iv7_8.ivt
+=1 14
++msg:4:9:¡¡Guaaaah!!<KEY><W><C>
+=16 10
++msg:1:1:Griff...<KEY><W><C>
+=27 4
++msg:1:1:¡Ay!<KEY><W><C>
+=13 1
++msg:4:9:¡Aléjense de aquí<BR>de inmediato!<KEY><W><C>
+=34 3
++msg:1:1:...Pero...<KEY><W><C>
+=13 1
++msg:4:9:¡El dios demoníaco está<BR>fuera de control!<KEY>
++msg:4:9:A este paso ni yo podré<BR>controlarlo.<KEY>
++msg:4:9:¡Si no quieren que las<BR>arrastre, huyan ya!<KEY><W><C>
+=42 2
++msg:1:1:¡Venga con nosotras,<BR>Griff!<KEY><W><C>
+=45 2
++msg:4:9:...<KEY>
+=48 1
++msg:4:9:De veras... Qué criatura<BR>tan extraña eres.<KEY>
++msg:4:9:...<KEY><W><C>
+=50 2
++msg:4:9:Lo siento... ¡Me quedo<BR>a sellarlo!<KEY><W><C>
+=53 2
++msg:1:1:¡¿Eh?!<KEY><W><C>
+=56 2
++msg:4:9:¡No te confundas!<BR>Un poder incontrolable<BR>solo es un estorbo.<KEY>
++msg:4:9:¡Eso es todo!<KEY><W><C>
+=61 2
++msg:1:1:Griff...<KEY><W><C>
+=64 2
++msg:4:9:Y tú, hada... ¡No, Tear!<KEY>
++msg:4:9:¡Te la encargo!<BR>¿Entendido?<KEY><W><C>
+=68 12
++msg:0:2:¡Sí!<KEY><W><C>
+=43 1
++msg:1:1:¡Griff!<KEY><W><C>
+=13 1
++msg:4:9:¡Váyanse ya!<KEY><W><C>
+=85 4
++msg:1:1:¡Espere!<KEY>
+=90 1
++msg:1:1:Me prometió que vendría<BR>a la tienda... No se<BR>le olvide, ¿sí?<KEY><W><C>
+=92 4
++msg:4:9:Jum...<KEY><W><C>
+=97 6
++msg:0:2:¡Vamos! ¡Date prisa,<BR>por favor!<KEY><W><C>
+=104 8

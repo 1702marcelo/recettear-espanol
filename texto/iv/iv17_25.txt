@@ -1,0 +1,33 @@
+@iv/iv17_25.ivt
+=1 14
++msg:2:14:¡Ohhh, qué cielo tan<BR>hermoso!<KEY>
++msg:2:14:Nada como esta época<BR>del año para mirar<BR>las estrellas.<KEY><W><C>
+=17 2
++msg:2:14:Si no recuerdo mal,<BR>al oeste se ve la<BR>constelación del Hongo.<KEY>
++msg:2:14:Al sur, el Pescador<BR>de Costa y Miku con<BR>el Puerro.<KEY>
++msg:2:14:Y la de Milán está...<KEY><W><C>
+=22 4
++msg:2:14:...A ver, ¿era en esa<BR>dirección?<KEY><W><C>
+=27 10
++msg:2:14:Mmm...<KEY>
++msg:2:14:Pensándolo bien,<BR>la plaza de noche da<BR>un poquito de miedo.<KEY>
++msg:2:14:Dicen que por aquí<BR>aparece un espectro negro<BR>de garras enormes...<KEY><W><C>
+=40 2
++msg:4:9:Oye, ¿tienes un<BR>momento...?<KEY><W><C>
+=43 5
++msg:2:14:¿Qué pasa? ¿Querías<BR>algo de mí...?<KEY><W><C>
+=49 13
++msg:2:14:...<KEY><W><C>
+=63 4
++msg:2:14:¡¡Aaaaah!! ¡¡Apareció el<BR>espectro de las garras!!<KEY><W><C>
+=68 3
++msg:4:9:Oye, espera...<KEY>
++msg:4:9:...<KEY><W><C>
+=73 2
++msg:4:9:¿Soy yo el espectro<BR>de las garras?<KEY><W><C>
+=76 18
++msg:1:1:¿No acabas de oír<BR>un grito espantoso?<KEY><W><C>
++msg:0:2:...Sí, como el de alguien<BR>en plena agonía.<KEY><W><C>
++msg:1:1:Qué miedo, ¿nos vamos<BR>a casa...?<KEY><W><C>
++msg:0:2:Por supuesto.<KEY><W><C>
+=98 8

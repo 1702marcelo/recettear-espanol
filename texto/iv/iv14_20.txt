@@ -1,0 +1,15 @@
+@iv/iv14_20.ivt
+=1 21
++msg:1:1:Cuando era chiquita<BR>venía mucho a la iglesia,<BR>¿sabes?<KEY><C><W>
+=24 1
++msg:0:2:Eso sí me sorprende.<KEY><C><W>
+=26 2
++msg:1:1:Cada vez que venías,<BR>te ponían un sello<BR>en la libreta.<KEY>
++msg:1:1:Y cuando juntabas muchos<BR>sellos, te los cambiaban<BR>por dulces.<KEY><W><C>
+=30 2
++msg:0:2:...Es decir, que venías<BR>por los dulces.<KEY><W><C>
+=33 2
++msg:1:1:¡Premiooo!<KEY><W><C>
+=36 15
++msg:0:2:Me imaginaba algo así.<KEY><W><C>
+=52 6

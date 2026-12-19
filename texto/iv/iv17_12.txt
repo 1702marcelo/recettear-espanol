@@ -1,0 +1,67 @@
+@iv/iv17_12.ivt
+=1 14
++msg:4:18:Mmm...<KEY><W><C>
+=16 22
++msg:4:18:¡Ah! ¡Ya lo tengo!<KEY><W><C>
+=39 1
++msg:4:18:¡Esta vez sí! Creo<BR>que soy un genio...<KEY>
+=41 17
++msg:4:18:Me asusta mi propio<BR>talento.<KEY><W><C>
+=4 1
++msg:0:2:...<KEY><W><C>
+=61 1
++msg:0:2:¿Nos vamos?<KEY><W><C>
+=63 8
++msg:4:18:¡Oigan, escuchen! ¡Si se<BR>van ahora se arrepentirán!<KEY>
++msg:4:18:¡A la diosa de la ocasión<BR>hay que agarrarla<BR>por el flequillo!<KEY><W><C>
+=73 7
++msg:0:2:¡No entiendo nada!<KEY>
++msg:0:2:Seguro que otra vez estaba<BR>tramando una barbaridad,<BR>¿verdad?<KEY><W><C>
+=82 2
++msg:4:18:Tan descortés como<BR>siempre.<KEY>
+=68 1
++msg:4:18:Pero te voy a perdonar ese<BR>tonito, solo por esta vez.<KEY><W><C>
+=87 3
++msg:4:18:¿De acuerdo? Presten<BR>atención, que se lo<BR>explico.<KEY><W><C>
+=91 2
++msg:0:2:¡No, gracias!<KEY><W><C>
+=14 1
++msg:4:18:Cuando venda mi mercancía,<BR>no cobraré en pix.<KEY>
++msg:4:18:Voy a usar otra moneda<BR>totalmente distinta.<BR>Por ejemplo...<KEY>
+=68 1
++msg:4:18:¿Qué tal "pex"?<KEY><W><C>
+=4 1
++msg:0:2:¡Pero si hasta el nombre<BR>suena a imitación barata!<KEY><W><C>
+=101 2
++msg:4:18:Para comprar mis productos<BR>habrá que cambiar pix<BR>por pex.<KEY>
++msg:4:18:El cambio mínimo será<BR>de 100 mil pix.<KEY>
++msg:4:18:Por supuesto, el que<BR>cambie su dinero tendrá<BR>muchas ventajas.<KEY>
++msg:4:18:...A ver, ¿qué tal un<BR>interés del 36 % anual?<KEY>
+=68 1
++msg:4:18:¡Quien cambie 100 mil<BR>pix recibirá 36 mil<BR>pex al año!<KEY>
++msg:4:18:¡Así se van a apuntar<BR>todos!<KEY><W><C>
+=4 1
++msg:0:2:¡¿Cómo piensa pagar<BR>semejante interés?!<KEY><W><C>
+=112 2
++msg:4:18:Muy fácil. La clave<BR>es pagar los intereses<BR>en pex.<KEY>
+=39 1
++msg:4:18:¡Según mis cuentas,<BR>mientras entren más socios<BR>no habrá quiebra!<KEY><W><C>
+=78 2
++msg:0:2:...Haga el cálculo de<BR>cuántos socios necesitará<BR>dentro de cinco años.<KEY><W><C>
+=121 2
++msg:4:18:Eso es muy fácil...<KEY><W><C>
+=124 2
++msg:4:18:¿Eh?<KEY><W><C>
+=4 1
++msg:0:2:Por mucho que lo intente,<BR>no habrá más socios<BR>que habitantes.<KEY><W><C>
+=14 1
++msg:4:18:...<KEY>
+=39 1
++msg:4:18:Me largo antes y listo.<KEY><W><C>
+=134 2
++msg:0:2:...De veras.<KEY>
+=92 1
++msg:0:2:Nosotras nos vamos. ¡Es<BR>una pérdida de tiempo!<KEY><W><C>
+=139 7
++msg:4:18:...¿Y si mejor me<BR>aprovecho de la moda<BR>de la vida sana?<KEY><W><C>
+=147 4

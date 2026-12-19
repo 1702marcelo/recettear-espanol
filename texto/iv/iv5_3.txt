@@ -1,0 +1,32 @@
+@iv/iv5_3.ivt
+=1 15
++msg:1:1:¡Bienvenidooo!<KEY>
+=17 22
++msg:1:1:¡Oh!<KEY><W><C>
+=40 11
++msg:2:5:¡Eh!<KEY>
++msg:2:5:¿Ya tienes todo lo<BR>que encargué?<KEY><W><C>
+=53 3
++msg:1:1:Je, je, je...<KEY><W><C>
+=57 2
++msg:2:5:¿Qué te pasa? Me das<BR>escalofríos...<KEY><W><C>
+=3 1
++msg:1:1:¡Tachááán!<KEY><W><C>
+=63 2
++msg:2:5:¡Oh! Fuiste más rápida<BR>de lo que esperaba.<KEY><W><C>
+=3 1
++msg:1:1:¡Es lo mínimo que se<BR>puede esperar de mí!<KEY><W><C>
+=68 3
++msg:2:5:...¿Y a ti qué te pasa?<BR>¿A qué viene ese aire<BR>de superioridad?<KEY>
++msg:2:5:Ni que fueras la dueña...<KEY><W><C>
+=73 2
++msg:1:1:¡Que te diiigo que la<BR>dueña soy yo!<KEY><W><C>
+=76 15
++msg:2:5:Ya estás otra vez<BR>con eso...<KEY>
+=45 1
++msg:2:5:Bueno, aunque no seas<BR>la dueña, aprende al menos<BR>a atender bien.<KEY>
++msg:2:5:Porque de ahora en<BR>adelante voy a venir<BR>a menudo.<KEY><W><C>
+=95 5
++msg:1:1:¡Jum!<KEY>
++msg:1:1:¡Si yo ya atiendo<BR>de maravilla!<KEY><W><C>
+=102 4

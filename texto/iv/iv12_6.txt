@@ -1,0 +1,71 @@
+@iv/iv12_6.ivt
+=1 20
++msg:1:1:¡Arma!<KEY><W><C>
+=22 1
++msg:4:10:...<KEY><W><C>
+=24 12
++msg:0:2:Ten cuidado. Hay algo<BR>extraño en su actitud.<KEY><W><C>
+=37 1
++msg:1:1:...¿Eh?<KEY><W><C>
+=39 3
++msg:4:0:Una decisión muy<BR>sensata... Tear.<KEY><W><C>
+=44 29
++msg:1:1:¡¿Esta persona...<BR>no es Arma?!<KEY><W><C>
+=74 2
++msg:4:0:...Lo intuiste, ¿eh?<KEY>
++msg:4:0:Tú sí sabes quién soy,<BR>¿verdad, Tear?<KEY>
++msg:4:0:Con todo lo que hice<BR>por ti...<KEY><W><C>
+=79 22
++msg:0:2:...¡No puede ser!<KEY><W><C>
+=39 2
++msg:4:0:Cuánto tiempo, Tear.<KEY>
++msg:4:0:Y encantado de conocerte,<BR>pequeña Recette.<KEY><W><C>
+=100 1
++msg:4:27:Soy Avare, presidente<BR>de la Financiera Terme.<KEY><W><C>
+=108 2
++msg:1:1:¡¿Eh?! ¿Por qué tiene<BR>el presidente el aspecto<BR>de Arma?<KEY><W><C>
+=22 1
++msg:4:27:Nuestra empresa se ha<BR>hecho con el control<BR>de este gólem.<KEY>
++msg:4:27:Podríamos decir... que lo<BR>hemos pirateado.<KEY>
++msg:4:27:Ahora mismo solo lo<BR>uso para comunicarme<BR>con ustedes,<KEY>
++msg:4:27:pero con esta terminal<BR>se puede hacer cualquier<BR>cosa.<KEY><W><C>
+=119 2
++msg:0:2:No puede ser...<KEY><W><C>
+=44 1
++msg:1:1:¡Devuélvale a Arma<BR>su cuerpo!<KEY><W><C>
+=124 2
++msg:0:2:¡¿Desde el principio<BR>iba usted tras el poder<BR>de Arma?!<KEY><W><C>
+=22 1
++msg:4:27:Sí, así es. Y si te<BR>envié a esta ciudad<KEY>
++msg:4:27:fue precisamente para que<BR>reunieras información.<KEY>
++msg:4:27:¿No te lo había dicho?<KEY><W><C>
+=20 1
++msg:0:2:...<KEY>
++msg:0:2:No vine aquí en calidad<BR>de espía.<KEY>
++msg:0:2:Actúo por mi propia<BR>voluntad.<KEY>
++msg:0:2:He observado todo<BR>este tiempo la ciudad,<BR>las mazmorras y a Arma.<KEY>
++msg:0:2:¡Y decidí que nadie<BR>debe ponerle las manos<BR>encima a ese poder!<KEY><W><C>
+=141 15
++msg:4:27:...Qué decepción.<KEY>
++msg:4:27:Se supone que las hadas<BR>son fieles sirvientas<BR>de los humanos...<KEY><W><C>
+=20 1
++msg:0:2:¡Pero cómo se atreve!<KEY><W><C>
+=161 2
++msg:4:27:En fin... No he venido<BR>a discutir contigo.<KEY>
++msg:4:27:Conseguí la información<BR>sin necesidad de tus<BR>informes.<KEY>
+=75 1
++msg:4:27:Aunque me salió algo cara.<KEY><W><C>
+=20 1
++msg:0:2:¿Quién habría hecho<BR>semejante trato...?<KEY>
++msg:0:2:Muy pocos saben del poder<BR>de Arma.<KEY><W><C>
+=39 2
++msg:4:27:...Uy, hasta ahí puedo<BR>contar.<KEY>
++msg:4:27:Cuando tienes a alguien<BR>en tus manos, hay que<BR>saber aprovecharlo.<KEY><W><C>
+=20 1
++msg:0:2:¿En sus manos...?<KEY><W><C>
+=22 1
++msg:4:27:En fin... Lamento<BR>que hayan venido hasta<BR>aquí para nada,<KEY>
++msg:4:27:pero me temo que tendrán<BR>que volver por las buenas.<KEY>
+=75 1
++msg:4:27:Y si oponen resistencia...<KEY><W><C>
+=181 8

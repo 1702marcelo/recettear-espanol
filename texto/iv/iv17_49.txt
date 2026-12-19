@@ -1,0 +1,66 @@
+@iv/iv17_49.ivt
+=1 22
++msg:4:19:Recette, ¿estabas<BR>al tanto?<KEY><W><C>
+=3 1
++msg:1:1:Si me preguntas de repente<BR>si estaba al tanto...<KEY><W><C>
+=26 2
++msg:4:19:Al parecer, hace poco<BR>hubo un golpe de Estado<BR>en cierto reino.<KEY><W><C>
+=29 2
++msg:1:1:Ahhh... Ya veo.<KEY><W><C>
+=32 2
++msg:4:19:...Qué poco entusiasmo.<KEY>
++msg:4:19:Bueno, no importa.<KEY><W><C>
+=36 2
++msg:4:19:Como el rey no tenía<BR>mala reputación entre<BR>sus súbditos,<KEY>
++msg:4:19:corre el rumor de que<BR>alguien orquestó el golpe<BR>desde las sombras.<KEY><W><C>
+=41 2
++msg:4:19:...Y aquí viene lo<BR>interesante.<KEY>
++msg:4:19:En esa familia real<BR>hay una princesa que<BR>desapareció tras el golpe.<KEY>
++msg:4:19:Dicen que los nobles<BR>leales al rey quieren<BR>ponerla al frente<KEY>
++msg:4:19:y se desviven por<BR>recuperar la gloria<BR>de antaño.<KEY>
++msg:4:19:¡Presiento que se avecina<BR>otra tormenta!<KEY><W><C>
+=48 2
++msg:1:1:Ahhh... Ya veo.<KEY><W><C>
+=32 2
++msg:4:19:...Sigues mostrando<BR>poquísimo entusiasmo.<KEY>
++msg:4:19:¿No te interesa?<KEY><W><C>
+=3 1
++msg:1:1:Mmm... Es que todo eso<BR>me parece tan lejano<BR>que suena irreal...<KEY><W><C>
+=58 2
++msg:4:19:Con esa actitud, tu<BR>tiendecita nunca dejará<BR>de ser insignificante.<KEY><W><C>
+=61 2
++msg:1:1:¡Eeeh, eso no tiene<BR>nada que ver!<KEY><W><C>
+=21 1
++msg:4:19:Escúchame bien, Recette.<KEY>
+=17 1
++msg:4:19:Un comerciante debe<BR>informarse de lo que pasa<BR>en el mundo y entenderlo.<KEY>
++msg:4:19:Por más ajena que te<BR>parezca una noticia,<BR>todo está relacionado.<KEY>
++msg:4:19:Obtener toda la<BR>información posible es<BR>parte del oficio.<KEY>
++msg:4:19:¡Es lo más elemental<BR>en la sociedad de la<BR>información!<KEY><W><C>
+=72 16
++msg:1:1:Ah, sí. Tienes razón.<BR>Gracias, Alouette.<KEY><W><C>
+=89 2
++msg:4:19:De veras, cuánto<BR>trabajo me das.<KEY><W><C>
+=92 2
++msg:4:19:Ah, y una última cosa.<KEY>
++msg:4:19:La especialidad de ese<BR>reino es el licor y dicen<BR>que es muy popular.<KEY><W><C>
+=96 2
++msg:4:19:Que tengas un buen día.<KEY><W><C>
+=99 5
++msg:1:1:...El licor y la princesa,<BR>¿eh?<KEY><W><C>
+=105 11
++msg:4:4:Oye, quería preguntarte<BR>una cosa.<KEY><W><C>
+=117 3
++msg:1:1:Ah, Charme, ¿qué pasa?<KEY><W><C>
+=21 1
++msg:4:4:¿Qué día de cada mes salía<BR>la revista "Entre copas"?<KEY><W><C>
+=124 2
++msg:1:1:"Entre copas" sale el día<BR>25 de cada mes.<KEY>
++msg:1:1:¿Quiere que le pida<BR>un ejemplar?<KEY><W><C>
+=21 1
++msg:4:4:Mmm, no hace falta. Ya<BR>la compraré por ahí.<KEY>
+=130 1
++msg:4:4:Gracias, querida.<KEY><W><C>
+=132 5
++msg:1:1:...El licor y la princesa,<BR>¿eh?<KEY><W><C>
+=138 4

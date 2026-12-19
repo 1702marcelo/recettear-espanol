@@ -1,0 +1,28 @@
+@iv/iv18_7.ivt
+=1 19
++msg:5:7:¡Eh! ¡Pero si es Caillou!<KEY><W><C>
+=21 9
++msg:4:5:¡Ah! ¡¿E-Elan?!<KEY><W><C>
+=31 2
++msg:5:7:Veo que te sigue gustando<BR>la iglesia.<KEY><W><C>
+=34 3
++msg:4:5:¿Y eso qué tiene que ver?<BR>No es que venga porque<BR>me guste...<KEY><W><C>
+=38 2
++msg:5:7:Antes veníamos mucho<BR>juntos, ¿te acuerdas?<KEY>
++msg:5:7:Aunque era para que nos<BR>dieran dulces...<KEY><W><C>
+=42 2
++msg:4:5:Eso fue hace tanto que ya<BR>ni me acuerdo.<KEY><W><C>
+=31 2
++msg:5:7:...Ya veo. Pues yo diría<BR>que no has cambiado mucho.<KEY><W><C>
+=48 2
++msg:4:5:Eres tú el que no<BR>cambia, Elan.<KEY>
++msg:4:5:Yo no puedo seguir siendo<BR>siempre el de antes...<KEY><W><C>
+=52 5
++msg:5:7:O-oye... Caillou.<KEY><W><C>
+=58 14
++msg:5:7:Parece que todavía va<BR>a necesitar un poco más<BR>de tiempo...<KEY><W><C>
+=73 18
++msg:1:1:Así que de chico<BR>Caillou también venía<BR>por los dulces.<KEY><W><C>
+=92 2
++msg:0:2:Creo que ese no era el<BR>tema de la conversación.<KEY><W><C>
+=95 8

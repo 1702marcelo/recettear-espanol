@@ -1,0 +1,20 @@
+@iv/iv15_7.ivt
+=1 40
++msg:1:2:¿Eh? Algo brilla dentro<BR>de la fuente...<KEY><W><C>
+=42 1
++msg:2:1:Ah, son monedas.<KEY><W><C>
+=44 3
++msg:1:2:¡¿Monedas?! ¿Qué<BR>hacen ahí?<KEY><W><C>
+=42 1
++msg:2:1:Tear, cuando ves<BR>una fuente,<KEY>
++msg:2:1:¿no te entran unas ganas<BR>locas de tirar una moneda?<KEY><W><C>
+=51 2
++msg:1:2:...<KEY>
++msg:1:2:...No me digas que tú<BR>lo has hecho.<KEY><W><C>
+=56 3
++msg:2:1:Je, je. La verdad,<BR>una vez, hace tiempo...<KEY><W><C>
+=60 17
++msg:2:1:¡Ah! Pero ya no lo voy<BR>a hacer, ¿eh?<KEY><W><C>
+=3 1
++msg:1:2:...Por supuesto que no.<KEY><W><C>
+=80 6

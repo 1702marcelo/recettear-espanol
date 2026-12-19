@@ -1,0 +1,26 @@
+@iv/iv3_1.ivt
+=1 22
++msg:1:1:¿Este es el último piso<BR>de la mazmorra?<KEY><W><C>
+=24 1
++msg:0:2:Estrictamente hablando,<BR>no.<KEY>
++msg:0:2:Por ahora no podemos<BR>avanzar más,<KEY>
+=27 1
++msg:0:2:pero creo que la próxima<BR>vez podremos bajar<BR>aún más.<KEY><W><C>
+=29 16
++msg:1:1:¿Y cómo es eso?<KEY><W><C>
+=24 1
++msg:0:2:Esta mazmorra cambia<BR>de forma cada vez<BR>que alguien entra.<KEY>
++msg:0:2:Hay quien dice que quizá<BR>esté midiendo la valía<BR>de quien entra.<KEY>
++msg:0:2:De ahí que a veces<BR>la llamen "la mazmorra<BR>viviente".<KEY>
+=9 1
++msg:0:2:...Aunque la verdad sigue<BR>siendo un misterio.<KEY><W><C>
+=52 2
++msg:1:1:Mmm...<KEY>
++msg:1:1:¿Será que la pobre<BR>mazmorra se aburre<BR>aquí solita?<KEY><W><C>
+=56 2
++msg:2:0:O sea que nos trae<BR>a los aventureros para<BR>pasar el rato...<KEY>
+=60 1
++msg:2:0:Ya veo... Pues creo que<BR>por ahí van los tiros.<KEY><W><C>
+=62 26
++msg:0:0:¡¿Q-quién anda ahí?!<KEY><W><C>
+=89 6

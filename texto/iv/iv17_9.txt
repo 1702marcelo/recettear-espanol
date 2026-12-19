@@ -1,0 +1,30 @@
+@iv/iv17_9.ivt
+=1 22
++msg:1:1:¡Es de noche!<KEY>
++msg:1:1:Y si es de noche en la<BR>plaza, no puede faltar...<KEY><W><C>
+=25 12
++msg:1:1:¡Sííí, aquí está Griff!<KEY><W><C>
+=38 3
++msg:4:9:¿De qué hablas?<KEY><W><C>
+=4 1
++msg:1:1:Ya veo que le sigue<BR>encantando la plaza<BR>de noche.<KEY>
+=44 1
++msg:1:1:¿Está durmiendo bien?<KEY><W><C>
+=46 2
++msg:4:9:Déjame en paz.<KEY><W><C>
+=49 2
++msg:1:1:¿Será que se derrite<BR>si le da el sol?<KEY><W><C>
+=52 2
++msg:4:9:Qué estupidez...<KEY><W><C>
+=55 2
++msg:1:1:Entonces, ¿por qué nunca<BR>lo vemos de día?<KEY><W><C>
+=38 1
++msg:4:9:...<KEY>
++msg:4:9:Es que de día...<BR>hay demasiada luz.<BR>Y me molesta.<KEY><W><C>
+=4 1
++msg:1:1:...Ah, ya veo.<KEY>
+=36 1
++msg:1:1:Pues para lo poco que le<BR>da el sol, está bastante<BR>bronceado.<KEY><W><C>
+=65 2
++msg:4:9:Mira, esto no es que me<BR>haya bronceado...<KEY><W><C>
+=68 11

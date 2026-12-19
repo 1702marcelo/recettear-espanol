@@ -1,0 +1,23 @@
+@iv/iv17_1.ivt
+=1 12
++msg:4:5:...Qué aburrimiento.<KEY><W><C>
+=14 11
++msg:1:1:Ah, Caillou.<KEY><W><C>
+=26 5
++msg:4:5:Vaya, tú otra vez...<BR>Hoy no reparten dulces.<KEY><W><C>
+=32 2
++msg:1:1:Perdona, pero ya no<BR>estoy en edad de andar<BR>en esas cosas.<KEY><W><C>
+=36 2
++msg:4:5:Ah, ¿sí...? Ahora que me<BR>acuerdo, ayer repartieron<KEY>
++msg:4:5:pastel de lodo del<BR>Misisipi. El especial de<BR>Knulp, del mercado oeste.<KEY>
+=40 1
++msg:4:5:Qué delicia.<KEY><W><C>
+=42 15
++msg:1:1:¡¿Cómo?!<KEY>
+=32 1
++msg:1:1:¡¿Por qué no me avisaste<BR>a mí también?!<KEY>
+=60 1
++msg:1:1:¡Yo quería probaaar!<KEY><W><C>
+=62 3
++msg:4:5:Eres un libro abierto...<KEY><W><C>
+=66 8

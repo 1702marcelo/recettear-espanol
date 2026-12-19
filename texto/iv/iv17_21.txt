@@ -1,0 +1,52 @@
+@iv/iv17_21.ivt
+=1 27
++msg:4:18:...Ay... ¿Qué voy a hacer?<KEY><W><C>
+=29 18
++msg:0:2:Qué raro verla tan<BR>abatida.<KEY>
++msg:0:2:¿Contrajo tantas deudas<BR>que ya no puede pagarlas?<KEY><W><C>
+=50 2
++msg:4:18:Mmm... No es eso, pero<BR>tampoco estás tan lejos.<KEY>
++msg:4:18:La central me mandó un<BR>montón de estas cosas...<KEY><W><C>
+=4 1
++msg:1:1:Nunca vi una máquina<BR>así. ¿Qué es?<KEY><W><C>
+=56 2
++msg:4:18:¡Un purificador de agua,<BR>mujer!<KEY><W><C>
+=4 1
++msg:0:2:Una máquina que limpia el<BR>agua que sale del grifo.<KEY><W><C>
++msg:1:1:¿Limpiar el agua<BR>del grifo? ...Ahora<BR>entiendo menos.<KEY><W><C>
+=62 14
++msg:0:2:Ah... Es verdad. En<BR>esta ciudad...<KEY><W><C>
+=77 2
++msg:4:18:...Exacto.<KEY>
++msg:4:18:Con tanta agua de<BR>manantial tan limpia,<BR>aquí nadie necesita esto.<KEY>
++msg:4:18:No hay manera de vender<BR>un purificador de agua.<KEY><W><C>
+=4 1
++msg:0:2:Y le han enviado una gran<BR>cantidad, ¿verdad?<KEY><W><C>
+=84 3
++msg:4:18:Aaaah, ¡esto es imposible!<KEY>
++msg:4:18:¡La ruina! ¡Estoy<BR>en la ruina!<KEY>
++msg:4:18:Buaaa... Adiós a mis<BR>sueños...<KEY><W><C>
+=90 3
++msg:1:1:¡Euria!<KEY><W><C>
+=94 22
++msg:4:18:¿Eh? S-sí...<KEY><W><C>
+=4 1
++msg:1:1:No entiendo mucho del<BR>asunto, ¡pero no se rinda!<KEY>
++msg:1:1:Usted y yo vamos<BR>por caminos muy,<BR>muy distintos,<KEY>
++msg:1:1:pero admiro que siga<BR>adelante aunque todos<BR>la rechacen.<KEY>
+=121 1
++msg:1:1:Así que... no renuncie<BR>a su sueño.<KEY><W><C>
+=50 2
++msg:4:18:Recette, querida...<KEY><W><C>
+=126 4
++msg:4:18:Tienes razón, esto no<BR>es propio de mí.<KEY>
+=131 1
++msg:4:18:¡Ya sé!<KEY>
++msg:4:18:¡Si no hay demanda,<BR>me la invento!<KEY>
+=134 1
++msg:4:18:¿Qué tal si echo unas<BR>impurezas en el manantial?<KEY><W><C>
+=136 16
++msg:0:2:Me parece que hubiera sido<BR>mejor no decirle nada.<KEY><W><C>
+=153 1
++msg:1:1:Ja, ja, ja...<KEY><W><C>
+=155 8

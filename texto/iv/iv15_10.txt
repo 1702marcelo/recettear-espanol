@@ -1,0 +1,28 @@
+@iv/iv15_10.ivt
+=1 29
++msg:1:1:¡Buenas nocheees!<KEY><W><C>
+=31 2
++msg:2:14:Hola, Recette. Buenas<BR>noches.<KEY>
+=34 1
++msg:2:14:¿De paseo a estas horas<BR>de la noche, pequeña?<KEY><W><C>
+=36 15
++msg:1:1:Este... Sí, algo así.<KEY>
+=9 1
++msg:1:1:¿Y usted?<KEY><W><C>
+=54 2
++msg:2:14:Yo estoy mirando<BR>las estrellas.<KEY><W><C>
+=3 1
++msg:0:2:¿Las estrellas...?<KEY><W><C>
+=32 1
++msg:2:14:Sí. Las noches en que<BR>está despejado,<KEY>
++msg:2:14:de vez en cuando<BR>vengo aquí a mirar<BR>las estrellas.<KEY><W><C>
+=3 1
++msg:1:1:Qué romántico es usted.<KEY><W><C>
+=31 2
++msg:2:14:Ja, ja, ja... Dicho<BR>así, me da un poco<BR>de vergüenza.<KEY><W><C>
+=3 1
++msg:0:2:...De todas formas, por la<BR>noche refresca bastante.<KEY>
++msg:0:2:Tenga mucho cuidado de no<BR>resfriarse, por favor.<KEY><W><C>
+=54 2
++msg:2:14:Gracias. Tendré cuidado.<KEY><W><C>
+=73 8

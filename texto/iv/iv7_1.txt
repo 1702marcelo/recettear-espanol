@@ -1,0 +1,46 @@
+@iv/iv7_1.ivt
+=1 14
++msg:0:2:...<KEY><W><C>
+=16 11
++msg:1:1:¿Qué te pasa, Tear?<KEY>
++msg:1:1:¿En qué piensas a estas<BR>horas de la noche?<KEY><W><C>
+=29 2
++msg:0:2:¿Y tú? Si no te acuestas<BR>pronto, mañana volverás<BR>a levantarte tarde.<KEY><W><C>
+=33 3
++msg:1:1:Je, je. Puede seeer.<KEY><W><C>
+=37 3
++msg:0:2:...<KEY>
++msg:0:2:Esa pequeña elfa...<KEY><W><C>
+=42 2
++msg:1:1:¿Tielle?<KEY>
+=45 1
++msg:1:1:Es la primera vez que veo<BR>a una elfa...<KEY><W><C>
+=14 1
++msg:0:2:Hay muchos pueblos<BR>que evitan a los humanos,<BR>además de los elfos.<KEY><W><C>
+=49 4
++msg:1:1:...¿Tan mal les caemos<BR>los humanos?<KEY><W><C>
+=54 2
++msg:0:2:Es que todos somos<BR>muy egoístas.<KEY>
++msg:0:2:Los humanos, los elfos...<BR>y las hadas.<KEY><W><C>
+=42 2
++msg:1:1:¿Tear...?<KEY><W><C>
+=61 2
++msg:0:2:Yo... No, las hadas,<BR>todas nosotras,<KEY>
++msg:0:2:hemos elegido vivir junto<BR>a los humanos...<KEY>
+=65 1
++msg:0:2:Solo que...<KEY><W><C>
+=25 1
++msg:1:1:...¿Solo que...?<KEY><W><C>
+=69 2
++msg:0:2:Ah, nada...<KEY>
+=55 1
++msg:0:2:No soy quién para opinar<BR>sobre lo que hacen<BR>otros pueblos...<KEY><W><C>
+=25 1
++msg:1:1:...¿Mmm?<KEY><W><C>
+=76 2
++msg:0:2:Ya es hora de dormir.<KEY>
+=79 1
++msg:0:2:Buenas noches. Hasta<BR>mañana...<KEY><W><C>
+=81 4
++msg:1:1:Ah... Tear...<KEY><W><C>
+=86 4

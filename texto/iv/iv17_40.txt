@@ -1,0 +1,39 @@
+@iv/iv17_40.ivt
+=1 22
++msg:4:19:Vaya, Recette. Al pie del<BR>mostrador, como siempre.<KEY><W><C>
+=24 2
++msg:1:1:Alouette, ¿otra vez vas<BR>a salir a comer algo?<KEY><W><C>
+=27 2
++msg:4:19:Sí. Esta vez voy a comer<BR>trufas con padre.<KEY><W><C>
+=30 15
++msg:1:1:¿Qué son las "trufas"?<KEY><W><C>
+=46 2
++msg:4:19:¡Qué horror! ¡No conocer<BR>las trufas!<KEY>
+=49 2
++msg:4:19:Se nota que eres pobre<BR>de nacimiento. Eres<BR>un caso difícil.<KEY>
+=28 1
++msg:4:19:Pues esta vez me dignaré<BR>a explicártelo yo misma.<KEY><W><C>
+=54 3
++msg:1:1:¡Sí, gracias, Alouette!<KEY><W><C>
+=58 3
++msg:4:19:S-sí... Agradécemelo.<KEY><W><C>
+=62 2
++msg:4:19:Las trufas son hongos.<KEY><W><C>
+=2 2
++msg:1:1:...<KEY><W><C>
+=68 2
++msg:4:19:...¿Sí?<KEY><W><C>
+=71 3
++msg:1:1:...¿Eso es todo?<KEY><W><C>
+=27 2
++msg:4:19:Sí, eso es todo.<KEY><W><C>
+=78 2
++msg:1:1:...Ah, hongos, ¿eh?<BR>Gracias, Alouette.<KEY><W><C>
+=81 2
++msg:4:19:Con tu permiso.<KEY><W><C>
+=84 4
++msg:1:1:...<KEY>
+=31 1
++msg:1:1:Siento que... faltó algo.<KEY>
++msg:1:1:¿Será que ya me acostumbré<BR>a las largas explicaciones<BR>de Tear?<KEY><W><C>
+=92 4

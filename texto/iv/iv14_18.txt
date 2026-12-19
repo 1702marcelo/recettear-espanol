@@ -1,0 +1,28 @@
+@iv/iv14_18.ivt
+=1 22
++msg:1:1:Hola, ¿de compras?<KEY><W><C>
+=24 1
++msg:2:13:Sí, unas cositas para<BR>el almuerzo...<KEY>
++msg:2:13:Con tanta variedad<BR>de ingredientes, una no<BR>sabe qué elegir.<KEY><W><C>
+=27 2
++msg:1:1:Con muchos ingredientes<BR>distintos se puede hacer<BR>un solo plato,<KEY>
++msg:1:1:y con un solo ingrediente<BR>se pueden hacer un montón<BR>de platos...<KEY>
+=9 1
++msg:1:1:¿No le parece cosa<BR>de magia?<KEY><W><C>
+=34 2
++msg:2:13:Ay, qué cosas tan<BR>lindas dices.<KEY><W><C>
+=37 2
++msg:2:13:Por cierto, ¿has oído<BR>hablar del cocinero<BR>legendario?<KEY><W><C>
+=41 15
++msg:1:1:¿Del cocinero legendario?<KEY><W><C>
+=24 1
++msg:2:13:Sí. Dicen que con<BR>ingredientes que dan<BR>asco de solo verlos<KEY>
++msg:2:13:prepara unos platos para<BR>chuparse los dedos.<KEY>
++msg:2:13:Por ejemplo...<KEY>
++msg:2:13:Ensalada de hígado<BR>de limo,<KEY>
++msg:2:13:cartílago de esqueleto<BR>frito,<KEY>
++msg:2:13:cangrejo volcánico<BR>en hojaldre... Y así<BR>muchos más.<KEY><W><C>
+=64 15
++msg:1:1:Parece... impresionante.<KEY>
++msg:1:1:¿De verdad se podrá<BR>comer eso?<KEY><W><C>
+=81 6

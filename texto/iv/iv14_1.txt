@@ -1,0 +1,32 @@
+@iv/iv14_1.ivt
+=1 22
++msg:3:14:Dicen que últimamente anda<BR>un ladrón por ahí.<KEY><W><C>
+=24 2
++msg:2:22:Qué peligro, ¿eh?<KEY><W><C>
+=4 1
++msg:3:14:Por lo visto ya les robó<BR>a varios aventureros.<KEY><W><C>
+=25 1
++msg:2:22:Qué miedo, caray.<KEY><W><C>
+=31 2
++msg:3:14:Bueno, si solo se mete<BR>con los aventureros,<KEY>
++msg:3:14:supongo que nosotros no<BR>tenemos mucho que temer...<KEY><W><C>
+=25 1
++msg:2:22:Más vale prevenir que<BR>lamentar, muchacho.<KEY><W><C>
+=37 25
++msg:1:1:Dicen que hay un ladrón.<KEY><W><C>
+=25 1
++msg:0:2:Qué inseguridad.<KEY>
+=65 1
++msg:0:2:Pero eso de quitarle<BR>a otro lo que es suyo...<BR>¡Es imperdonable!<KEY><W><C>
+=68 2
++msg:1:1:¿Cómo será?<KEY><W><C>
+=71 2
++msg:0:2:Seguro que es un bruto<BR>con una barba enorme.<KEY><W><C>
+=74 2
++msg:1:1:¿Algo así como el señor<BR>que dirige el gremio?<KEY><W><C>
+=77 2
++msg:0:2:Sí, más o menos así me<BR>lo imagino.<KEY><W><C>
+=80 19
++msg:4:11:¡Aaaachís! ¡Maldita sea!<KEY>
++msg:4:11:Rayos... Seguro que<BR>alguien anda hablando<BR>de mí.<KEY><W><C>
+=101 3

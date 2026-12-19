@@ -1,0 +1,6 @@
+@iv/iv12_12.ivt
+=1 20
++msg:1:1:No responde. Parece ser<BR>un simple cadáver.<KEY><C><W>
+=22 1
++msg:0:2:...Aunque sigue vivo.<KEY><C><W>
+=24 6

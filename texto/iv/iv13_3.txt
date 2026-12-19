@@ -1,0 +1,23 @@
+@iv/iv13_3.ivt
+=1 11
++msg:4:5:...<KEY><W><C>
+=13 19
++msg:1:1:¡Estás completamente<BR>rodeado!<KEY><W><C>
+=34 10
++msg:1:1:Caillou, ¿cuántas veces<BR>te encontré ya frente<BR>al orfanato?<KEY>
++msg:1:1:A estas alturas no será<BR>pura casualidad, ¿verdad?<KEY><W><C>
+=46 2
++msg:4:5:¡Qué pesada! ¡Admite que<BR>tienes tiempo de sobra!<KEY><W><C>
+=49 3
++msg:1:1:¡Ay, dime de una vez<BR>por qué vienes aquííí!<KEY><W><C>
+=11 1
++msg:4:5:¡Jum! Como si fuera<BR>a contártelo a ti...<KEY><W><C>
+=56 6
++msg:1:1:Ah, se volvió a escapar...<KEY><W><C>
+=63 1
++msg:0:2:¿No sería mejor que te<BR>dieras por vencida?<KEY><W><C>
+=27 1
++msg:1:1:¡L-la próxima vez sí<BR>que sí!<KEY><W><C>
+=67 14
++msg:0:2:Quizá tenía algo de razón<BR>con lo del tiempo libre.<KEY><W><C>
+=82 8

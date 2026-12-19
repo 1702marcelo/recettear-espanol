@@ -1,0 +1,35 @@
+@iv/iv17_35.ivt
+=1 28
++msg:4:22:¿Qué haré...?<KEY><W><C>
+=30 18
++msg:1:1:¿Qué le pasa, abuelo?<BR>Lo veo decaído...<KEY><W><C>
+=49 2
++msg:4:22:Ah, son ustedes, pequeñas.<BR>Perdonen si las preocupé.<KEY>
++msg:4:22:Es que uno de mis nietos<BR>cumple años pronto<KEY>
+=10 1
++msg:4:22:y no sé qué regalarle...<KEY><W><C>
+=4 1
++msg:0:2:Esa sí es una cuestión<BR>difícil.<KEY><W><C>
+=57 2
++msg:1:1:¿Qué podría ser...?<KEY><W><C>
++msg:0:2:¿Es niña o niño?<KEY><W><C>
+=49 2
++msg:4:22:Una niña. Creo que es un<BR>poquito menor que Recette.<KEY><W><C>
+=64 2
++msg:1:1:...En ese caso, ¡nada<BR>como una muñeca!<KEY><W><C>
++msg:0:2:¿Tú crees?<KEY>
++msg:0:2:A esa edad quieren parecer<BR>mayores. Quizá no le<BR>guste una muñeca.<KEY>
++msg:0:2:Algo más práctico, como<BR>una enciclopedia...<KEY><W><C>
+=70 1
++msg:1:1:¡¿Quééé?! ¡Eso solo va a<BR>hacer que lo quiera menos!<KEY><W><C>
+=72 2
++msg:0:2:En absoluto. Pensando en<BR>su futuro, una muñeca...<KEY><W><C>
+=75 2
++msg:1:1:¡Las muñecas también hacen<BR>falta para que crezca<BR>siendo cariñosa!<KEY><W><C>
++msg:0:2:Aquí no tengo suficiente<BR>material de consulta.<KEY>
++msg:0:2:¡Al volver, te daré<BR>una clase sobre el valor<BR>de las enciclopedias!<KEY><W><C>
++msg:1:1:¡Pues yo el otro día vi<BR>un libro sobre muñecas<BR>y personalidad!<KEY><W><C>
+=83 7
++msg:4:22:...<KEY>
++msg:4:22:Disculpen... ¿Holaaaa?<KEY><W><C>
+=91 4

@@ -1,0 +1,44 @@
+@iv/iv0_8.ivt
+=1 22
++msg:3:1:Oye, Tear, ¿qué fue eso?<KEY><W><C>
+=3 1
++msg:2:2:Un boletín de última hora.<KEY>
++msg:2:2:Transmiten noticias<BR>importantes sobre toda<BR>clase de asuntos.<KEY>
++msg:2:2:Esta vez dice que el<BR>precio de los caramelos<BR>se ha disparado.<KEY>
++msg:2:2:¡Presta mucha atención<BR>al comprar o vender<BR>caramelos!<KEY><W><C>
+=29 2
++msg:3:1:¿Se ha... disparado?<KEY><W><C>
+=3 1
++msg:2:2:Cuando algo escasea<BR>y su precio sube mucho,<BR>decimos que se dispara.<KEY>
++msg:2:2:Por lo general, llega<BR>a costar el doble<BR>de lo normal.<KEY>
++msg:2:2:Un caramelo cuesta<BR>300 pix, así que ahora<BR>rondará los 600.<KEY><W><C>
+=21 1
+=38 1
++msg:3:1:¿Y se va a quedar así<BR>de caro para siempre?<KEY><W><C>
+=3 1
++msg:2:2:No, con el tiempo volverá<BR>a su precio habitual.<KEY>
++msg:2:2:Aunque no sé si será<BR>mañana o dentro de<BR>una semana...<KEY><W><C>
+=58 3
++msg:3:1:Parece un poco<BR>complicado...<KEY><W><C>
+=3 1
++msg:2:2:Es difícil de entender<BR>hasta que una lo vive<BR>en persona.<KEY>
+=64 2
++msg:2:2:Menos mal que has tenido<BR>la oportunidad de verlo<BR>tan pronto.<KEY><W><C>
+=67 21
++msg:3:1:¡Ah! ¡Otra noticia!<KEY><W><C>
+=3 1
++msg:2:2:Lee con atención.<BR>Seguro que anuncian<BR>algo importante.<KEY><W><C>
+=91 3
++msg:3:1:¡S-sí!<KEY><W><C>
+=95 1
+!chr:1:move:500,40
+!chr:1:moveto:-600,40
+=98 1
+!wait:500
+=100 19
++msg:3:1:A ver...<KEY><W><C>
+=120 3
++msg:2:2:...B-bueno, parece<BR>que a veces también dan<BR>noticias así.<KEY><W><C>
+=124 3
++msg:3:1:A su manera... sí que era<BR>"importante", ¿no?<KEY><W><C>
+=128 6

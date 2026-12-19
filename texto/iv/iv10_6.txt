@@ -1,0 +1,41 @@
+@iv/iv10_6.ivt
+=1 13
++msg:4:19:...<KEY>
++msg:4:19:No está.<KEY><W><C>
+=16 2
++msg:4:19:Para empezar, ¿qué hago yo<BR>en un lugar como este?<KEY><W><C>
+=19 11
++msg:1:20:Sabía que te iba<BR>a encontrar aquí...<KEY><W><C>
+=31 23
++msg:4:19:¡¿D-de qué hablas?!<BR>Yo solo...<KEY>
++msg:4:19:Solo he venido porque<BR>se me ocurrió fastidiar<BR>un poco a Recette.<KEY><W><C>
+=56 3
++msg:1:20:...Mira que te cuesta<BR>decir lo que sientes.<KEY>
++msg:1:20:¿Se habrán ido a alguna<BR>mazmorra?<KEY><W><C>
+=13 1
++msg:4:19:Como si a mí me importara<BR>lo que hagan.<KEY>
++msg:4:19:...¡Seguro que andan<BR>por ahí deslomándose!<KEY><W><C>
+=64 2
++msg:1:20:...Bueno, ¿qué hacemos?<KEY>
++msg:1:20:¿Vamos a buscar a Recette<BR>y compañía?<KEY><W><C>
+=68 2
++msg:4:19:...<KEY><W><C>
+=71 2
++msg:4:19:Si tanto insistes en que<BR>quieres ver a Recette<BR>y a las demás,<KEY>
+=74 1
++msg:4:19:tal vez podría dignarme<BR>a acompañarte, ¿sabes?<KEY><W><C>
+=76 2
++msg:1:20:...¿Cómo?<KEY><W><C>
+=79 14
++msg:1:20:Sí, sí... Ya entendí.<KEY>
+=94 1
++msg:1:20:¡Ayyy, qué ganas<BR>tengo de ver a Recette<BR>y a las demás!<KEY><W><C>
+=96 2
++msg:4:19:En fin, qué remedio<BR>me queda.<KEY>
+=99 1
++msg:4:19:¡Anda, deprisa! ¡Vamos!<KEY><W><C>
+=101 5
++msg:1:20:...<KEY><W><C>
+=107 14
++msg:1:20:...Cuánto trabajo me<BR>das, señorita.<KEY><W><C>
+=122 6

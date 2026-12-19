@@ -1,0 +1,50 @@
+@iv/iv14_3.ivt
+=1 23
++msg:1:1:Oye, oye, Tear.<KEY><C><W>
+=25 2
++msg:0:2:¿Sí?<KEY><C><W>
+=4 1
++msg:1:1:¿Por qué se ven tantos<BR>aventureros en la taberna?<KEY>
++msg:1:1:¿A todos les gusta beber?<KEY><C><W>
+=25 1
++msg:0:2:Es cierto que a muchos<BR>aventureros les gusta<BR>el alcohol,<KEY>
++msg:0:2:pero en la taberna también<BR>se ofrecen misiones.<KEY>
++msg:0:2:Muchos vienen en busca<BR>de trabajo.<KEY><C><W>
+=4 1
++msg:1:1:¿Eso no lo hacía solo<BR>el Gremio de Aventureros?<KEY><C><W>
+=25 1
++msg:0:2:En efecto, el gremio<BR>también acepta misiones.<KEY>
++msg:0:2:Pero para pedir una allí<BR>debes tener la tarjeta<BR>de un aventurero.<KEY>
++msg:0:2:Por eso en la taberna<BR>abundan las misiones<BR>más cotidianas.<KEY>
+=43 1
++msg:0:2:Cobran menos comisión<BR>y puedes pedirlas sin<BR>conocer al aventurero.<KEY>
+=46 1
++msg:0:2:Eso sí... Si lo que pides<BR>es demasiado ridículo,<KEY>
++msg:0:2:nadie te hará caso...<KEY><C><W>
+=49 2
++msg:0:2:Mira, hay solicitudes<BR>pegadas en esa pared.<KEY>
++msg:0:2:Veamos qué se ofrece.<KEY><C><W>
+=53 3
++msg:1:1:A ver, a ver...<KEY>
++msg:1:1:"Busco un gatito perdido".<KEY>
++msg:1:1:"Quiero comprar entradas.<BR>¿Alguien haría fila<BR>por mí?".<KEY>
++msg:1:1:"Por favor, espanten a los<BR>cuervos del basurero".<KEY>
++msg:1:1:"¡Busco novio!".<KEY><C><W>
+=61 14
++msg:1:1:Sí que hay de todo...<KEY><C><W>
+=76 2
++msg:0:2:Tengo la impresión<BR>de que los usan para<BR>cualquier recado,<KEY>
++msg:0:2:pero eso también muestra<BR>lo integrados que están<BR>en la ciudad.<KEY><C><W>
+=54 2
++msg:1:1:Ah, ya veo.<KEY><C><W>
+=84 22
++msg:1:1:Oye, oye, ¿nosotras<BR>también podemos aceptar<BR>estas misiones?<KEY>
++msg:1:1:Lo de buscar al gatito<BR>perdido podríamos hacerlo<BR>hasta nosotras...<KEY><C><W>
+=108 2
++msg:0:2:Ah, no... Nosotras<BR>no podemos.<KEY>
++msg:0:2:Cualquiera puede poner una<BR>solicitud en la taberna.<KEY>
++msg:0:2:Pero solo pueden aceptarla<BR>los miembros del Gremio<BR>de Aventureros.<KEY>
++msg:0:2:Así que, por nuestra<BR>parte, aceptar una<BR>misión...<KEY><C><W>
+=114 3
++msg:1:1:Ah, qué lástima...<KEY><C><W>
+=118 6

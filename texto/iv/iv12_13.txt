@@ -1,0 +1,41 @@
+@iv/iv12_13.ivt
+=1 20
++msg:1:1:¡¡Avare!!<KEY>
++msg:1:1:¡Suelte a Arma y salga<BR>de aquí ahora mismo!<KEY><W><C>
+=23 22
++msg:1:1:...Un momento.<KEY><W><C>
+=46 10
++msg:1:1:¿Eh? ...¿Alouette?<KEY>
+=57 2
++msg:1:1:¡¿Qué haces aquí?!<KEY><W><C>
+=60 2
++msg:5:19:¡Recette! ¡Sal de aquí<BR>de inmediato!<KEY><W><C>
+=20 1
++msg:1:1:¡¿Eh?! ¿Qué está pasando?<KEY><W><C>
+=65 7
++msg:4:27:Cuidadito con hablar<BR>de más, ¿eh?<KEY><W><C>
+=74 6
++msg:4:27:Bienvenidas al último<BR>piso, pequeña Recette...<BR>y tú también, Tear.<KEY><W><C>
+=81 2
++msg:0:2:Señor presidente...<KEY>
+=16 1
++msg:0:2:Esas piedras mágicas<BR>escapan a su control.<KEY><W><C>
+=86 2
++msg:4:27:...¿Saben qué es una<BR>piedra mágica?<KEY><W><C>
+=89 2
++msg:1:1:Una cosa que aparece<BR>cuando derrotas<BR>a un monstruo<KEY>
++msg:1:1:y que les da experiencia<BR>a los aventureros al<BR>recogerla... ¿no?<KEY><W><C>
+=60 1
++msg:4:27:Bueno, hasta ahí llega el<BR>saber de la gente común.<KEY>
++msg:4:27:Pero la piedra mágica es,<BR>en esencia, la vida<BR>misma cristalizada.<KEY>
++msg:4:27:Brota del polvo<BR>de las hadas y crece<BR>absorbiendo magia.<KEY>
++msg:4:27:Y para reunir poder mágico<BR>con más eficacia aún...<KEY><W><C>
+=98 2
++msg:5:19:¡Huyan de inmediato!<BR>¡Recette, Tear!<KEY><W><C>
+=101 2
++msg:1:1:¿Alouette?<KEY><W><C>
+=104 8
++msg:0:2:¿Q-qué es esto?<KEY><W><C>
+=113 13
++msg:1:1:¡¿Eh?! ...¡Tear!<KEY><W><C>
+=127 6

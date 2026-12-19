@@ -1,0 +1,27 @@
+@iv/iv17_33.ivt
+=1 15
++msg:2:3:Bueno, por fin voy a comer<BR>después de tanto tiempo.<KEY>
++msg:2:3:¡Buen proveee...!<KEY><W><C>
+=18 2
++msg:2:3:¡¡Guau!!<KEY><W><C>
+=21 24
++msg:2:3:¿Eh?<KEY><W><C>
+=46 2
++msg:2:3:¡Guau, guau!<KEY><W><C>
+=43 2
++msg:2:3:¿Qué pasa, tú también<BR>tienes hambre?<KEY>
++msg:2:3:...<KEY><W><C>
+=54 2
++msg:2:3:Toma, te doy la mitad.<KEY>
++msg:2:3:Oye, no comas tan deprisa.<KEY><W><C>
+=46 2
++msg:2:3:¡Guau, guau!<KEY><W><C>
+=61 3
++msg:2:3:Elegí la comida con mucho<BR>cuidado, ¿a que está rica?<KEY><W><C>
+=65 18
++msg:1:1:...Louie.<KEY><W><C>
+=4 1
++msg:0:2:Por un momento temí que se<BR>peleara con el perro<BR>por la comida.<KEY><W><C>
+=86 15
++msg:1:1:Ay, pobre Louie, tampoco<BR>es para tanto...<KEY><W><C>
+=102 8

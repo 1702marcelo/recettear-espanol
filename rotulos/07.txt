@@ -1,0 +1,260 @@
+@ sousa_lui
+chip 15 22 300 39 825424 472010 f7cf6d 5
+t 20 24 289 34 ficha 18 Controles de Louie
+p 38 64 87 16 909197
+t 38 64 87 16 tag 10,l Movimiento
+p 36 86 177 78 a4bdb6 10
+t 37 87 176 76 accionficha 15,font,l,gap=17 Usa las flechas para|moverte.
+p 38 178 87 16 909197
+t 38 178 87 16 tag 10,l Ataque
+p 36 200 169 77 a4bdb6 10
+t 37 202 165 73 accionficha 15,font,l,gap=17 Pulsa el botón 1 para|atacar en la dirección|en que miras.
+p 38 294 87 16 909197
+t 38 294 87 16 tag 10,l Habilidades
+p 36 315 258 117 a4bdb6 10
+t 38 316 252 39 accionficha 15,font,l,gap=17 Elige con el botón 3 y activa la|habilidad con el botón 2.
+t 38 355 251 52 accionficha 15,font,l,gap=16 Al subir de nivel aprenderás|nuevas habilidades. Usarlas|consume PH.
+p 340 64 74 16 909197
+t 340 64 74 16 tag 10,l Defensa
+p 334 85 165 79 a4bdb6 10
+t 334 86 165 74 accionficha 14.3,font,l,gap=16.5 El escudo detiene las|piedras y algunos ataques|mágicos si los recibes|de frente.
+p 649 6 197 66 a4bdb6 10
+from 811 5 31 27 746 5
+t 651 5 159 25 hab 17,font,l Corte giratorio
+t 650 29 195 43 accionficha 14,font,l,gap=14 Gira con la espada. Muy útil|cuando te rodean.
+p 649 102 197 66 a4bdb6 10
+from 811 101 31 27 746 101
+t 651 101 159 25 hab 17,font,l Onda de vacío
+t 650 125 195 43 accionficha 14,font,l,gap=14 El filo de Louie corta el aire|y alcanza a enemigos lejanos.
+@ sousa_sya
+chip 15 22 300 39 825424 472010 f7cf6d 5
+t 20 24 289 34 ficha 18 Controles de Charme
+p 38 64 87 16 909197
+t 38 64 87 16 tag 10,l Movimiento
+p 36 86 177 78 a4bdb6 10
+t 37 87 176 76 accionficha 15,font,l,gap=17 Usa las flechas. Pulsa dos|veces la misma para correr.|Cada aventurero corre de|forma distinta.
+p 211 148 4 17 a4bdb6 10
+p 38 178 87 16 909197
+t 38 178 87 16 tag 10,l Ataque
+p 36 200 169 77 a4bdb6 10
+t 37 202 165 73 accionficha 15,font,l,gap=17 Pulsa el botón 1 para|atacar en la dirección|en que miras.
+p 38 294 87 16 909197
+t 38 294 87 16 tag 10,l Habilidades
+p 36 315 258 117 a4bdb6 10
+t 38 316 252 39 accionficha 15,font,l,gap=17 Elige con el botón 3 y activa la|habilidad con el botón 2.
+t 38 355 251 52 accionficha 15,font,l,gap=16 Al subir de nivel aprenderás|nuevas habilidades. Usarlas|consume PH.
+p 340 64 74 16 909197
+t 340 64 74 16 tag 10,l Defensa
+p 334 85 165 79 a4bdb6 10
+t 334 86 165 74 accionficha 14.3,font,l,gap=16.5 Pulsa hacia el atacante|justo antes de recibir|el golpe para anularlo.
+p 649 6 197 66 a4bdb6 10
+from 811 5 31 27 725 5
+t 651 5 159 25 hab 17,font,l Doble
+t 650 29 195 43 accionficha 14,font,l,gap=14 Crea una copia de Charme|que imita sus movimientos.
+p 649 102 197 66 a4bdb6 10
+from 811 101 31 27 724 101
+t 651 101 159 25 hab 17,font,l Carga ígnea
+t 650 125 195 43 accionficha 14,font,l,gap=14 Se envuelve en llamas y se|lanza contra los enemigos.
+p 649 198 197 66 a4bdb6 10
+from 811 197 31 27 728 197
+t 651 197 159 25 hab 17,font,l Trampa de sombras
+t 650 221 195 43 accionficha 14,font,l,gap=14 Coloca una telaraña que|inmoviliza a quien la pisa.
+@ sousa_cai
+chip 15 22 300 39 825424 472010 f7cf6d 5
+t 20 24 289 34 ficha 18 Controles de Caillou
+p 38 64 87 16 909197
+t 38 64 87 16 tag 10,l Movimiento
+p 36 86 169 78 a4bdb6 10
+t 37 87 168 76 accionficha 15,font,l,gap=17 Usa las flechas para|moverte.
+p 38 178 87 16 909197
+t 38 178 87 16 tag 10,l Ataque
+p 36 200 169 77 a4bdb6 10
+t 37 202 165 73 accionficha 15,font,l,gap=17 Ataca con el botón 1.|Mantenlo pulsado para|cargar magia y disparar|un proyectil.
+p 38 294 87 16 909197
+t 38 294 87 16 tag 10,l Habilidades
+p 36 315 258 117 a4bdb6 10
+t 38 316 252 39 accionficha 15,font,l,gap=17 Elige con el botón 3 y activa la|habilidad con el botón 2.
+t 38 355 251 52 accionficha 15,font,l,gap=16 Al subir de nivel aprenderás|nuevas habilidades. Usarlas|consume PH.
+t 38 408 254 23 notahab 14,font,l Los golpes de Caillou recuperan PH.
+p 649 6 197 66 a4bdb6 10
+from 811 5 31 27 776 5
+t 651 5 159 25 hab 17,font,l Bomba mágica
+t 650 29 195 43 accionficha 14,font,l,gap=14 Provoca una explosión|alrededor de Caillou.
+p 649 102 197 66 a4bdb6 10
+from 811 101 31 27 777 101
+t 651 101 159 25 hab 17,font,l Mina de hielo
+t 650 125 195 43 accionficha 14,font,l,gap=14 Crea un bloque de hielo que|daña a quien lo toca.
+p 649 198 197 66 a4bdb6 10
+from 811 197 31 27 737 197
+t 651 197 159 25 hab 17,font,l Ráfaga mágica
+t 650 221 195 43 accionficha 14,font,l,gap=14 Dispara una andanada de|pequeños hechizos.
+p 649 294 197 66 a4bdb6 10
+from 811 293 31 27 802 293
+t 651 293 159 25 hab 17,font,l Fuerza Géminis
+t 650 317 195 43 accionficha 14,font,l,gap=14 Una barrera mágica gira a tu|alrededor. Pulsa el botón 1|para lanzarla.
+p 649 390 197 66 a4bdb6 10
+from 811 389 31 27 725 389
+t 651 389 159 25 hab 17,font,l Teletransporte
+t 650 413 195 43 accionficha 14,font,l,gap=14 Te transporta a otro lugar|del mismo piso.
+@ sousa_tel
+chip 15 22 300 39 825424 472010 f7cf6d 5
+t 20 24 289 34 ficha 18 Controles de Tielle
+p 38 64 87 16 909197
+t 38 64 87 16 tag 10,l Movimiento
+p 36 86 169 78 a4bdb6 10
+t 37 87 168 76 accionficha 15,font,l,gap=17 Usa las flechas para|moverte.
+p 38 178 87 16 909197
+t 38 178 87 16 tag 10,l Ataque
+p 36 200 169 77 a4bdb6 10
+t 37 202 165 73 accionficha 15,font,l,gap=17 Pulsa el botón 1 para|disparar hacia delante.|Mantenlo pulsado para|aumentar la potencia.
+p 38 294 87 16 909197
+t 38 294 87 16 tag 10,l Habilidades
+p 36 315 258 117 a4bdb6 10
+t 38 316 252 39 accionficha 15,font,l,gap=17 Elige con el botón 3 y activa la|habilidad con el botón 2.
+t 38 355 251 52 accionficha 15,font,l,gap=16 Al subir de nivel aprenderás|nuevas habilidades. Usarlas|consume PH.
+p 340 8 74 16 909197
+t 340 8 74 16 tag 10,l Especial
+p 334 29 176 79 a4bdb6 10
+t 334 30 165 74 accionficha 14.3,font,l,gap=16.5 Al mantener pulsado el|botón 1 sube la barra de|carga. La potencia varía|según la carga acumulada.
+p 524 36 53 16 000000
+t 524 36 53 16 pot 9 CARGA
+p 649 6 197 66 a4bdb6 10
+from 811 5 31 27 720 5
+t 651 5 159 25 hab 17,font,l Flecha de fuego
+t 650 29 195 43 accionficha 14,font,l,gap=14 Dispara una gran flecha de|fuego que atraviesa enemigos.
+p 649 102 197 66 a4bdb6 10
+from 811 101 31 27 739 101
+t 651 101 159 25 hab 17,font,l Flecha viviente
+t 650 125 195 43 accionficha 14,font,l,gap=14 Detecta al enemigo y lo|persigue como si tuviera vida.
+p 649 198 197 66 a4bdb6 10
+from 811 197 31 27 799 197
+t 651 197 159 25 hab 17,font,l Flecha de Sagitario
+t 650 221 195 43 accionficha 14,font,l,gap=14 Dispara al cielo. Al caer,|la flecha causa mucho daño.
+p 649 294 197 66 a4bdb6 10
+from 811 293 31 27 763 293
+t 651 293 159 25 hab 17,font,l Modo de combate
+t 650 317 195 43 accionficha 14,font,l,gap=14 Paraliza a los enemigos cercanos|al activarse. Por un rato, el arco|se carga más rápido.
+@ sousa_era
+chip 15 22 300 39 825424 472010 f7cf6d 5
+t 20 24 289 34 ficha 18 Controles de Elan
+p 38 64 87 16 909197
+t 38 64 87 16 tag 10,l Movimiento
+p 36 86 169 78 a4bdb6 10
+t 37 87 168 76 accionficha 15,font,l,gap=17 Usa las flechas. Pulsa dos|veces la misma para correr.|Cada aventurero corre de|forma distinta.
+p 203 148 12 17 a4bdb6 10
+c 206 148 9 10 277 148 9 10 h
+p 38 178 87 16 909197
+t 38 178 87 16 tag 10,l Ataque
+p 36 200 169 77 a4bdb6 10
+t 37 202 165 73 accionficha 15,font,l,gap=17 Pulsa el botón 1 para|golpear de frente. Pulsa|dos veces seguidas para|encadenar dos golpes.
+p 38 294 87 16 909197
+t 38 294 87 16 tag 10,l Habilidades
+p 36 315 258 117 a4bdb6 10
+t 38 316 252 39 accionficha 15,font,l,gap=17 Elige con el botón 3 y activa la|habilidad con el botón 2.
+t 38 355 251 52 accionficha 15,font,l,gap=16 Al subir de nivel aprenderás|nuevas habilidades. Usarlas|consume PH.
+p 649 6 197 66 a4bdb6 10
+from 811 5 31 27 705 5
+t 651 5 159 25 hab 17,font,l Carga ígnea
+t 650 29 195 43 accionficha 14,font,l,gap=14 Avanza en línea recta|envuelto en llamas.
+p 649 102 197 66 a4bdb6 10
+from 811 101 31 27 706 101
+t 651 101 159 25 hab 17,font,l Danza de puños
+t 650 125 195 43 accionficha 14,font,l,gap=14 Una lluvia de golpes sin dar|tiempo al contraataque.
+p 649 198 197 66 a4bdb6 10
+from 811 197 31 27 738 197
+t 651 197 159 25 hab 17,font,l Furia
+t 650 221 195 43 accionficha 14,font,l,gap=14 Tu ataque aumenta por un rato,|pero no puedes usar objetos.
+@ sousa_nag
+chip 15 22 300 39 825424 472010 f7cf6d 5
+t 20 24 289 34 ficha 18 Controles de Nagi
+p 38 64 87 16 909197
+t 38 64 87 16 tag 10,l Movimiento
+p 36 86 169 78 a4bdb6 10
+t 37 87 168 76 accionficha 15,font,l,gap=17 Usa las flechas. Pulsa dos|veces la misma para correr.|Cada aventurero corre de|forma distinta.
+p 203 148 12 17 a4bdb6 10
+c 206 148 9 10 277 148 9 10 h
+p 38 178 87 16 909197
+t 38 178 87 16 tag 10,l Ataque
+p 36 200 169 77 a4bdb6 10
+t 37 202 165 73 accionficha 15,font,l,gap=17 Pulsa el botón 1 para|atacar de frente. La lanza|te permite alcanzar a|enemigos lejanos.
+p 38 294 87 16 909197
+t 38 294 87 16 tag 10,l Habilidades
+p 36 315 258 117 a4bdb6 10
+t 38 316 252 39 accionficha 15,font,l,gap=17 Elige con el botón 3 y activa la|habilidad con el botón 2.
+t 38 355 251 52 accionficha 15,font,l,gap=16 Al subir de nivel aprenderás|nuevas habilidades. Usarlas|consume PH.
+p 340 15 74 16 909197
+t 340 15 74 16 tag 10,l Especial
+p 334 36 165 64 a4bdb6 10
+t 334 37 165 64 accionficha 14.3,font,l,gap=15 La lanza desvía los|proyectiles físicos que|lleguen de frente. No|funciona con la magia.
+p 649 6 197 66 a4bdb6 10
+from 811 5 31 27 706 5
+t 651 5 159 25 hab 17,font,l Carga ígnea
+t 650 29 195 43 accionficha 14,font,l,gap=14 Avanza en línea recta|envuelta en llamas.
+p 649 102 197 66 a4bdb6 10
+from 811 101 31 27 746 101
+t 651 101 159 25 hab 17,font,l Cien estocadas
+t 650 125 195 43 accionficha 14,font,l,gap=14 Lanza una serie de estocadas|a una velocidad increíble.
+p 649 198 197 66 a4bdb6 10
+from 811 197 31 27 719 197
+t 651 197 159 25 hab 17,font,l Luna llena
+t 650 221 195 43 accionficha 14,font,l,gap=14 Gira con la lanza y ataca en|un amplio radio.
+p 649 294 197 66 a4bdb6 10
+from 811 293 31 27 724 293
+t 651 293 159 25 hab 17,font,l Lanza de energía
+t 650 317 195 43 accionficha 14,font,l,gap=14 Concentra energía en la punta|de la lanza y la dispara.
+@ sousa_grf
+chip 15 22 300 39 825424 472010 f7cf6d 5
+t 20 24 289 34 ficha 18 Controles de Griff
+p 38 64 87 16 909197
+t 38 64 87 16 tag 10,l Movimiento
+p 36 86 169 78 a4bdb6 10
+t 37 87 168 76 accionficha 15,font,l,gap=17 Usa las flechas. Pulsa dos|veces la misma para correr.|Cada aventurero corre de|forma distinta.
+p 203 148 12 17 a4bdb6 10
+c 206 148 9 10 277 148 9 10 h
+p 38 178 87 16 909197
+t 38 178 87 16 tag 10,l Ataque
+p 36 200 169 77 a4bdb6 10
+t 37 202 165 73 accionficha 15,font,l,gap=17 Pulsa el botón 1 para|atacar en la dirección|en que miras.
+p 38 294 87 16 909197
+t 38 294 87 16 tag 10,l Habilidades
+p 36 315 258 117 a4bdb6 10
+t 38 316 252 39 accionficha 15,font,l,gap=17 Elige con el botón 3 y activa la|habilidad con el botón 2.
+t 38 355 251 52 accionficha 15,font,l,gap=16 Al subir de nivel aprenderás|nuevas habilidades. Usarlas|consume PH.
+p 649 6 197 66 a4bdb6 10
+from 811 5 31 27 774 5
+t 651 5 159 25 hab 17,font,l Garra oscura
+t 650 29 195 43 accionficha 14,font,l,gap=14 Se abalanza sobre el enemigo|y lo parte en dos con las garras.
+p 649 102 197 66 a4bdb6 10
+from 811 101 31 27 803 101
+t 651 101 159 25 hab 17,font,l Drenaje vital
+t 650 125 195 43 accionficha 14,font,l,gap=14 Arrastra al enemigo hacia la|oscuridad y le absorbe los PV.
+p 649 198 197 66 a4bdb6 10
+from 811 197 31 27 779 197
+t 651 197 159 25 hab 17,font,l Alma Oscura
+t 650 221 195 43 accionficha 14,font,l,gap=14 Tu ataque aumenta por un rato,|pero no puedes usar objetos.
+@ sousa_arm
+chip 15 22 300 39 825424 472010 f7cf6d 5
+t 20 24 289 34 ficha 18 Controles de Arma
+p 38 64 87 16 909197
+t 38 64 87 16 tag 10,l Movimiento
+p 36 86 169 78 a4bdb6 10
+t 37 87 168 76 accionficha 15,font,l,gap=17 Usa las flechas para|moverte.
+p 38 178 87 16 909197
+t 38 178 87 16 tag 10,l Ataque
+p 36 200 169 77 a4bdb6 10
+t 37 202 165 73 accionficha 15,font,l,gap=17 Pulsa el botón 1 para|atacar de frente.|El ataque cambia según|el arma que equipe.
+p 38 294 87 16 909197
+t 38 294 87 16 tag 10,l Habilidades
+p 36 315 258 117 a4bdb6 10
+t 38 316 252 39 accionficha 15,font,l,gap=17 Elige con el botón 3 y activa la|habilidad con el botón 2.
+t 38 355 251 52 accionficha 15,font,l,gap=16 Arma tiene una sola habilidad,|el Cañón vectorial. Al activarlo|gastas todos tus PH.
+p 340 64 74 16 909197
+t 340 64 74 16 tag 10,l Especial
+p 334 85 181 79 a4bdb6 10
+t 334 86 165 74 accionficha 14.3,font,l,gap=16.5 Cada ataque consume|munición. Cuando la barra|se vacía, debes esperar a|que termine la recarga.
+p 522 80 58 18 000000
+t 521 80 63 17 rec 10 RECARGA
+p 649 6 197 66 a4bdb6 10
+from 811 5 31 27 780 5
+t 651 5 159 25 hab 17,font,l Cañón vectorial
+t 650 29 195 43 accionficha 14,font,l,gap=14 Un arma ancestral llena de|misterios. Se dice que es|difícil de manejar.

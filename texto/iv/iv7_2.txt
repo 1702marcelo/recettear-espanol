@@ -1,0 +1,58 @@
+@iv/iv7_2.ivt
+=1 22
++msg:1:1:Se hizo de noche.<KEY><W><C>
+=24 2
++msg:0:2:Sí. Apresurémonos<BR>a volver a casa...<KEY><W><C>
+=27 15
++msg:0:2:¡Ah!<KEY><W><C>
++msg:1:1:¿Qué pasa?<KEY><W><C>
+=44 10
++msg:4:0:...<KEY><W><C>
+=4 1
++msg:1:1:Disculpe, este...<BR>¿Quién es usted?<KEY><W><C>
+=57 2
++msg:4:0:Ja. Veo que las hadas<BR>siguen adulando<BR>a los humanos.<KEY><W><C>
+=60 2
++msg:1:1:¿P-pero a qué viene eso,<BR>así de repente?<KEY><W><C>
+=27 1
++msg:0:2:...Usted es un demonio,<BR>¿verdad?<KEY><W><C>
+=10 1
++msg:1:1:¿Eh? ¡¿Este señor es<BR>un demonio?!<KEY><W><C>
++msg:0:2:Sí... Pero que un demonio<BR>aparezca en un sitio<BR>así...<KEY><W><C>
+=69 2
++msg:4:0:Soy libre de ir adonde<BR>me plazca.<KEY>
++msg:4:0:Me harté de vivir<BR>a escondidas, lejos<BR>de los humanos.<KEY><W><C>
+=4 1
++msg:0:2:¡Qué falta de<BR>consideración!<KEY><W><C>
+=76 2
++msg:4:0:¿Falta de consideración?<KEY>
+=79 1
++msg:4:0:¿Y quiénes son ustedes,<BR>hadas y humanos,<BR>para decir eso?<KEY><W><C>
+=81 2
++msg:0:2:...<KEY><W><C>
+=53 1
++msg:4:0:No están en posición<BR>de criticar, ¿verdad?<BR>Y menos tú, hada...<KEY><W><C>
+=87 3
++msg:1:1:¡O-oiga, señor demonio!<KEY>
++msg:1:1:No sé qué le pasa,<BR>pero no se meta con Tear,<BR>por favor.<KEY><W><C>
+=92 3
++msg:4:0:Qué humana tan ruidosa.<BR>Por tu propio bien,<BR>cierra la boca.<KEY><W><C>
+=4 1
++msg:1:1:¡No me voy a callar!<BR>¿Qué le hizo Tear?<KEY><W><C>
+=99 2
++msg:4:0:...Qué despreocupados<BR>viven los humanos.<BR>¿No crees?<KEY><W><C>
+=4 1
++msg:0:2:Yo...<KEY><W><C>
+=10 1
++msg:1:1:¿Tear?<KEY><W><C>
+=107 3
++msg:4:0:Je... Los humanos se creen<BR>amigos de las hadas.<KEY>
++msg:4:0:Pero eso no significa<BR>que las hadas piensen<BR>igual. Eso es todo.<KEY><W><C>
+=113 6
++msg:1:1:Ah... Se fue.<KEY><W><C>
+=120 2
++msg:1:1:...¿Qué habrá sido<BR>todo eso?<KEY><W><C>
++msg:0:2:...<KEY><W><C>
+=124 1
++msg:1:1:...¿Nos vamos a casa,<BR>Tear?<KEY><W><C>
+=126 8

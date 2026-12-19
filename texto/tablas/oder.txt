@@ -1,0 +1,58 @@
+@data/oder.txt
+2 0 10	un tesoro
+2 11 9	tesoros
+2 21 9	Tesoros
+3 0 8	un arma
+3 9 7	armas
+4 0 16	una defensa
+4 17 15	piezas defensivas
+5 0 10	un brazalete
+5 11 9	brazaletes
+5 21 9	Brazaletes
+6 0 5	un sombrero
+6 6 4	sombreros
+6 11 4	Gorros
+7 0 7	una bufanda
+7 8 7	bufandas
+7 16 7	Bufanda
+8 0 9	algo de comida
+8 10 10	alimentos
+8 21 4	Comida
+9 0 6	un libro
+9 7 5	libros
+9 13 5	Libros
+11 0 12	algo de ropa
+11 13 7	prendas de vestir
+12 0 12	un accesorio
+12 13 11	accesorios
+13 0 11	algo dulce
+13 12 6	dulces
+14 0 14	algo de abrigo
+14 15 20	prendas de abrigo
+15 0 6	un anillo
+15 7 5	anillos
+15 13 5	Anillos
+16 0 15	algo de metal
+16 16 12	objetos de metal
+18 0 15	algo sencillo
+18 16 12	objetos sencillos
+19 0 17	un adorno de casa
+19 18 16	adornos de casa
+21 0 14	algo raro
+21 15 11	rarezas
+22 0 15	algo vistoso
+22 16 12	objetos vistosos
+23 0 18	un metal precioso
+23 19 15	metales preciosos
+24 0 20	algo para cenar
+24 21 12	platos para cenar
+25 0 14	algo sagrado
+25 15 11	objetos sagrados
+26 0 18	algo siniestro
+26 19 15	objetos siniestros
+28 0 7	una espada
+28 8 6	espadas
+28 15 6	Espadas
+29 0 13	un material
+29 14 11	materiales
+29 26 11	Materiales

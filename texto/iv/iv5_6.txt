@@ -1,0 +1,33 @@
+@iv/iv5_6.ivt
+=1 30
++msg:1:1:Oye, oye, Tear...<KEY>
++msg:1:1:¿Viste qué niño tan<BR>chiquito hay en la<BR>iglesia?<KEY><W><C>
++msg:0:2:Tan chiquito... No hay<BR>mucha diferencia entre<BR>ustedes dos.<KEY>
+=34 1
++msg:0:2:Pero que un niño<BR>de su edad venga hasta<BR>la iglesia<KEY>
++msg:0:2:y escuche al sacerdote<BR>con tanto interés...<BR>¡Qué admirable!<KEY><W><C>
+=37 2
++msg:2:0:...Ya veo.<KEY>
++msg:2:0:Si no se puede, no<BR>importa. Con su permiso.<KEY><W><C>
+=42 7
++msg:2:0:¡Tch! En esta iglesia<BR>todos son igual<BR>de cerrados...<KEY><W><C>
+=50 22
++msg:2:0:...¿Mmm?<KEY><W><C>
+=73 3
++msg:1:1:¡Holaaa! Qué devoto<BR>eres, ¿eh?<KEY><W><C>
+=77 15
++msg:2:0:Uf...<KEY>
+=93 1
++msg:2:0:Que una enana como esta<BR>venga a hablarme con tanta<BR>confianza...<KEY><W><C>
+=95 3
++msg:2:0:...Hoy no es mi día.<KEY><W><C>
+=99 27
++msg:1:1:¡¿Q-qué dijisteee?!<KEY><W><C>
+=127 1
++msg:0:2:No grites en la iglesia,<BR>por favor. Molestas<BR>a los demás.<KEY><W><C>
+=129 1
++msg:1:1:¡Pero, Teaaaar! Es<BR>que ese niño...<KEY><W><C>
+=25 1
++msg:0:2:Es un hecho que eres<BR>bajita. ¿Qué le vamos<BR>a hacer?<KEY><W><C>
++msg:1:1:¡Ay, Tear, qué mala<BR>ereees!<KEY><W><C>
+=134 6

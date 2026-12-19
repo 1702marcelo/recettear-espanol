@@ -1,0 +1,40 @@
+@iv/iv17_5.ivt
+=1 14
++msg:4:18:Mmm...<KEY><W><C>
+=16 22
++msg:4:18:¡Ah! ¡Ya lo tengo!<KEY><W><C>
+=39 1
++msg:4:18:Je, je, je. Creo que soy<BR>un genio.<KEY>
+=41 17
++msg:4:18:Me asusta mi propio<BR>talento.<KEY><W><C>
+=4 1
++msg:0:2:...<KEY><W><C>
+=61 1
++msg:0:2:¿Nos vamos?<KEY><W><C>
+=63 8
++msg:4:18:Un momentito, mis<BR>pichoncitas.<KEY><W><C>
+=72 7
++msg:0:2:Seguro que estaba tramando<BR>alguna barbaridad,<BR>¿verdad?<KEY><W><C>
+=81 2
++msg:4:18:¡Pero qué vaaa!<KEY>
++msg:4:18:¡Negocios, chicas!<BR>¡Negocios!<KEY><W><C>
+=85 3
++msg:4:18:No me rinde andar<BR>vendiendo cosas caras<BR>yo sola.<KEY>
++msg:4:18:Así que voy a armar<BR>una red y venderles<BR>a los socios.<KEY>
++msg:4:18:Cada socio buscará<BR>a otros y a su vez les<BR>venderá a ellos.<KEY>
++msg:4:18:Así, por barato que sea<BR>el artículo, ¡lo venderé<BR>en cantidades!<KEY>
+=68 1
++msg:4:18:Sí, sería como...<BR>una pirámide.<KEY>
++msg:4:18:¡Vengan, vengan! ¡Que<BR>empiece la gran fiesta<BR>de los pix!<KEY><W><C>
+=96 2
++msg:0:2:...<KEY>
++msg:0:2:Por mucho que insista<BR>en que vayamos...<KEY><W><C>
+=54 1
++msg:1:1:Pero así solo ganan<BR>los que están en la punta<BR>de la pirámide, ¿no?<KEY><W><C>
+=102 2
++msg:4:18:...<KEY><W><C>
+=105 3
++msg:4:18:Tch. Salió más lista<BR>de lo que parece.<KEY><W><C>
+=109 16
++msg:1:1:¿E-eso fue un cumplido?<KEY><W><C>
+=126 8

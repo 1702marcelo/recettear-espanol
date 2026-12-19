@@ -1,0 +1,78 @@
+@iv/iv5_1.ivt
+=1 23
++msg:1:1:¡Bienvenido!<KEY><W><C>
+=25 1
++msg:2:0:Mmm...<KEY>
++msg:2:0:Qué tienda tan de mala<BR>muerte.<KEY>
++msg:2:0:¿De verdad me servirá<BR>un sitio así?<KEY><W><C>
+=29 14
++msg:1:1:¿Eh?<KEY><W><C>
+=44 2
++msg:2:0:Bueno, qué remedio...<KEY>
+=47 1
++msg:2:0:¡Anda, llama a la dueña!<BR>¡A la dueña!<KEY><W><C>
+=49 2
++msg:1:1:Ah, sí. La dueña soy<BR>yo, pero...<KEY><W><C>
+=52 3
++msg:2:0:¿Cómo? ¿Qué dices?<KEY><W><C>
+=3 1
++msg:1:1:¿Eh? Que la dueña<BR>soy yo...<KEY><W><C>
+=58 2
++msg:2:0:...<KEY><W><C>
+=61 15
++msg:1:1:Disculpa...<KEY><W><C>
+=77 3
++msg:2:0:¡No te burles de mí!<BR>¡No creas que por ser<BR>un niño...!<KEY><W><C>
+=81 23
++msg:1:1:¡¿Eh?!<KEY><W><C>
+=25 1
++msg:2:0:¡No me digas que una enana<BR>como tú va a ser la dueña!<KEY><W><C>
+=108 2
++msg:1:1:¡N-no es mentira!<BR>¡Sí soy la dueña!<KEY><W><C>
+=111 10
++msg:0:2:¿Qué ocurre? ¿Por qué le<BR>gritas a un cliente?<KEY><W><C>
+=122 1
++msg:1:1:¡Teeeear! Escucha, escucha<BR>lo que me dijo...<KEY><W><C>
++msg:0:2:De veras... ¿Ha habido<BR>algún problema?<KEY><W><C>
+=125 2
++msg:2:0:...<KEY>
++msg:2:0:Las hadas...<KEY><W><C>
+=3 1
++msg:0:2:¿Perdón?<KEY><W><C>
+=25 1
++msg:2:0:Escasa resistencia física,<BR>gran intelecto y dotes<BR>para la gestión.<KEY>
++msg:2:0:¿La única especie<BR>que logró integrarse<BR>en la sociedad humana?<KEY>
++msg:2:0:...En tal caso,<KEY><W><C>
+=136 2
++msg:2:0:usted debe de ser la<BR>dueña, señora hada.<KEY><W><C>
+=3 1
++msg:0:2:¿Disculpe?<KEY><W><C>
+=142 22
++msg:1:1:¡Oye! ¡Que la dueña...!<KEY><W><C>
+=165 3
++msg:2:5:Mucho gusto. Soy Caillou,<BR>mago.<KEY>
++msg:2:5:Vengo a encargar<BR>unos objetos para un<BR>experimento de magia.<KEY><W><C>
+=170 2
++msg:0:2:Ah, un encargo.<KEY><W><C>
+=25 1
++msg:2:5:Quisiera pedir...<KEY>
++msg:2:5:Un ala de murciélago,<BR>un carbón ritual y un<BR>hígado de limo.<KEY>
++msg:2:5:Sin fecha límite, aunque<BR>agradecería que fuese<BR>cuanto antes.<KEY>
++msg:2:5:¿Sería posible?<KEY><W><C>
+=179 2
++msg:0:2:Sí, aceptamos su encargo.<KEY><W><C>
+=25 1
++msg:2:5:Bien. Entonces, hasta<BR>otro día...<KEY><W><C>
+=184 2
++msg:1:1:Oye, que yo soy...<KEY><W><C>
+=187 15
++msg:2:5:Y tú, no molestes tanto<BR>a la dueña.<KEY><W><C>
+=204 12
++msg:1:1:¡Ayyy, pero si la dueña<BR>soy yooo!<KEY><W><C>
+=217 3
++msg:0:2:Vamos, vamos, no te<BR>enojes tanto.<KEY><W><C>
+=222 5
++msg:1:1:...Tear, a ti se te ve<BR>un poquito contenta.<KEY><W><C>
+=228 3
++msg:0:2:N-no es cierto.<KEY><W><C>
+=232 6

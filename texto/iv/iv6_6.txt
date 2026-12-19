@@ -1,0 +1,24 @@
+@iv/iv6_6.ivt
+=1 22
++msg:4:7:¡Ey! ¿Qué tal?<KEY><W><C>
+=24 3
++msg:1:1:¡Ah, Elan! ¡Bienvenidooo!<KEY><W><C>
+=21 1
++msg:4:7:Hoy vine a darte esto.<KEY><W><C>
+=30 10
++msg:1:1:Esto... ¿Es su tarjeta,<BR>Elan?<KEY>
++msg:1:1:Entonces es miembro<BR>del gremio.<KEY><W><C>
+=42 2
++msg:4:7:Aunque no lo parezca,<BR>soy un aventurero.<KEY><W><C>
+=45 2
++msg:4:7:Bueno... Últimamente<BR>no pisaba mucho las<BR>mazmorras,<KEY>
++msg:4:7:pero al verte, Recette,<BR>pensé que yo también<BR>debería trabajar.<KEY><W><C>
+=49 3
++msg:1:1:Je, je... Me da un poquito<BR>de vergüenza oír eso.<KEY><W><C>
+=53 6
++msg:4:7:Así que ya sabes,<BR>contrátame a mí también<BR>de vez en cuando.<KEY><W><C>
+=3 1
++msg:1:1:¡Sí! ¡Cuando llegue el<BR>momento, cuento con usted!<KEY><W><C>
+=63 3
++msg:4:7:¡Claro! ¡Tú déjamelo a mí!<KEY><W><C>
+=67 6

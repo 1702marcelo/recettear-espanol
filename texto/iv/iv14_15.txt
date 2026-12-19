@@ -1,0 +1,26 @@
+@iv/iv14_15.ivt
+=1 21
++msg:1:1:Tear, tú vienes de una<BR>financiera, ¿no?<KEY><C><W>
+=23 1
++msg:0:2:¿A qué viene eso<BR>de repente...?<KEY>
++msg:0:2:Sí, en efecto. De la<BR>Financiera Terme.<KEY><C><W>
+=3 1
++msg:1:1:...Entonces, ¿eres<BR>empleada de la Financiera<BR>Terme?<KEY><C><W>
+=23 1
++msg:0:2:No. Si queremos ser<BR>precisas, no.<KEY>
++msg:0:2:Cierta organización<BR>me envió a trabajar<BR>para la financiera,<KEY>
++msg:0:2:así que, estrictamente,<BR>no soy empleada de Terme.<KEY><C><W>
+=32 22
++msg:1:1:¡¿Qué?! ¿Trabajas para<BR>una agencia, Tear?<KEY><C><W>
+=23 1
++msg:0:2:La mayoría de las hadas<BR>que vivimos entre<BR>los humanos<KEY>
++msg:0:2:pertenecemos a una agencia<BR>de empleo exclusiva<BR>para hadas.<KEY>
++msg:0:2:Por supuesto, algunas<BR>firman contratos por su<BR>cuenta, pero...<KEY><C><W>
+=59 2
++msg:1:1:Ohhh, conque así funciona.<KEY><C><W>
+=23 1
++msg:0:2:Antes era muy difícil<BR>para las hadas trabajar<BR>entre los humanos.<KEY>
++msg:0:2:Al parecer, por eso<BR>fundaron esas agencias<BR>en su día.<KEY><C><W>
+=3 1
++msg:1:1:Mmm... Qué<BR>impresionante...<KEY><C><W>
+=70 6

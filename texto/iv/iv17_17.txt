@@ -1,0 +1,23 @@
+@iv/iv17_17.ivt
+=1 13
++msg:2:4:¡Aaaah!<KEY>
++msg:2:4:Definitivamente, la meta<BR>final de la humanidad<BR>es la cerveza.<KEY><W><C>
+=16 17
++msg:0:2:Me resisto a creer<BR>que esa sea la meta<BR>de la humanidad.<KEY><W><C>
+=35 2
++msg:0:2:Además, si sigue bebiendo<BR>tanta cerveza,<KEY>
++msg:0:2:le va a salir una barriga<BR>cervecera que le llegará<BR>al suelo.<KEY><W><C>
+=4 1
++msg:2:4:Ay, a mí no me pasan<BR>esas cosas.<KEY>
++msg:2:4:¡Quien nace bonita se<BR>queda bonita para siempre!<KEY>
+=42 1
++msg:2:4:Soy bonita hasta<BR>en los genes.<KEY><W><C>
+=44 2
++msg:0:2:¿De dónde sacará tanta<BR>confianza en sí misma...?<KEY><W><C>
+=48 2
++msg:1:1:Qué suerte...<KEY><W><C>
+=32 1
++msg:0:2:¡No te tomes en serio<BR>los disparates de una<BR>borracha!<KEY><W><C>
+=53 2
++msg:2:4:¡Aaaah! ¡Que viva<BR>la cervezaaa!<KEY><W><C>
+=56 11

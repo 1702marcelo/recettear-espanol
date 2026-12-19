@@ -1,0 +1,23 @@
+@iv/iv10_3.ivt
+=1 22
++msg:4:19:Vaya, vaya, Recette.<KEY>
++msg:4:19:Qué coincidencia<BR>encontrarnos en un<BR>lugar así.<KEY><W><C>
+=25 2
++msg:1:1:¡Ah, Alouette! ¿Cómo<BR>va todo?<KEY><W><C>
+=22 1
++msg:4:19:¿Tú también estás<BR>explorando la mazmorra?<KEY>
++msg:4:19:¿Con un acompañante<BR>de tan poca monta?<KEY><W><C>
+=31 22
++msg:1:1:¡Jum! ¡Nada de poca monta!<KEY><W><C>
+=55 2
++msg:4:19:Bueno, supongo que<BR>para alguien como tú<BR>es lo adecuado.<KEY>
+=59 1
++msg:4:19:¡Oh, jo, jo, jo, jo, jo!<KEY><W><C>
+=3 1
++msg:1:1:Grrr...<KEY><W><C>
+=63 3
++msg:4:19:¡Vamos, en marcha!<KEY>
++msg:4:19:No hace falta recoger<BR>baratijas.<KEY><W><C>
+=68 3
++msg:4:19:¡Con su permisooo!<KEY><W><C>
+=72 6

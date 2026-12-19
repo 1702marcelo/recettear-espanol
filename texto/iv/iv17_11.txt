@@ -1,0 +1,42 @@
+@iv/iv17_11.ivt
+=1 15
++msg:4:7:Vaya problema... ¿Qué<BR>hago ahora?<KEY><W><C>
+=17 11
++msg:3:1:¡Hola, Elan! ¿Qué le pasó?<KEY>
++msg:3:1:Lo veo con cara de<BR>preocupación.<KEY><W><C>
+=14 1
++msg:4:7:Ah... Recette.<KEY>
++msg:4:7:Hace un rato fui al<BR>orfanato y no había nadie.<KEY>
++msg:4:7:Junto al comunicador<BR>habían dejado una nota<BR>que parece un código.<KEY>
++msg:4:7:Esta es la nota...<KEY><W><C>
+=35 2
++msg:3:1:...<KEY>
++msg:3:1:Aquí dice "estrellita15".<KEY><W><C>
+=39 2
++msg:4:7:Será una lista de compras,<BR>digo yo...<KEY>
++msg:4:7:¿Querrán que compre 15<BR>paquetes de estrellitas<BR>para la sopa?<KEY><W><C>
+=4 1
++msg:3:1:...<KEY><W><C>
+=45 15
++msg:3:1:¡Ah! ¡Ya lo tengo!<KEY><W><C>
+=61 2
++msg:4:7:¡¿Qué?! ¡¿De verdad?!<KEY><W><C>
+=64 3
++msg:3:1:¡"Estrellita15" significa<BR>"estrellitas por 15 pix"!<KEY>
++msg:3:1:¡Seguro que le piden<BR>comprar 15 pix de fideos<BR>de estrellitas!<KEY><W><C>
+=69 15
++msg:4:7:Tiene sentido... ¡Sabía<BR>que podía contar contigo,<BR>Recette!<KEY>
++msg:4:7:Bueno, me voy un momento a<BR>la tienda de comestibles.<KEY><W><C>
+=87 6
++msg:3:1:¡Buena suerte!<KEY><W><C>
+=94 12
++msg:1:2:¿Qué ocurre?<KEY><W><C>
+=107 1
++msg:3:1:Oye, oye, Tear, ¿puedes<BR>descifrar este código?<KEY><W><C>
++msg:1:2:¿La estrellita y el 15?<BR>Es un número para llamar.<BR>Marca *15.<KEY><W><C>
+=45 1
++msg:3:1:¿Eh?<KEY><W><C>
++msg:1:2:¿Qué otra cosa podría<BR>ser...?<KEY><W><C>
+=115 13
++msg:3:1:¿Eeeh...?<KEY><W><C>
+=129 6

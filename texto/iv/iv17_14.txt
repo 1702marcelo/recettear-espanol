@@ -1,0 +1,33 @@
+@iv/iv17_14.ivt
+=1 14
++msg:2:6:Je, je, je.<KEY><W><C>
+=16 13
++msg:1:1:Qué contenta estás,<BR>Tielle.<KEY><W><C>
+=30 2
++msg:2:6:¡Ah, Recette! ¡Mira esto!<KEY><W><C>
+=33 2
++msg:1:1:¿Una revista? A ver,<BR>a ver...<KEY>
++msg:1:1:"Especial postres<BR>imperdibles. ¡Mapa para<BR>comerse la ciudad!".<KEY><W><C>
+=38 14
++msg:1:1:¡¿Qué es estooo?!<KEY><W><C>
+=53 2
++msg:2:6:¿Verdad que se ven<BR>deliciosos? ¡Voy<BR>a probarlos todos!<KEY><W><C>
+=56 2
++msg:1:1:¡¡Quiero probar ese Mont<BR>Blanc asesinoooo!!<KEY><W><C>
+=53 2
++msg:2:6:¡Sabía que tenías buen<BR>ojo, Recette!<KEY>
++msg:2:6:...Pero hoy vengo<BR>por esto.<KEY>
++msg:2:6:¡Tarta de calabaza<BR>del más allá, hecha<BR>con calabaza fantasma!<KEY>
+=64 1
++msg:2:6:¡Solo la preparan<BR>cuando viene de visita<BR>su pastelero exclusivo!<KEY>
++msg:2:6:¡Si no me la como ahora,<BR>¿cuándo?!<KEY>
+=10 1
++msg:2:6:¡Bueno, allá voy!<KEY><W><C>
+=69 6
++msg:1:1:Yo también quierooo...<KEY><W><C>
+=76 13
++msg:0:2:Todo eso está muy bien,<BR>pero...<KEY>
++msg:0:2:¿Se acordará de que<BR>vino aquí a buscar<BR>a su hermana?<KEY><W><C>
+=91 2
++msg:1:1:Ahora que lo dices...<KEY><W><C>
+=94 6

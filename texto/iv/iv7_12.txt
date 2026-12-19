@@ -1,0 +1,14 @@
+@iv/iv7_12.ivt
+=1 14
++msg:4:9:Imposible...<KEY><W><C>
+=16 19
++msg:0:2:¡Hasta aquí llegó!<KEY><W><C>
+=36 1
++msg:1:1:Perdón... ¿Está bien?<KEY><W><C>
+=38 2
++msg:4:9:Que hayan podido<BR>arrinconarme de esta<BR>manera...<KEY>
++msg:4:9:...<KEY>
+=42 2
++msg:4:9:Jum... Muy bien. ¡Suban<BR>hasta la cima!<KEY>
++msg:4:9:¡Las esperaré en el<BR>último piso!<KEY><W><C>
+=46 11

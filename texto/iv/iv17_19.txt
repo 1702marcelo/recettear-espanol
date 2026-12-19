@@ -1,0 +1,48 @@
+@iv/iv17_19.ivt
+=1 31
++msg:3:1:¡Hola, Elan!<KEY><W><C>
++msg:1:2:Qué raro verlo tan serio.<BR>¿Le pasa algo?<KEY><W><C>
+=34 1
++msg:4:7:¡Eh! Si son ustedes dos.<KEY>
++msg:4:7:Estaba pensando un poco<BR>en mi futuro.<KEY><W><C>
+=4 1
++msg:1:2:Qué inesperado. Creía<BR>que vivía usted al día.<KEY><W><C>
+=39 3
++msg:4:7:¿Tan irresponsable<BR>parezco?<KEY><W><C>
+=4 1
++msg:1:2:Si quiere que sea<BR>sincera...<KEY>
+=45 1
++msg:1:2:Es usted la<BR>irresponsabilidad en<BR>persona, con ropa y todo.<KEY><W><C>
+=47 2
++msg:4:7:Bueno, por ahí va la<BR>cosa... No lo voy a negar.<KEY>
++msg:4:7:Pero, aunque no lo<BR>parezca, yo quiero ser<BR>sacerdote.<KEY><W><C>
+=51 30
++msg:3:1:¡¡¿Quééé?!!<KEY><W><C>
+=26 1
++msg:1:2:Jamás lo habría imaginado.<KEY><W><C>
+=34 1
++msg:4:7:Me lo dicen mucho.<KEY><W><C>
+=10 1
++msg:4:7:Aunque bueno... En<BR>realidad, me gustaría<BR>dirigir un orfanato.<KEY><W><C>
+=88 2
++msg:3:1:¿Va a hacerse cargo de ese<BR>en el que siempre ayuda?<KEY><W><C>
+=34 1
++msg:4:7:...No. Me gustaría abrir<BR>el mío en el campo.<KEY><W><C>
+=93 3
++msg:3:1:Pero, entonces,<BR>¿quién se va a encargar<BR>del de aquí...?<KEY><W><C>
+=97 2
++msg:4:7:Descuida. Hay alguien<BR>mucho más indicado que yo.<KEY><W><C>
+=51 2
++msg:3:1:¡¿Eh?! ¿Ah, sí?<KEY><W><C>
+=34 1
++msg:4:7:Aún es pronto, pero cuando<BR>llegue el momento...<KEY><W><C>
+=105 15
++msg:3:1:...¿Mmm?<KEY><W><C>
+=121 2
++msg:4:7:Ah... No, nada, estaba<BR>pensando en voz alta.<KEY>
+=124 2
++msg:4:7:Perdón, tengo que irme<BR>ya. ¡Hasta otra!<KEY><W><C>
+=127 4
++msg:3:1:...¿Se referirá a Caillou?<KEY><W><C>
++msg:1:2:Probablemente...<KEY><W><C>
+=133 6

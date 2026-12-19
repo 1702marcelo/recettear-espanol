@@ -1,0 +1,30 @@
+@iv/iv18_3.ivt
+=1 27
++msg:4:9:...<KEY><W><C>
+=29 18
++msg:1:1:¿Qué le pasa, Griff?<KEY>
++msg:1:1:Tiene peor cara que de<BR>costumbre...<KEY><W><C>
+=49 2
++msg:4:9:Si eso te parece,<BR>preferiría que me<BR>dejaras en paz.<KEY><W><C>
+=52 2
++msg:1:1:Si le preocupa algo,<BR>contárselo a alguien<BR>quizá lo alivie.<KEY><W><C>
+=55 3
++msg:4:9:Qué tontería...<BR>Ni siquiera es una<BR>preocupación.<KEY>
++msg:4:9:Solo que...<KEY>
+=60 1
++msg:4:9:Me lamentaba de que los<BR>demonios de ahora sean<BR>tan cobardes y blandos.<KEY><W><C>
+=63 2
++msg:1:1:Mi papá también decía<BR>algo parecido.<KEY>
++msg:1:1:"Estos jóvenes de ahora<BR>son unos blandos", decía.<KEY><W><C>
+=67 2
++msg:1:1:...Griff, ¿sabe?<KEY>
+=53 1
++msg:1:1:A veces parece un<BR>poquito... un señor mayor.<KEY><W><C>
+=72 23
++msg:4:9:¡¿C-cómo?!<KEY><W><C>
+=96 7
++msg:1:1:Ah... ¿Eh? ¡Griiiiiff!<KEY><W><C>
+=104 16
++msg:0:2:Parece que eso le hizo<BR>más daño que la pelea<BR>en la cima de la torre.<KEY>
++msg:0:2:Hasta me da lástima...<KEY><W><C>
+=122 8

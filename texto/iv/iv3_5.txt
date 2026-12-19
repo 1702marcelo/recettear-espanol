@@ -1,0 +1,92 @@
+@iv/iv3_5.ivt
+=1 23
++msg:4:1:¡Ah, Charme! ¡Bienvenida!<KEY><W><C>
+=25 3
++msg:2:4:Qué gusto, Recette...<BR>¡Siempre tan alegre<BR>y llena de energía!<KEY><W><C>
+=29 2
++msg:4:1:¡Sí! ¡Un buen comerciante<BR>saluda con mucha alegría<BR>y energía!<KEY><W><C>
+=32 2
++msg:2:4:¡Y hoy te traigo un<BR>premio por eso!<KEY><W><C>
+=35 8
++msg:2:4:Toma, para ti.<KEY><W><C>
+=44 2
++msg:4:1:...¿Esta es su tarjeta,<BR>Charme?<KEY><W><C>
+=47 6
++msg:2:4:Sí. Si te sirvo, ya sabes<BR>a quién llamar.<KEY><W><C>
+=29 2
++msg:4:1:¡M-muchas gracias!<KEY><W><C>
+=58 2
++msg:4:1:...A ver, a ver...<KEY><W><C>
+=61 22
++msg:4:1:¡Teeeear!<KEY><W><C>
+=84 16
++msg:3:2:¿En qué puedo ayudarte?<KEY><W><C>
+=101 22
++msg:3:2:¡Ah! Usted es...<KEY><W><C>
+=30 1
++msg:4:1:¡Mira, mira! ¡Charme me<BR>dio su tarjeta!<KEY><W><C>
+=126 1
++msg:3:2:¡¿Qué?! ...¿Por qué?<KEY><W><C>
+=25 2
++msg:2:4:Recette ha hecho mucho<BR>por mí. Es mi forma<BR>de darle las gra-cias.<KEY><W><C>
+=132 2
++msg:3:2:...Ah, ¿s-sí?<KEY><W><C>
+=135 2
++msg:2:4:...<KEY>
+=19 1
++msg:2:4:Oye, Recette.<KEY>
++msg:2:4:¿Me prestas a Tear<BR>un ratito?<KEY><W><C>
+=141 24
++msg:4:1:¿Eh? ...Esto...<KEY><W><C>
+=25 2
++msg:2:4:Tranquila, enseguida<BR>te la devuelvo.<KEY><W><C>
+=169 2
++msg:4:1:P-pero devuélvamela<BR>de una pieza, ¿sí?<KEY><W><C>
+=172 1
++msg:3:2:...¿De una pieza?<KEY><W><C>
+=25 1
++msg:2:4:Hecho. Me la llevo<BR>prestada.<KEY><W><C>
+=176 10
++msg:3:2:Que le haya dado su<BR>tarjeta a esa niña...<KEY>
++msg:3:2:...¿Qué se trae entre<BR>manos?<KEY><W><C>
+=188 2
++msg:2:4:Oye, Tear...<KEY>
++msg:2:4:¿De veras te dedicas solo<BR>a cobrar deudas?<KEY><W><C>
+=193 16
++msg:3:2:...¡¿Cómo?!<KEY><W><C>
+=210 2
++msg:2:4:No sé, me da la impresión<BR>de que andas detrás<BR>de algo más.<KEY><W><C>
+=216 2
++msg:3:2:Pero si yo...<KEY><W><C>
+=219 3
++msg:2:4:Si le tomas tanto cariño,<BR>luego va a doler, ¿no?<KEY>
+=19 1
++msg:2:4:Aunque mira quién habla...<KEY><W><C>
+=227 3
++msg:2:4:...<KEY>
++msg:2:4:¿Puedo confiar en ti?<KEY><W><C>
+=232 2
++msg:3:2:¿Acaso no le dio su<BR>tarjeta a esa niña<KEY>
++msg:3:2:precisamente para<BR>averiguarlo?<KEY><W><C>
+=210 2
++msg:2:4:Je, je... Quizá sí.<KEY>
+=26 1
++msg:2:4:¿Me habré metido donde<BR>no me llaman?<KEY><W><C>
+=241 2
++msg:3:2:Todos los clientes de esta<BR>tienda hacen lo mismo.<KEY>
+=92 1
++msg:3:2:Esa niña...<KEY>
++msg:3:2:Debe de tener algo que nos<BR>vuelve así a quienes<BR>la rodeamos.<KEY><W><C>
+=32 2
++msg:2:4:...Tienes razón.<KEY><W><C>
+=250 11
++msg:4:1:¿Ya terminaron de hablar?<KEY><W><C>
+=25 2
++msg:2:4:Sí, gracias. Y te la<BR>devuelvo de una pieza,<BR>como prometí.<KEY><W><C>
+=265 2
++msg:2:4:Bueno, Recette. ¡Espero<BR>que me llames pronto!<KEY><W><C>
+=29 2
++msg:4:1:¡Ah, sí! ¡Cuento<BR>con usted!<KEY><W><C>
+=271 3
++msg:2:4:¡Hasta pronto!<KEY><W><C>
+=275 8

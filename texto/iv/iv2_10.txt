@@ -1,0 +1,50 @@
+@iv/iv2_10.ivt
+=1 21
++msg:1:1:¿Esto es una mazmorra?<KEY><W><C>
+=3 1
++msg:0:2:Así es.<KEY><W><C>
+=25 2
++msg:1:1:¿No le estorbaremos<BR>un poquito si lo seguimos<BR>por aquí?<KEY>
+=28 1
++msg:1:1:Nunca he luchado con<BR>monstruos ni nada...<BR>Me da algo de miedo.<KEY><W><C>
+=30 2
++msg:0:2:No te preocupes.<KEY>
++msg:0:2:Tú y yo estamos rodeadas<BR>por una barrera mágica.<KEY>
++msg:0:2:Eso nos hace invisibles a<BR>los ojos de los monstruos.<KEY><W><C>
+=35 3
++msg:1:1:...¿Ah, sí? ¡Qué<BR>maravilla!<KEY>
++msg:1:1:Entonces Louie también<BR>está a salvo.<KEY><W><C>
+=40 2
++msg:0:2:Me temo que eso no<BR>es posible.<KEY><W><C>
+=43 3
++msg:1:1:...¿Por qué?<KEY><W><C>
+=3 1
++msg:0:2:Dentro de la barrera,<BR>los monstruos no pueden<BR>atacarnos.<KEY>
++msg:0:2:Pero somos como fantasmas.<BR>No podemos tocar ningún<BR>objeto.<KEY><W><C>
+=51 3
++msg:1:1:Uy... Si no podemos<BR>recoger nada, ¿para<BR>qué venir?<KEY><W><C>
+=3 1
++msg:0:2:Por eso el aventurero<BR>tiene que explorar sin<BR>la barrera.<KEY><W><C>
+=57 3
++msg:1:1:Ah, conque es eso...<KEY><W><C>
+=3 1
++msg:0:2:Si cae en combate,<BR>lo metemos en la barrera<BR>y salimos.<KEY>
++msg:0:2:Pero en ese caso solo<BR>podremos llevarnos<BR>un objeto,<KEY>
++msg:0:2:así que conviene que<BR>salgamos todos por nuestro<BR>propio pie.<KEY><W><C>
+=65 14
++msg:1:1:...Aunque caiga el<BR>aventurero, ¿podemos<BR>llevarnos una cosa?<KEY><W><C>
+=3 1
++msg:0:2:Sí. Más tarde te lo<BR>explicaré en detalle.<KEY>
+=31 1
++msg:0:2:Si salimos con bien,<BR>podemos llevarnos todo lo<BR>que quepa en la mochila.<KEY><W><C>
+=21 1
++msg:1:1:Así que esas son<BR>las reglas.<KEY><W><C>
+=40 2
++msg:0:2:...Eso sí, la mochila<BR>tiene una capacidad<BR>limitada.<KEY>
++msg:0:2:Cuando se llene, nos<BR>toca a nosotras elegir<BR>qué llevarnos.<KEY>
++msg:0:2:Lo hacemos así para que<BR>el aventurero se concentre<BR>en explorar.<KEY><W><C>
+=21 1
++msg:1:1:Ya veo...<KEY>
+=96 2
++msg:1:1:Sí, entendido. ¡Vamos!<KEY><W><C>
+=99 6

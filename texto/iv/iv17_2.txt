@@ -1,0 +1,34 @@
+@iv/iv17_2.ivt
+=1 29
++msg:1:1:Buenas noches, Charme.<KEY><W><C>
+=31 2
++msg:2:4:¡Eeeeh! ¡Bienvenido sea<BR>todo el mundo!<KEY><W><C>
+=34 2
++msg:0:2:...Veo que ya está<BR>completamente borracha.<KEY><W><C>
+=31 1
++msg:2:4:Je, je, je... Hoy me di<BR>el lujo de pedir vino<BR>de podredumbre noble.<KEY><W><C>
+=41 2
++msg:1:1:¿Qué es eso de<BR>"podredumbre noble"?<KEY><W><C>
+=44 2
++msg:2:4:Ay, Recette, ¿ni eso<BR>sabes?<KEY>
++msg:2:4:...<KEY>
+=48 1
++msg:2:4:¡Profesora Tear, adelante!<KEY><W><C>
+=50 16
++msg:0:2:...A ver, para explicarlo<BR>de manera sencilla,<KEY>
+=67 1
++msg:0:2:un hongo hace que las<BR>uvas maduras pierdan<BR>parte del agua.<KEY>
++msg:0:2:El azúcar se concentra<BR>y así la uva queda<BR>más dulce...<KEY><W><C>
+=70 2
++msg:0:2:...¡Hágame el favor<BR>de escuchar!<KEY><W><C>
+=73 2
++msg:2:4:¿Eh?<KEY>
+=32 1
++msg:2:4:Ah, sí, sí, estoy<BR>escuchandooo...<KEY><W><C>
+=78 2
++msg:1:1:¡En resumen, es un vino<BR>podrido y dulce!<KEY><W><C>
+=81 2
++msg:0:2:Dicho así, no suena muy<BR>apetitoso...<KEY><W><C>
+=31 1
++msg:2:4:¡Qué va! ¡Si es una<BR>deliciaaaa!<KEY><W><C>
+=86 11

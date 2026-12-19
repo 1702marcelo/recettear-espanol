@@ -1,0 +1,51 @@
+@iv/iv2_7.ivt
+=1 25
++msg:1:1:¿Qué es este lugar?<KEY><C><W>
+=3 1
++msg:0:2:El Gremio de Aventureros.<KEY>
++msg:0:2:Este gremio administra<BR>las mazmorras cercanas<BR>a la ciudad.<KEY>
++msg:0:2:Solo los aventureros<BR>afiliados a él pueden<BR>entrar.<KEY><C><W>
+=33 2
++msg:1:1:...O sea que tú y yo<BR>solitas no podemos ir<BR>a una mazmorra<KEY>
++msg:1:1:a recoger objetos por<BR>nuestra cuenta, ¿verdad?<KEY>
++msg:1:1:Con lo bien que nos<BR>vendría vender cosas<BR>que nos salen gratis...<KEY><C><W>
+=3 1
++msg:0:2:En ese caso, podemos<BR>contratar a un aventurero<BR>del gremio<KEY>
++msg:0:2:para que nos acompañe<BR>a la mazmorra.<KEY><C><W>
+=25 1
++msg:1:1:¿Podemos pedírselo<BR>a cualquiera?<KEY><C><W>
+=43 2
++msg:0:2:En realidad, no es<BR>tan sencillo.<KEY>
++msg:0:2:Por muy bien que les<BR>pagues,<KEY>
++msg:0:2:pocos aventureros<BR>arriesgarían la vida<BR>por un desconocido.<KEY><C><W>
+=25 1
++msg:1:1:Ya veo. Se reservan el<BR>derecho de admisión, ¿no?<KEY><C><W>
+=3 1
++msg:0:2:Primero tienes que conocer<BR>a algún aventurero<KEY>
++msg:0:2:y demostrarle que eres<BR>una persona de fiar.<KEY>
++msg:0:2:Con suerte, te dará<BR>una tarjeta del gremio<BR>en señal de confianza.<KEY>
++msg:0:2:Con esa tarjeta podrás<BR>contratarlo para explorar<BR>mazmorras.<KEY><C><W>
+=25 1
++msg:1:1:¿Un servicio de<BR>acompañantes a la carta?<KEY><C><W>
+=58 2
++msg:0:2:...Podrías haberlo<BR>expresado de otra manera.<KEY>
+=9 1
++msg:0:2:Pero sí, en pocas<BR>palabras, es eso.<KEY><C><W>
+=25 1
++msg:1:1:Así que primero tengo<BR>que hacerme amiga de algún<BR>aventurero...<KEY><C><W>
+=66 2
++msg:0:2:No creo que sea tan<BR>difícil.<KEY>
++msg:0:2:Por suerte, tenemos<BR>una tienda de objetos.<KEY>
++msg:0:2:No nos faltarán<BR>oportunidades de conocer<BR>aventureros.<KEY><C><W>
+=71 2
++msg:1:1:¡Ah, claro!<KEY>
++msg:1:1:¡Pues a esforzarnos<BR>por conseguir tarjetas<BR>de aventurero!<KEY><C><W>
+=75 2
++msg:0:2:En efecto.<KEY><C><W>
+=78 24
++msg:1:1:...¿Mmm?<KEY><C><W>
+=103 2
++msg:0:2:¿Qué sucede?<KEY><C><W>
+=25 1
++msg:1:1:Tear, ese chico de allá...<KEY><C><W>
+=108 3

@@ -1,0 +1,112 @@
+@ title/bossname_arma
+x 0 0 512 128
+p 112 70 288 1 fffdee
+t 111 30 290 39 jefe 24 Arma
+t 109 73 294 19 apodo 11 ~ El arma ancestral fuera de control ~
+@ title/bossname_arma2
+x 0 0 512 128
+p 112 70 288 1 fffdee
+t 111 30 290 39 jefe 24 Kanea Luma Honua
+t 109 73 294 19 apodo 11 ~ El que vive junto a la piedra mágica ~
+@ title/bossname_charme
+x 0 0 512 128
+p 112 70 288 1 fffdee
+t 111 30 290 39 jefe 24 Charme
+t 109 73 294 19 apodo 11 ~ La ladrona de velocidad sobrenatural ~
+@ title/bossname_gorem
+x 0 0 512 128
+p 112 70 288 1 fffdee
+t 111 30 290 39 jefe 24 Kane Lu Honua
+t 109 73 294 19 apodo 11 ~ El gólem aún atado a la tierra ~
+@ title/bossname_griffe
+x 0 0 512 128
+p 112 70 288 1 fffdee
+t 111 30 290 39 jefe 24 Griff
+t 109 73 294 19 apodo 11 ~ El joven demonio solitario ~
+@ title/bossname_griffe2
+x 0 0 512 128
+p 112 70 288 1 fffdee
+t 111 14 290 54 jefe 18,gap=23 Griff y el brazo del|dios demoníaco
+t 109 73 294 19 apodo 11 ~ El destino de una fuerza desmedida ~
+@ title/bossname_jijo
+x 0 0 512 128
+p 112 70 288 1 fffdee
+t 111 30 290 39 jefe 24 Jijo XIII
+t 109 73 294 19 apodo 11 ~ La revancha del tango alegre ~
+@ title/bossname_kabocha
+x 0 0 512 128
+p 112 70 288 1 fffdee
+t 111 30 290 39 jefe 24 Calabaza fantasma
+t 109 73 294 19 apodo 11 ~ Dulce o truco ~
+@ title/bossname_kani
+x 0 0 512 128
+p 112 70 288 1 fffdee
+t 111 30 290 39 jefe 24 Pele Ka Mapuaa
+t 109 73 294 19 apodo 11 ~ El crustáceo hechizado por el volcán ~
+@ title/bossname_kingahriman
+x 0 0 512 128
+p 112 70 288 1 fffdee
+t 111 30 290 39 jefe 24 Ahrimán coronado
+t 109 73 294 19 apodo 11 ~ Un Ahrimán algo presumido ~
+@ title/bossname_kingslim
+x 0 0 512 128
+p 112 70 288 1 fffdee
+t 111 30 290 39 jefe 24 Limo coronado
+t 109 73 294 19 apodo 11 ~ El rey de los limos ~
+@ title/bossname_kinoko
+x 0 0 512 128
+p 112 70 288 1 fffdee
+t 111 30 290 39 jefe 24 Kane Pilz
+t 109 73 294 19 apodo 11 ~ El hongo gigante mutante ~
+@ title/bossname_kurage
+x 0 0 512 128
+p 112 70 288 1 fffdee
+t 111 30 290 39 jefe 24 Kanaloa Hoalii
+t 109 73 294 19 apodo 11 ~ La medusa sin un hogar al cual volver ~
+@ title/bossname_monster
+x 0 0 512 128
+p 112 70 288 1 fffdee
+t 111 30 290 39 jefe 24 Nido de monstruos
+t 109 73 294 19 apodo 11 ~ La única salida es acabar con todos ~
+@ title/bossname_omu
+x 0 0 512 128
+p 112 70 288 1 fffdee
+t 111 30 290 39 jefe 24 Omu terrestre
+t 109 73 294 19 apodo 11 ~ El escarabajo furioso ~
+@ title/bossname_tiers
+x 0 0 512 128
+p 112 70 288 1 fffdee
+t 111 30 290 39 jefe 24 Tielle
+t 109 73 294 19 apodo 11 ~ La gran aventura de una pequeña elfa ~
+@ title/dungeon_title1
+x 66 45 335 69
+x 249 125 323 68
+t 81 51 316 66 tprueba 37,w=1.1,p=10 Sala de
+t 251 121 306 68 tprueba 35,w=1.1,p=10 Pruebas
+@ title/dungeon_title2
+x 66 45 335 69
+x 249 125 323 68
+t 81 51 316 66 tjade 37,w=1.1,p=10 Senda
+t 251 121 306 68 tjade 35,w=1.1,p=10 de Jade
+@ title/dungeon_title3
+x 66 45 335 69
+x 249 125 323 68
+t 81 51 316 66 tambar 37,w=1.1,p=10 Jardín
+t 251 121 306 68 tambar 35,w=1.1,p=10 de Ámbar
+@ title/dungeon_title4
+x 66 45 344 69
+x 249 125 323 68
+t 81 51 316 66 tobsidiana 37,w=1.1,p=10 Torre
+t 251 121 306 68 tobsidiana 35,w=1.1,p=10 de Obsidiana
+@ title/dungeon_title5
+x 66 45 335 69
+x 249 125 323 68
+t 81 51 316 66 tlapis 37,w=1.1,p=10 Ruinas
+t 251 121 306 68 tlapis 35,w=1.1,p=10 de Lapislázuli
+@ title/dungeon_title6
+x 271 6 104 50
+x 249 47 143 38
+x 246 139 151 41
+t 235 4 170 53 tcristal 25,p=8 Pesadilla
+t 265 46 110 39 tcristal 20 de
+t 245 137 152 39 tcristal 25,p=9 Cristal

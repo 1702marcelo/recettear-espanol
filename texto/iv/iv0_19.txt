@@ -1,0 +1,30 @@
+@iv/iv0_19.ivt
+=1 25
++msg:3:2:Bienvenidos a<BR>Supervivencia desde cero.<KEY><W><C>
+=27 1
++msg:1:1:Como dijeron Alouette<BR>y los demás al final<BR>de la historia,<KEY>
++msg:1:1:en Supervivencia te<BR>toca pagar la deuda para<BR>siempre. ¡Qué duro!<KEY><W><C>
+=30 2
++msg:3:2:El importe de la cuota<BR>aumentará cada semana.<KEY>
++msg:3:2:¡Veamos cuánto tiempo<BR>logras aguantar!<KEY><W><C>
+=35 2
++msg:1:1:Las reglas básicas son las<BR>mismas que en la historia,<KEY>
++msg:1:1:pero en Supervivencia<BR>no hay eventos.<KEY><W><C>
+=39 2
++msg:3:2:Eso incluye los encuentros<BR>con nuevos aventureros.<KEY>
++msg:3:2:Solo podrás contratar<BR>a quienes te dieron<BR>su tarjeta de platino.<KEY><W><C>
+=44 2
++msg:1:1:En Supervivencia<BR>desde cero,<KEY>
+!chr:1:grp:bmp/ivent/01recette_02.tga 512,512
++msg:1:1:¡niveles, objetos<BR>y dinero vuelven a sus<BR>valores iniciales!<KEY>
+=36 1
++msg:1:1:...Creo que solo conservas<BR>los tipos de clientes.<KEY><W><C>
+=61 2
++msg:3:2:En Supervivencia se<BR>guarda y se carga como<BR>de costumbre.<KEY>
++msg:3:2:Si no puedes pagar<BR>la deuda y se acaba<BR>la partida,<KEY>
++msg:3:2:tu récord de días<BR>aparecerá en "Informe",<BR>en la pantalla de título.<KEY><W><C>
+=44 2
++msg:1:1:Así que, para sobrevivir<BR>aunque sea un día más...<KEY>
+=71 3
++msg:1:1:¡A darlo todo!<KEY><W><C>
+=79 6

@@ -1,0 +1,47 @@
+@iv/iv17_13.ivt
+=1 22
++msg:4:19:Vaya, Recette. ¿Hoy<BR>también trabajando<BR>como una mula?<KEY><W><C>
+=3 1
++msg:1:1:No sé si como una mula,<BR>pero trabajando, sí.<KEY><W><C>
+=26 3
++msg:4:19:Por cierto, pronto se<BR>abre la temporada de pesca<BR>del esturión del desierto.<KEY>
++msg:4:19:¡Llega la época del<BR>caviar! Qué ganas tengo...<KEY><W><C>
+=31 16
++msg:1:1:¿Eh? ¿Ah, sí?<KEY>
++msg:1:1:Es que yo nunca he comido<BR>caviar, así que no sé<BR>muy bien...<KEY><W><C>
+=49 3
++msg:4:19:¡¿Qué has dicho?!<KEY>
++msg:4:19:No haber probado<BR>el caviar... La pobreza<BR>es un pecado.<KEY><W><C>
+=54 14
++msg:0:2:El caviar está muy bien,<KEY>
++msg:0:2:pero creo que pronto<BR>será la temporada del<BR>tonburi también.<KEY><W><C>
+=70 1
++msg:1:1:Ah, claro... Ya estamos<BR>en esa época del año, ¿no?<KEY>
+=17 1
++msg:1:1:¡También toca renovar<BR>la escoba de la tienda!<KEY><W><C>
+=74 1
++msg:0:2:Y no olvides comprar<BR>ñame...<KEY><W><C>
+=76 16
++msg:4:19:¿D-de qué están hablando?<KEY>
++msg:4:19:¿A qué vienen las escobas<BR>y los ñames?<KEY>
++msg:4:19:Y, para empezar, ¿qué<BR>es el "tonburi"?<KEY><W><C>
+=95 2
++msg:0:2:El tonburi se prepara<BR>con semillas de la planta<BR>de las escobas.<KEY>
++msg:0:2:Como se parece al caviar,<BR>también se lo llama<BR>"caviar del campo".<KEY><W><C>
+=99 2
++msg:4:19:¿"Caviar del campo"...<BR>dice usted?<KEY><W><C>
+=3 1
++msg:0:2:Sí, hasta estalla en<BR>la boca como las huevas<BR>de pescado.<KEY><W><C>
++msg:1:1:¡Mezclado con ñame<BR>queda delicioso!<KEY><W><C>
++msg:0:2:Es tan suave que dicen<BR>que hasta le gusta a quien<BR>no tolera el caviar.<KEY><W><C>
+=107 2
++msg:4:19:¿El tonburi no huele<BR>a pescado ni es salado?<KEY><W><C>
+=110 2
++msg:0:2:Son semillas. No huelen<BR>a pescado.<KEY>
++msg:0:2:Y al no tener que<BR>conservarlas en sal,<BR>tampoco quedan saladas.<KEY><W><C>
+=114 2
++msg:1:1:Por cierto, Alouette...<BR>¿Es rico el caviar?<KEY><W><C>
+=117 15
++msg:4:19:P-por supuesto. Es<BR>un manjar de lujo.<KEY>
++msg:4:19:¡De ningún modo está<BR>tan salado que no me<BR>lo pueda comer!<KEY><W><C>
+=134 8

@@ -1,0 +1,91 @@
+@iv/iv12_3.ivt
+=1 22
++msg:1:1:Qué susto... ¿Qué acaba<BR>de pasar?<KEY>
+=24 1
++msg:1:1:¡Arma! ¿Estás bien?<KEY><W><C>
+=26 3
++msg:4:10:Alerta...<KEY>
++msg:4:10:Intrusión detectada...<KEY>
++msg:4:10:Reasignando permisos<BR>de control del sistema...<KEY><W><C>
+=33 2
++msg:1:1:...<KEY>
++msg:1:1:¿Arma...?<KEY><W><C>
+=37 3
++msg:4:10:...Yo soy<KEY>
++msg:4:10:la terminal que regula<BR>la inmensa energía<BR>de estas tierras.<KEY><W><C>
+=43 27
++msg:1:1:¡¿Qué?!<KEY><W><C>
+=71 16
++msg:1:1:Este... No entiendo<BR>de qué hablas...<KEY><W><C>
+=88 2
++msg:0:2:¿Nunca te lo has<BR>preguntado?<KEY>
++msg:0:2:Mazmorras que cambian<BR>de forma, objetos que<BR>aparecen justo a tiempo...<KEY>
++msg:0:2:¿Por qué ocurren esos<BR>fenómenos?<KEY><W><C>
+=34 1
++msg:1:1:Mmm... ¿Porque las<BR>mazmorras están vivas?<KEY><W><C>
+=96 1
++msg:0:2:Si así fuera, ¿por qué<BR>lo harían?<KEY><W><C>
+=99 2
++msg:1:1:Mmm... ¿Por qué será?<KEY><W><C>
+=27 1
++msg:4:10:Acumular en exceso<BR>la energía de la tierra<BR>es peligroso...<KEY>
++msg:4:10:Para mantenerla a un nivel<BR>seguro, creo mazmorras,<KEY>
++msg:4:10:monstruos y objetos.<BR>Esa es mi función.<KEY><W><C>
+=108 2
++msg:0:2:¿Esa es la verdadera<BR>naturaleza de las<BR>mazmorras?<KEY><W><C>
+=34 1
++msg:1:1:A ver... No lo entiendo<BR>muy bien,<KEY>
++msg:1:1:pero ¿eso quiere decir<BR>que tú creaste las<BR>mazmorras, Arma?<KEY><W><C>
+=114 2
++msg:4:10:Sí...<KEY><W><C>
+=117 22
++msg:1:1:¡¿E-eres capaz de hacer<BR>algo tan increíble?!<KEY><W><C>
+=140 2
++msg:1:1:...Un momento.<KEY>
++msg:1:1:¿Y el remedio de Tielle<BR>y la puerta sellada<BR>de la torre también?<KEY><W><C>
+=27 1
++msg:4:10:Fue decisión mía...<KEY><W><C>
+=146 2
++msg:0:2:Visto así, creo que puedo<BR>entenderlo.<KEY>
+=149 1
++msg:0:2:Recette tiene el don<BR>de hacer que todos<BR>a su alrededor<KEY>
++msg:0:2:sintamos el impulso<BR>de echarle una mano...<KEY><W><C>
+=99 1
++msg:1:1:Oye... ¿Me estás diciendo<BR>que soy una inútil?<KEY><W><C>
+=154 1
++msg:0:2:No. Acabo de hacerte<BR>un cumplido, ¿sabes?<KEY><W><C>
+=27 1
++msg:4:10:Ustedes dos no eran<BR>las únicas a las que<BR>observaba.<KEY>
++msg:4:10:Pero "Recettear" me<BR>interesaba en especial...<KEY><W><C>
+=159 3
++msg:1:1:Ya veo... Es que te<BR>encanta ir de compras,<BR>Arma.<KEY><W><C>
+=27 1
++msg:4:10:...<KEY><W><C>
+=26 1
++msg:4:10:Esta es...<KEY>
++msg:4:10:probablemente mi última<BR>visita.<KEY><W><C>
+=167 4
++msg:0:2:¡¿Qué?!<KEY><W><C>
+=27 1
++msg:4:10:Debido a la intrusión,<BR>pronto perderé todo<BR>el control del sistema.<KEY>
++msg:4:10:...Por eso, adiós.<KEY><W><C>
+=178 2
++msg:1:1:N-no puede ser...<KEY><W><C>
+=27 1
++msg:4:10:...Ruinas de Lapislázuli.<BR>Conducen al núcleo<BR>del sistema.<KEY><W><C>
+=33 2
++msg:1:1:¿Ahí es donde estás, Arma?<KEY><W><C>
+=114 2
++msg:4:10:Sí...<KEY><W><C>
+=190 2
++msg:1:1:¡Entendido! ¡Te prometo<BR>que iremos a salvarte!<KEY><W><C>
+=27 1
++msg:4:10:...Esperaré.<KEY><W><C>
+=195 7
++msg:1:1:Arma...<KEY><W><C>
+=203 6
++msg:0:2:...Pero ¿quién habrá<BR>logrado infiltrarse<BR>en Arma?<KEY>
++msg:0:2:Alguien que desea<BR>controlar el poder<BR>de estas tierras...<KEY><W><C>
+=212 2
++msg:0:2:¡¿S-será posible...?!<KEY><W><C>
+=215 4

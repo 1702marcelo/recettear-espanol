@@ -1,0 +1,35 @@
+@iv/iv17_26.ivt
+=1 31
++msg:4:7:¡Eh! ¿Qué tal las dos?<KEY>
++msg:4:7:En la iglesia tan<BR>temprano... Muy bien,<BR>muy bien.<KEY><W><C>
+=34 2
++msg:1:2:Buenos días, Elan.<BR>¿Vino a rezar?<KEY>
++msg:1:2:Es usted más formal<BR>de lo que parece. Me ha<BR>sorprendido para bien.<KEY><W><C>
+=38 3
++msg:4:7:Vaya... Sigues siendo<BR>implacable conmigo.<KEY>
++msg:4:7:Aunque no lo creas,<BR>paso por aquí cada mañana<BR>mientras entreno.<KEY><W><C>
+=4 1
++msg:3:1:¿Y en qué consiste<BR>el entrenamiento<BR>de la mañana?<KEY><W><C>
+=45 2
++msg:4:7:Pues como es temprano,<BR>algo ligero...<KEY>
++msg:4:7:Corro 20 km y hago 500<BR>flexiones, 500 abdominales<BR>y 300 sentadillas...<KEY>
++msg:4:7:Y luego...<KEY><W><C>
+=50 2
++msg:3:1:¡Ah, ya es suficiente!<KEY><W><C>
+=53 2
++msg:3:1:Teeeear...<KEY>
++msg:3:1:¡Elan hace mucho más<BR>ejercicio en una mañana<BR>que yo en toda mi vida!<KEY><W><C>
+=57 1
++msg:1:2:¡Eso es porque tú apenas<BR>haces ejercicio!<KEY><W><C>
+=59 2
++msg:3:1:Ayyy, Tear, qué cruel...<KEY><W><C>
+=62 2
++msg:4:7:¡Ja, ja, ja! ¡El ejercicio<BR>es buenísimo!<KEY>
++msg:4:7:¿Y si la próxima vez<BR>vienes a entrenar conmigo?<KEY><W><C>
+=50 2
++msg:3:1:P-paso, graciaaaas...<KEY><W><C>
+=69 5
++msg:4:7:Vaya, pues corre más<BR>rápido de lo que parece.<KEY><W><C>
+=75 16
++msg:1:2:Esa niña solo corre rápido<BR>cuando se trata de huir.<KEY><W><C>
+=92 6

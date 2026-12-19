@@ -1,0 +1,30 @@
+@iv/iv17_48.ivt
+=1 30
++msg:1:1:Disculpe, hace tiempo que<BR>quería preguntarle algo.<KEY>
++msg:1:1:Charme, ¿por qué se<BR>hizo ladrona?<KEY><W><C>
+=33 5
++msg:0:2:¡Vaya pregunta, así<BR>de buenas a primeras!<KEY><W><C>
+=39 1
++msg:1:1:¿Tú crees?<KEY><W><C>
++msg:0:2:¿Y si hay algún motivo<BR>del que no puede hablar?<KEY><W><C>
+=43 3
++msg:2:4:...Mmm, veamos.<KEY><W><C>
+=47 5
++msg:2:4:Al principio diría<BR>que no me quedó otra<BR>para sobrevivir.<KEY>
++msg:2:4:Era como si me hubieran<BR>echado al mundo sin<BR>nada encima.<KEY>
++msg:2:4:Y supongo que también<BR>tenía talento.<KEY>
++msg:2:4:Claro que me siento<BR>culpable cuando le quito<BR>algo a alguien,<KEY><W><C>
+=57 2
++msg:2:4:pero cuando lo probé,<BR>resultó ser bastante<BR>divertido.<KEY><W><C>
+=60 4
++msg:0:2:Ay...<KEY><W><C>
+=65 2
++msg:1:1:Ah, conque fue así...<KEY><W><C>
+=4 1
++msg:2:4:A mí, con poder beber<BR>y trabajar un poco entre<BR>copa y copa,<KEY>
+=70 1
++msg:2:4:...me basta y me sobra.<KEY>
++msg:2:4:Por eso...<KEY><W><C>
+=57 1
++msg:2:4:Por eso ahora soy feliz.<KEY><W><C>
+=75 11

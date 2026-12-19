@@ -1,0 +1,40 @@
+@iv/iv1_2.ivt
+=1 24
++msg:1:1:¡Ya lleguéee!<KEY>
+=26 1
++msg:1:1:Oye, oye, Tear...<BR>¡Abramos ya la tienda!<KEY><C><W>
+=28 1
++msg:0:2:No tengas tanta prisa.<KEY>
++msg:0:2:Hay algo que debemos<BR>hacer antes de abrir.<KEY><C><W>
+=31 16
++msg:1:1:¿Eh? ¿Ah, sí?<KEY><C><W>
+=48 2
++msg:0:2:¿Crees que vendrán<BR>clientes a una tienda<BR>así de vacía?<KEY><C><W>
+=2 1
++msg:1:1:...<KEY><C><W>
+=54 21
++msg:1:1:¡Ah! ¡Es verdad! ¡No<BR>hay nada de nada!<KEY><C><W>
+=77 2
++msg:0:2:Lo primero es<BR>abastecernos.<KEY>
++msg:0:2:Sin mercancía,<BR>difícilmente podemos<BR>hablar de una tienda.<KEY><C><W>
+=81 2
++msg:1:1:Ya veo...<KEY>
++msg:1:1:¿Y adónde hay que ir<BR>para eso?<KEY><C><W>
+=85 2
++msg:0:2:Al mercado o al Gremio<BR>de Mercaderes.<KEY>
++msg:0:2:Como de todas formas<BR>debemos saludar al jefe<BR>del gremio,<KEY>
++msg:0:2:empecemos por allí.<KEY><C><W>
+=90 2
++msg:1:1:¡Ah! ¡Donde trabaja<BR>ese señor!<KEY><C><W>
+=28 1
++msg:0:2:Ya tenemos el permiso<BR>para abrir, pero antes<BR>de empezar<KEY>
++msg:0:2:lo cortés es ir<BR>a presentarnos.<KEY>
++msg:0:2:En el Gremio de Mercaderes<BR>también venden al<BR>por mayor.<KEY>
++msg:0:2:Aprovechemos la visita<BR>para abastecer la tienda.<KEY><C><W>
+=99 3
++msg:1:1:¡Sí, entendido! ¡Vamos<BR>de una vez!<KEY><C><W>
+=103 4
++msg:0:2:Para salir, ponte delante<BR>de la puerta, por favor.<KEY><C><W>
+=117 3
++msg:1:1:¡Sííí!<KEY><C><W>
+=121 4

@@ -1,0 +1,44 @@
+@iv/iv14_16.ivt
+=1 12
++msg:2:03:...<KEY><W><C>
+=14 5
++msg:2:03:...<KEY><W><C>
+=20 6
++msg:2:03:...<KEY><W><C>
+=27 21
++msg:1:1:¿Eh? Pero si es Louie.<KEY><W><C>
+=17 1
++msg:0:2:¿Qué estará haciendo<BR>en un sitio así?<KEY><W><C>
+=51 2
++msg:1:1:¿Le preguntamos?<KEY><W><C>
+=54 2
++msg:0:2:...Preferiría mantenerme<BR>al margen, la verdad.<KEY><W><C>
+=57 19
++msg:1:1:¡Holaaa, Louie!<KEY><W><C>
+=77 25
++msg:2:03:¡Eh! ¡Pero si son<BR>Recette y Tear!<KEY><W><C>
+=17 1
++msg:0:2:¿Se puede saber qué hace<BR>dando vueltas por aquí?<KEY><W><C>
+=105 2
++msg:2:03:Ah, es que me entró<BR>hambre,<KEY>
+=101 1
++msg:2:03:así que buscaba alguna<BR>hierba que se pudiera<BR>comer.<KEY><W><C>
+=110 17
++msg:0:2:¿A-a ese extremo ha<BR>llegado?<KEY><W><C>
+=128 2
++msg:2:03:Pero... no distingo<BR>muy bien cuáles se<BR>pueden comer.<KEY><W><C>
+=131 3
++msg:1:1:Louie, si come esa, le va<BR>a doler el estómago.<KEY>
++msg:1:1:Aquella sí se come.<BR>En agua de ceniza se le<BR>quita lo amargo.<KEY>
++msg:1:1:Y de esas de hojas tiernas<BR>hay muchas en la entrada<BR>este de la plaza.<KEY>
+=73 1
++msg:1:1:¡De las de por aquí,<BR>esa es la que más le<BR>recomiendo!<KEY><W><C>
+=139 14
++msg:0:2:...¿Y tú por qué sabes<BR>tanto de esto?<KEY><W><C>
+=155 2
++msg:1:1:Je, je.<KEY><W><C>
+=100 2
++msg:2:03:¡Ya veo! Gracias, me<BR>salvaste la vida.<KEY><W><C>
+=17 1
++msg:1:1:De nada.<KEY><W><C>
+=164 8

@@ -1,0 +1,27 @@
+@iv/iv8_6.ivt
+=1 21
++msg:4:8:...Señorita Recette,<BR>¿tendría un momento<BR>para escucharme?<KEY><W><C>
+=23 2
++msg:1:1:¿Q-qué le pasó? Tiene<BR>una cara tan seria...<KEY><W><C>
+=21 1
++msg:4:8:La verdad es que...<KEY><W><C>
+=28 2
++msg:4:8:Al parecer, no<BR>tengo sentido de la<BR>orientación...<KEY><W><C>
+=31 15
++msg:1:1:...Este...<KEY><W><C>
+=47 2
++msg:4:8:Y si sigo así, por más<BR>tiempo que pase,<KEY>
++msg:4:8:me seguiré perdiendo en<BR>las mazmorras. Por eso...<KEY><W><C>
+=51 9
++msg:4:8:Tome esto.<KEY><W><C>
+=23 2
++msg:1:1:¿Eh?<KEY><W><C>
+=21 1
++msg:4:8:¿Me haría el favor<BR>de acompañarme?<KEY><W><C>
+=66 6
++msg:1:1:...¡Si le parece bien<BR>que sea yo, claro!<KEY><W><C>
+=73 3
++msg:4:8:Soy un poco torpe,<BR>pero espero que nos<BR>llevemos bien.<KEY><W><C>
+=70 2
++msg:1:1:¡Lo mismo digo! ¡Cuento<BR>con usted!<KEY><W><C>
+=80 11

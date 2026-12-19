@@ -1,0 +1,23 @@
+@kyaku/tear.txt
+=1 10
++msg00:00:sno:¿Cuánto me pagaría<BR>por esto?
++msg01:00:sno:Quisiera esto, por favor.
++msg02:01:s01:Me parece muy bien.<BR>¿Cuánto costaría?
++msg03:03:sno:Mmm... ¿No podría<BR>ofrecerme un poquito más?
++msg04:03:sno:Mmm... ¿No podría<BR>dejármelo un poquito<BR>más barato?
++msg05:01:s01:Sí, es un buen precio.
++msg05:01:s01:Así es. Me parece<BR>un precio justo.
++msg06:05:s00:Pides demasiado. El<BR>cliente se marchará.<C>Volvamos a intentarlo.
++msg07:05:s00:Ofreces muy poco. El<BR>cliente se marchará.<C>Volvamos a intentarlo.
++msg08:02:s00:No es eso. Presta atención<BR>a lo que te pido.<C>Volvamos a intentarlo.
++msg09:00:s01:Si no tienes lo que piden,<BR>es mejor decirlo<BR>con claridad.<C>Volvamos a intentarlo.
++msg10:02:s00:Has alargado demasiado<BR>el regateo. Probemos<BR>de nuevo.
++msg11:02:s00:Has alargado demasiado<BR>el regateo. Probemos<BR>de nuevo.
++msg12:00:sno:Quisiera comprar<BR><S>.
++msg13:01:s01:Sí, es un buen precio.
++msg13:01:s01:Así es. Me parece<BR>un precio justo.
++msg14:05:s00:Es demasiado poco.<BR>Volvamos a intentarlo.
++msg15:05:s00:Es demasiado caro.<BR>Volvamos a intentarlo.
++msg16:00:sno:¿Ya tiene listo mi pedido<BR>de <S>?
++msg17:03:sno:Entiendo. Entonces<BR>cancelaré el encargo.
++msg18:03:sno:Ya pasó la fecha<BR>de entrega. El encargo<BR>queda cancelado.

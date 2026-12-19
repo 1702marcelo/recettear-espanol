@@ -1,0 +1,69 @@
+@kyaku/eran.txt
+=1 29
++msg00:00:s00:Traigo algo que me<BR>gustaría venderte.
++msg00:00:s00:¿No querrías comprarme<BR>esto?
++msg00:00:s01:¿Qué dices? ¿Me darán<BR>algo por esto?
++msg00:00:s01:Hoy vengo a venderte esto.
++msg00:00:s00:¿Me harías el favor<BR>de comprármelo?
++msg00:04:s01:Lo encontré por ahí,<BR>en una mazmorra.
++msg00:00:s00:¿Puedo venderte esto? Ando<BR>muy necesitado de dinero.
++msg01:00:s02:¿Me venderías esto?
++msg01:01:s02:Así que aquí lo tenían.
++msg01:01:s04:¡Eh! ¿Cómo va todo,<BR>pequeña?<C>A ver... Hoy me llevo<BR>esto.
++msg01:01:s02:Me interesa esto de aquí.<BR>¿Me lo vendes?
++msg02:04:s05:Sí, eso está bien.
++msg02:01:s06:Bueno, supongo que con<BR>eso basta.
++msg02:04:s19:¡Ah, eso, eso mismo!
++msg03:06:s07:Qué poquito...
++msg03:03:s09:Te aprovechas de que<BR>estoy apurado. Dame<BR>un poquito más.
++msg03:03:s09:¿No podrías subir un poco<BR>la oferta?
++msg03:06:s07:¿Tan poco vale?
++msg03:03:s14:Vamos, eso sí que es<BR>muy poco.
++msg04:03:s08:Eso es un poco caro,<BR>¿no crees?
++msg04:03:s09:Rebájame un poquito, anda.
++msg04:03:s08:Qué dura eres...
++msg04:03:s09:Por favor, pequeña.
++msg04:03:s09:Este mes ando corto...<BR>Y la cuenta de la taberna<BR>sigue creciendo.
++msg04:05:s10:Perdona, pero te voy<BR>a tener que regatear.
++msg05:04:s11:Qué remedio. Acepto<BR>ese precio.
++msg05:01:s12:Bueno, así me parece bien.
++msg05:04:s12:Más o menos lo que<BR>esperaba.
++msg05:04:s19:Creo que hice buen<BR>negocio.
++msg05:01:s12:Bueno, está bien.
++msg06:03:s13:No hay forma de que pueda<BR>pagar esa suma.
++msg06:06:s20:Espera... ¿De veras cuesta<BR>tanto? No puede ser.
++msg06:03:s13:Imposible, pequeña.
++msg06:06:s14:¡Espera, espera! ¿Cómo<BR>voy a pagar eso?
++msg07:03:s20:Qué se le va a hacer...<BR>Tendré que probar<BR>en otra tienda.
++msg07:03:s17:Así que no se puede...<BR>Qué pecado ser pobre...
++msg07:03:s17:Por hoy me voy a casa.
++msg08:00:s15:Eso no es.
++msg08:00:s15:No es exactamente lo<BR>que busco.
++msg08:00:s16:No, eso no, quería<BR>otra cosa.
++msg08:00:s16:No, te equivocas.
++msg08:03:s20:Parece que no nos<BR>entendemos.
++msg09:03:s17:¿No hay...?
++msg09:03:s17:¿No tienes?
++msg09:03:s17:Ya veo... Bueno, perdona<BR>la molestia.
++msg09:03:s17:¿No hay...? Bueno,<BR>no te preocupes.
++msg09:03:s17:Ya veo... Perdona que te<BR>pidiera algo tan difícil.
++msg10:03:s20:A ver si hay otro sitio<BR>más barato.
++msg10:03:s20:Volveré otro día.
++msg11:03:s07:Ni hablar, es demasiado<BR>poco.
++msg11:03:s07:¡¿Tan poco?! No puedo,<BR>pequeña.
++msg11:03:s10:A ese precio me conviene<BR>más quedármelo.
++msg12:00:s03:Ando buscando<BR><S>.
++msg12:00:s18:Quería comprar<BR><S>.
++msg12:00:s03:¿No vendes<BR><S>?
++msg12:00:s01:¿Tienes<BR><S>?
++msg13:01:s06:Qué remedio. Acepto<BR>ese precio.
++msg13:05:s12:Bueno, así me parece bien.
++msg13:01:s12:Sí, más o menos eso vale.
++msg13:04:s19:¡Muy bien! ¡Me llevé más<BR>de lo que esperaba!
++msg13:01:s19:Sí, así está bien.
++msg15:00:s18:Necesito <D1><BR><S>.<C><DA> paso<BR>a comprar. ¿Te parece?
++msg16:01:s03:¿Ya tienes mi pedido<BR>de <S>?
++msg17:03:s17:Ya veo... Perdona que te<BR>pidiera algo tan difícil.
++msg18:03:s20:Vaya, pequeña, tienes<BR>que estar en la tienda<BR>el día de mi encargo.
++msg19:03:s13:No hay forma de que pueda<BR>pagar esa suma.
++msg19:03:s13:Imposible, pequeña.

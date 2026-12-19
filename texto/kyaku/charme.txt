@@ -1,0 +1,78 @@
+@kyaku/charme.txt
+=1 40
++msg00:00:s01:¿Me compras esto, linda?
++msg00:00:s02:¿No querrías comprarme<BR>esto?
++msg00:00:s02:Quisiera venderte esto.
++msg00:00:s01:Vengo a venderte esto.
++msg00:00:s01:Lo conseguí por ahí,<BR>en una mazmorra.
++msg00:00:s02:Esto... digamos que tiene<BR>cierta historia.
++msg00:00:s02:Esto... a mí ya no me<BR>hace falta.
++msg00:04:s03:Se lo saqué a un tipo que<BR>parecía tener dinero...<C>Ah, no, digo, me lo<BR>regaló.
++msg00:04:s03:Te traje una cosita buena.
++msg01:00:s05:¿Me das esto?
++msg01:01:s00:¿Cómo te va últimamente?<BR>¿Mucho dinero?<C>Ah, y dame esto, ¿sí?
++msg01:01:s05:Ay, justo lo que estaba<BR>buscando.
++msg01:01:s04:Ay, qué lindo esto.
++msg01:01:s07:Cuanto más lo miro, más<BR>ganas me dan de tenerlo.
++msg02:04:s04:Vaya, nada mal. ¿En<BR>cuánto me lo dejas?
++msg02:04:s09:¡Sí, sí! Algo así estaba<BR>buscando.
++msg02:04:s09:Sabía que tú me<BR>entenderías, Recette.
++msg02:01:s08:Mmm... Supongo que eso<BR>servirá por esta vez.
++msg02:04:s04:Perfecto. Vas por muy<BR>buen camino.
++msg02:04:s04:Me gusta. ¿Cuánto?
++msg02:04:s04:Eso me gusta...<C>Ah, ¿me vas a cobrar<BR>y todo?
++msg02:01:s08:¿<I>?<BR>Mmm... Bien, me sirve.
++msg03:00:s12:A ver... ¿No podrías<BR>subir un poquito?
++msg03:00:s14:¿No es muy poco?<C>Me gustaría que me pagaras<BR>un poquito más.
++msg03:01:s18:Anda, estírate un<BR>poquito más.
++msg03:02:s22:¿Tan poco vale? ¿Me habrá<BR>engañado ese viejo?
++msg03:03:s10:Con eso no me alcanza ni<BR>para beber, linda.
++msg03:04:s21:Soy muy insistente,<BR>te aviso.
++msg04:00:s13:Mmm... ¿No podrías<BR>bajarlo un poquito?
++msg04:00:s15:¿No está un poquito caro?<C>Me gustaría que me lo<BR>dejaras más barato.
++msg04:00:s18:Anda, hazme otra rebajita.
++msg04:01:s19:Si me lo dejas más<BR>barato, quizá te haga<BR>un favorcito.
++msg04:03:s10:Mmm... Si te pago eso,<BR>me quedo sin dinero<BR>para salir a beber.
++msg04:04:s21:Soy muy insistente,<BR>te aviso.
++msg05:01:s23:De acuerdo. Me parece<BR>bien ese precio.
++msg05:04:s23:Ja, ja, Recette, contigo<BR>no hay quien pueda.<C>Está bien, acepto<BR>el precio.
++msg05:00:s16:Bueno, supongo que más<BR>o menos eso vale.
++msg05:04:s04:Qué suerte, me salió más<BR>barato de lo que creía.
++msg05:04:s20:¿De veras? ¿Te conformas<BR>con eso?
++msg06:03:s26:...Me temo que no puedo<BR>pagar ese precio.
++msg06:00:s26:¿<Y> pix? Es<BR>demasiado, linda.
++msg06:00:s26:Por mucho que me esfuerce,<BR>esa cifra... imposible.
++msg06:00:s26:Eso sí que está caro.
++msg07:03:s10:Parece que no va a haber<BR>trato, ¿eh?
++msg07:03:s24:No saco nada con insistir,<BR>¿verdad?
++msg07:03:s28:Ufff... Hoy me voy a casa.
++msg08:00:s29:Eso no me interesa.
++msg08:00:s30:No es exactamente lo<BR>que quería.
++msg08:00:s30:No era algo así.
++msg08:03:s29:No quiero eso, linda.
++msg08:00:s29:¿De verdad crees que yo<BR>querría algo así?
++msg09:00:s23:Ah, bueno, qué remedio.
++msg09:03:s23:Si no hay, no hay.
++msg09:00:s23:Ah, si se te acabó,<BR>no hay nada que hacer.
++msg09:00:s28:Ya volveré otro día.
++msg10:03:s31:Voy a buscar algo más<BR>barato por ahí.
++msg10:03:s28:Volveré en otra ocasión.
++msg11:03:s27:A ese precio no puedo<BR>venderte nada.
++msg11:03:s31:Probaré en otra tienda.
++msg12:00:s33:Quisiera comprar<BR><S>.
++msg12:00:s32:Ando buscando<BR><S>.
++msg12:00:s33:Me gustaría llevarme<BR><S>.
++msg12:00:s34:¿No venderás<BR><S><BR>por aquí?
++msg13:01:s23:De acuerdo. Me parece<BR>bien ese precio.
++msg13:01:s23:Está bien, acepto esa<BR>cantidad.
++msg13:00:s16:Bueno, supongo que más<BR>o menos eso vale.
++msg13:04:s04:¿Segura? Me pagaste más<BR>de lo que esperaba.
++msg15:01:s33:Quiero <D1><BR><S>.<C><DA> vengo a<BR>comprar. ¿Me lo preparas?
++msg15:01:s33:Necesito <D1><BR><S>.<C><DA><BR>paso a comprar. ¿Lo<BR>tendrás listo?
++msg16:00:s00:¿Ya tienes mi pedido<BR>de <S>?
++msg17:03:s10:Ah, qué lástima.
++msg17:00:s23:Ah, bueno, qué remedio.
++msg18:03:s10:Hice un encargo...<BR>¿No podrías estar en la<BR>tienda ese día?
++msg19:03:s10:Hoy no llevo mucho<BR>dinero encima.
++msg19:03:s10:Me falta un montón.
++msg19:03:s10:...Ay, me olvidé la<BR>billetera. Ya vuelvo, ¿sí?

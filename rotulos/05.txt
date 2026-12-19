@@ -1,0 +1,51 @@
+@ choushuu
+p 12 12 609 288 dcf5de
+p 10 17 612 281 dcf5de
+p 21 9 588 293 dcf5de
+p 9 20 615 270 dcf5de
+t 14 28 132 102 agua 17,tilt=-36 Financiera
+t 142 28 143 102 agua 17,tilt=-36 Terme
+t 326 28 143 102 agua 17,tilt=-36 Financiera
+t 474 28 143 102 agua 17,tilt=-36 Terme
+t 30 195 142 106 agua 17,tilt=-36 Terme
+t 176 195 142 106 agua 17,tilt=-36 Financiera
+t 346 195 142 106 agua 17,tilt=-36 Terme
+t 474 195 142 106 agua 17,tilt=-36 Financiera
+p 21 22 255 2 afceb1
+p 21 27 255 2 afceb1
+p 21 32 255 2 afceb1
+p 369 22 238 2 afceb1
+p 369 27 238 2 afceb1
+p 369 32 238 2 afceb1
+t 278 14 88 30 pagos 10,gap=13 RECIBO|DE COBRO
+p 9 124 615 68 e5ba91
+t 9 128 614 27 banda 13,fit Financiera TERME   ·   Financiera TERME   ·   Financiera TERME
+t 9 158 614 27 banda 13,fit TERME   ·   Financiera TERME   ·   Financiera TERME   ·   Financiera
+o 18 214 78 80 dcf5de dcf5de 68836f 2
+t 24 229 66 49 sello 7,gap=11 FINANCIERA|TERME|Nº 08031675|COBRANZAS
+p 233 267 368 1 98b19c
+t 376 272 232 28 empresa 15,r FINANCIERA TERME
+x 640 0 316 640
+stamp 640 0 280 320 179 251 -19 ff1010 12
+t 640 0 280 320 validar 75,tilt=71,p=28 PAGADO
+stamp 640 320 280 320 179 251 10 ff1010 12
+t 640 320 280 320 validar 68,tilt=-80,p=28 RECHAZADO
+x 14 320 271 32
+t 18 320 88 32 pagos 17 SEM. 1
+t 132 320 141 32 pagos 17 IMPORTE
+x 14 352 271 32
+t 18 352 88 32 pagos 17 SEM. 2
+t 132 352 141 32 pagos 17 IMPORTE
+x 14 384 271 32
+t 18 384 88 32 pagos 17 SEM. 3
+t 132 384 141 32 pagos 17 IMPORTE
+x 14 416 271 32
+t 18 416 88 32 pagos 17 SEM. 4
+t 132 416 141 32 pagos 17 IMPORTE
+x 14 448 271 32
+t 18 448 88 32 pagos 17 FINAL
+t 132 448 141 32 pagos 17 IMPORTE
+x 0 637 70 40
+x 449 637 160 40
+t 1 640 64 31 pagos 16 SEM.
+t 453 640 139 31 pagos 16 IMPORTE

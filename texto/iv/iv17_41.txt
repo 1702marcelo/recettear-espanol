@@ -1,0 +1,20 @@
+@iv/iv17_41.ivt
+=1 33
++msg:2:6:¿Qué voy a comer hoy?<KEY>
++msg:2:6:Tarta de fresa, pastel<BR>de queso... y tres tipos<BR>de tartaletas.<KEY><W><C>
+=36 1
++msg:1:1:Oye, Tielle.<KEY><W><C>
+=38 2
++msg:2:6:¿Qué pasa, Recette?<KEY><W><C>
+=36 1
++msg:1:1:Al final, ¿encontraste<BR>a tu hermana?<KEY><W><C>
+=4 1
++msg:2:6:...¿Mi hermana?<KEY>
++msg:2:6:...<KEY><W><C>
+=46 21
++msg:2:6:¡Ah, es verdad! ¡¡Tengo<BR>que buscar a mi hermana!!<KEY><W><C>
+=68 17
++msg:0:2:...Parece que de veras<BR>se le había olvidado.<KEY><W><C>
+=86 1
++msg:1:1:...Me lo imaginaba.<KEY><W><C>
+=88 8

@@ -1,0 +1,12 @@
+@iv/iv17_28.ivt
+=1 22
++msg:1:1:¡Ah, Caillou! ¡Hola!<KEY><W><C>
+=24 2
++msg:4:5:Otra vez tú... ¿Paseando<BR>en vez de atender<BR>la tienda?<KEY><W><C>
+=28 1
++msg:4:5:...De veras, qué caso<BR>perdido.<KEY><W><C>
+=30 2
++msg:1:1:¡Que tampoco ando<BR>por ahí todo el día!<BR>¡Ni que fuera Louie!<KEY><W><C>
+=33 2
++msg:4:5:...Dices cosas bastante<BR>crueles como si nada, ¿eh?<KEY><W><C>
+=36 8

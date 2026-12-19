@@ -1,0 +1,38 @@
+@iv/iv17_18.ivt
+=1 21
++msg:1:1:¡Ah, Caillou!<KEY><W><C>
+=23 3
++msg:4:5:Ah, eres tú... ¿Está<BR>bien que te escapes<BR>del trabajo?<KEY>
++msg:4:5:Luego no me culpes si<BR>la dueña te regaña.<KEY><W><C>
+=28 2
++msg:1:1:¡Ay, si la dueña soy yo,<BR>así que no pasa nadaaa!<KEY><W><C>
+=24 1
++msg:4:5:Ya estás mintiendo<BR>otra vez...<KEY><W><C>
+=33 3
++msg:1:1:Por cierto, Caillou,<BR>vienes mucho a la iglesia.<BR>¿Eres tan devoto?<KEY><W><C>
+=38 2
++msg:4:5:No es por devoción<BR>que vengo aquí.<KEY><W><C>
+=41 2
++msg:1:1:¡Ah, ya sé! ¡Vienes<BR>por los dulces que dan<BR>después de rezar!<KEY><W><C>
+=44 3
++msg:4:5:No entiendes nada. No me<BR>compares contigo.<KEY><W><C>
+=33 2
++msg:1:1:¿Entonces por qué?<KEY><W><C>
+=51 2
++msg:4:5:En teoría todo esto es<BR>extraoficial,<KEY>
++msg:4:5:pero a la iglesia<BR>llega mucha información<BR>sobre magia.<KEY>
++msg:4:5:Si vienes a menudo,<BR>es más fácil enterarte<BR>de esas cosas.<KEY><W><C>
+=56 2
++msg:1:1:...¿Ah, sí?<KEY><W><C>
+=24 1
++msg:4:5:Sí. Aunque últimamente no<BR>llega nada de interés.<KEY>
++msg:4:5:Cada vez hay más gente<BR>que piensa que la magia es<BR>un estorbo para la fe.<KEY>
++msg:4:5:Un día de estos la iglesia<BR>va a declararla herejía.<KEY><W><C>
+=11 1
++msg:1:1:Mmm... Parece un asunto<BR>complicado.<KEY><W><C>
+=66 3
++msg:4:5:Bueno, qué se le va<BR>a hacer. A ti no te<BR>afecta directamente.<KEY>
++msg:4:5:Tú limítate a hacer lo<BR>que esté en tus manos.<KEY><W><C>
+=11 1
++msg:1:1:"Lo que esté en mis<BR>manos"... ¿eh?<KEY><W><C>
+=73 8

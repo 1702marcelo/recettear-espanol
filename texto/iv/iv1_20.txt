@@ -1,0 +1,48 @@
+@iv/iv1_20.ivt
+=1 28
++msg:3:2:Qué agradable es la brisa<BR>de la noche.<KEY><W><C>
+=30 2
++msg:1:1:Sí, es verdad...<KEY><C><W>
+=33 2
++msg:3:2:Todavía no hace ni<BR>tres meses que llegué<BR>a esta ciudad.<KEY>
++msg:3:2:Y en tan poco tiempo nos<BR>han pasado tantas cosas...<KEY><W><C>
+=37 2
++msg:1:1:¡Ya lo creo! Yo nunca<BR>habría imaginado<KEY>
++msg:1:1:que acabaría abriendo<BR>una tienda de objetos<BR>para pagar una deuda.<KEY><C><W>
+=41 3
++msg:3:2:Cuando llegué, daba<BR>por hecho que acabarías<BR>odiándome.<KEY>
++msg:3:2:Y, aun así, siempre<BR>confiaste en mí...<KEY>
++msg:3:2:¿Por qué depositaste tanta<BR>confianza en mí?<KEY>
++msg:3:2:¿Cómo haces para ver<BR>siempre el lado bueno<BR>de todo?<KEY><W><C>
+=50 2
++msg:1:1:...<KEY><C><W>
+=53 3
++msg:1:1:Mmm... No entiendo mucho<BR>de cosas difíciles,<BR>pero...<KEY>
+=51 1
++msg:1:1:¿Quieres que te diga<BR>la verdad?<KEY>
++msg:1:1:Cuando me vi con esa<BR>deuda enorme y tuve<BR>que abrir la tienda,<KEY>
+=60 2
++msg:1:1:¡lo primero que pensé fue<BR>que parecía divertido!<KEY>
+=23 1
++msg:1:1:Conocí a tanta gente...<BR>Cuando estaba sola,<BR>ni me lo imaginaba.<KEY>
++msg:1:1:Llevé la tienda, fui<BR>a explorar mazmorras...<KEY>
++msg:1:1:¡Pude hacer de todo!<KEY>
++msg:1:1:Cada día me sentía como<BR>la noche antes de ir<BR>de excursión.<KEY><C><W>
+=68 2
++msg:1:1:Y, lo más importante,<BR>te conocí a ti, Tear...<KEY>
++msg:1:1:¿Sabes? ¡Eso fue lo<BR>que más feliz me hizo!<KEY><C><W>
+=27 1
++msg:3:2:...<KEY>
+=74 2
++msg:3:2:¿Cómo puedes decir<BR>algo así sin que te dé<BR>vergüenza...?<KEY><W><C>
+=77 2
++msg:1:1:Je, je... Tear, ¿te<BR>pusiste colorada?<KEY><C><W>
+=80 2
++msg:3:2:¡N-no es eso...!<KEY><W><C>
+=83 3
++msg:1:1:Pasamos momentos<BR>difíciles, pero...<KEY>
+=38 1
++msg:1:1:Nos divertimos mucho,<BR>¿verdad?<KEY><C><W>
+=33 2
++msg:3:2:...Sí. Muchísimo.<KEY><W><C>
+=92 401

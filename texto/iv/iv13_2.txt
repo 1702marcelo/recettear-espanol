@@ -1,0 +1,20 @@
+@iv/iv13_2.ivt
+=1 11
++msg:4:5:...<KEY><W><C>
+=13 19
++msg:1:1:¡Ah, Caillou! ¿Hoy también<BR>estás frente al orfanato?<KEY><W><C>
+=33 29
++msg:4:5:¡Agh! ¡¿Tú otra vez?!<KEY><W><C>
+=63 15
++msg:4:5:...Cuánto tiempo libre<BR>tienes.<KEY><W><C>
+=79 2
++msg:1:1:¡N-no tengo tiempo libre!<BR>¡Estoy ocupadísima!<KEY><W><C>
+=85 3
++msg:4:5:¡Pues deja de pararte<BR>a hablarme cada dos<BR>por tres!<KEY><W><C>
+=89 6
++msg:1:1:¡Ayyy, qué antipático!<KEY><W><C>
++msg:0:2:...<KEY>
++msg:0:2:Parece que hay algún<BR>motivo.<KEY><W><C>
+=99 1
++msg:1:1:Un motivo... ¿eh?<KEY><W><C>
+=101 8

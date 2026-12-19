@@ -1,0 +1,62 @@
+@iv/iv6_4.ivt
+=1 23
++msg:1:1:¡Oiga, usted!<KEY>
++msg:1:1:¿Qué hace aquí escondido?<KEY><W><C>
+=26 24
++msg:4:0:¡Uaaah!<KEY><W><C>
+=13 1
++msg:1:1:Está en la puerta de un<BR>orfanato, ¿sabe?<KEY><W><C>
+=53 3
++msg:4:0:¿Y t-tú quién eres,<BR>pequeña?<KEY><W><C>
+=13 1
++msg:1:1:Recette, de "Recettear",<BR>la tienda de objetos<BR>de la colina.<KEY>
++msg:1:1:Vengo de entregar<BR>un paquete del Gremio<BR>de Mercaderes.<KEY><W><C>
+=61 2
++msg:4:0:Vaya, así que eres<BR>comerciante, pequeña.<KEY>
++msg:4:0:Tan chiquita y ya<BR>trabajando. Qué mérito.<KEY><W><C>
+=65 2
++msg:4:7:Me llamo Elan. Supongo<BR>que se me puede llamar<BR>"aventurero".<KEY>
++msg:4:7:El director me ha<BR>ayudado mucho y suelo<BR>venir por aquí.<KEY><W><C>
+=13 1
++msg:1:1:Entonces, ¿por qué anda<BR>a escondidas?<KEY><W><C>
+=72 2
++msg:4:7:...Últimamente me entra<BR>muy poco dinero.<KEY>
++msg:4:7:Ni siquiera puedo<BR>comprarles dulces o fruta<BR>a los chicos,<KEY>
++msg:4:7:con lo que les gusta...<BR>Y me da un poco de cosa<BR>entrar así.<KEY><W><C>
+=82 2
++msg:1:1:Ah, conque era eso.<BR>Pero...<KEY><W><C>
+=85 2
+!chr:6:center:-530
+=88 2
++msg:6:0:¡Ah, es Elan! ¡Vino Elan!<KEY><W><C>
+=91 22
++msg:4:7:¡Rayos! Ya me vieron.<KEY><W><C>
+=114 3
++msg:4:7:Si llego con las manos<BR>vacías, se van a llevar<BR>un chasco.<KEY><W><C>
+=118 2
++msg:1:1:No se preocupe.<KEY><W><C>
+=121 2
++msg:4:7:¿Eh...?<KEY><W><C>
+=13 1
++msg:1:1:Para ver a los chicos<BR>no hace falta traerles<BR>regalos.<KEY><W><C>
+=126 3
++msg:1:1:Aunque si digo eso...<BR>¿será que no sirvo<BR>para comerciante?<KEY><W><C>
+=48 2
++msg:4:7:...Pequeña...<KEY><W><C>
+=89 1
++msg:6:0:¿Qué haces ahí, Elan?<BR>¡Ven a jugar!<KEY>
++msg:6:0:¡Yo soy el presidente<BR>de la empresa y tú un<BR>empleado cualquiera!<KEY><W><C>
+=49 1
++msg:4:7:...<KEY><W><C>
+=118 2
++msg:1:1:Vaya, lo están esperando.<BR>Y no beba tanto, ¿sí?<KEY><W><C>
+=143 6
++msg:4:7:...Ja, ja, ja. Me<BR>atrapaste.<KEY><W><C>
+=150 2
++msg:4:7:Recette, de "Recettear",<BR>¿eh...?<KEY><W><C>
+=153 10
++msg:0:2:...<KEY><W><C>
+=164 17
++msg:4:7:Juraría que alguien me<BR>miró con muy malos ojos...<KEY>
++msg:4:7:¿Me lo habré imaginado?<KEY><W><C>
+=183 5

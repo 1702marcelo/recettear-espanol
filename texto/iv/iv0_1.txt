@@ -1,0 +1,8 @@
+@iv/iv0_1.ivt
+=1 25
++msg:1:1:Y así fue como aquella<BR>pobre niña<KEY>
+=27 1
++msg:1:1:sucumbió a la dureza<BR>del mundo...<KEY><C><W>
+=29 3
++msg:1:1:¡Ay, qué desgracia<BR>la míaaa!<KEY><C><W>
+=33 16

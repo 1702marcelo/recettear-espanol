@@ -1,0 +1,57 @@
+@ ivent/chrname
+x 0 0 512 512
+t 3 0 122 32 nombre 18,w=1.06 ¿?
+t 3 32 122 32 nombre 18,w=1.06 Recette
+t 3 64 122 32 nombre 18,w=1.06 Tear
+t 3 96 122 32 nombre 18,w=1.06 Louie
+t 3 128 122 32 nombre 18,w=1.06 Charme
+t 3 160 122 32 nombre 18,w=1.06 Caillou
+t 3 192 122 32 nombre 18,w=1.06 Tielle
+t 3 224 122 32 hist 18,w=1.06 Historial
+t 3 256 122 32 nombre 18,w=1.06 Anciano
+t 3 288 122 32 nombre 18,w=1.06 Anciana
+t 3 320 122 32 nombre 18,w=1.06 Recepcionista
+t 3 352 122 32 nombre 18,w=1.06 Enmascarado
+t 3 384 122 32 nombre 18,w=1.06 Papá de Alouette
+t 3 416 122 32 nombre 18,w=1.06 Avare
+t 131 0 122 32 nombre 18,w=1.06 Elan
+t 131 32 122 32 nombre 18,w=1.06 Nagi
+t 131 64 122 32 nombre 18,w=1.06 Griff
+t 131 96 122 32 nombre 18,w=1.06 Arma
+t 131 128 122 32 nombre 18,w=1.06 Jefe del gremio
+t 131 160 122 32 nombre 18,w=1.06 Señor
+t 131 192 122 32 nombre 18,w=1.06 Señora
+t 259 0 122 32 nombre 18,w=1.06 Hombre
+t 259 32 122 32 nombre 18,w=1.06 Mujer
+t 259 64 122 32 nombre 18,w=1.06 Niño
+t 259 96 122 32 nombre 18,w=1.06 Niña
+t 259 128 122 32 nombre 18,w=1.06 Euria
+t 259 160 122 32 nombre 18,w=1.06 Alouette
+t 259 192 122 32 nombre 18,w=1.06 Prime
+@ ivent/carenda
+p 103 163 99 18 f8e6be 3
+p 115 181 18 3 f8e6be 3
+t 102 162 101 21 fecha 14 ¡Día de pago!
+@ ivent/comp
+x 0 0 256 256
+t 0 8 256 173 coleccion 26,fit,tilt=-21,p=5,hor ¡ENCICLOPEDIA
+t 20 67 236 154 coleccion 26,fit,tilt=-21,p=24,hor COMPLETA!
+@ ivent/gameover
+x 0 0 512 128
+t 10 4 492 109 finazul 61,p=16,fit Fin de partida
+@ ivent/dot_recet01
+q 4 88 82 37 a2661a 6 97 16 90 32 90 62 97 79 109 80 115 68 119 58 116 48 109 29 104 10 107
+q 4 88 82 37 c98b26 7 97 17 91 30 91 61 98 78 109 77 114 67 117 55 112 50 108 28 103 11 105
+t 7 86 73 35 sobrelama 9,tilt=13,arc=70,dy=-4,fit,p=4 RECETTEAR
+@ ivent/dot_recet02
+q 4 88 82 37 a2661a 6 97 16 90 32 90 62 97 79 109 80 115 68 119 58 116 48 109 29 104 10 107
+q 4 88 82 37 c98b26 7 97 17 91 30 91 61 98 78 109 77 114 67 117 55 112 50 108 28 103 11 105
+t 7 86 73 35 sobrelama 9,tilt=13,arc=70,dy=-4,fit,p=4 RECETTEAR
+orig 32 87 21 10
+orig 34 97 10 4
+@ ivent/dot_recet03
+q 4 88 82 37 a2661a 6 97 16 90 32 90 62 97 79 109 80 115 68 119 58 116 48 109 29 104 10 107
+q 4 88 82 37 c98b26 7 97 17 91 30 91 61 98 78 109 77 114 67 117 55 112 50 108 28 103 11 105
+t 7 86 73 35 sobrelama 9,tilt=13,arc=70,dy=-4,fit,p=4 RECETTEAR
+orig 32 87 21 10
+orig 34 97 10 4

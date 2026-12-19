@@ -1,0 +1,22 @@
+@iv/iv14_21.ivt
+=1 21
++msg:1:1:¡Ah, Charme!<KEY><W><C>
+=23 1
++msg:2:4:Vaya, Recette...<KEY><W><C>
+=25 13
++msg:2:4:Ay, ¿tú también viniste,<BR>Tear?<KEY><W><C>
+=39 2
++msg:0:2:¡Perdone la molestia!<KEY><W><C>
+=42 2
++msg:2:4:Si estás tú, no puedo<BR>llevarme a Recette a casa.<KEY><W><C>
+=45 5
++msg:1:1:¿L-llevarme a casa?<KEY><W><C>
+=4 1
++msg:0:2:¡N-no permitiré semejante<BR>cosa por nada del mundo!<KEY><W><C>
+=53 2
++msg:2:4:Bromeaba, bromeaba.<BR>Mira que tomártelo tan<BR>en serio...<KEY><W><C>
+=56 3
++msg:0:2:¡Es que cuando lo dice<BR>usted no suena a broma!<KEY><W><C>
+=61 14
++msg:1:1:Ja, ja, ja...<KEY><W><C>
+=76 11

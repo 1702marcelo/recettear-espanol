@@ -1,0 +1,41 @@
+@iv/iv3_7.ivt
+=1 23
++msg:1:1:¡Ah, Charme! ¡Bienvenida!<KEY><W><C>
+=25 1
++msg:2:4:¡Oye, oye, Recette!<BR>¡Escucha estooo!<KEY><W><C>
+=27 15
++msg:1:1:¿Qué le pasó?<KEY>
+=43 1
++msg:1:1:...Un momento. ¿Ha<BR>estado bebiendo?<KEY><KEY><W><C>
+=25 1
++msg:2:4:Es que hace nada me<BR>avisaron del gremio...<KEY>
++msg:2:4:¡Dicen que encontraron<BR>una mazmorra nueva!<KEY><W><C>
+=48 15
++msg:1:1:¡¿D-de veras?!<KEY><W><C>
+=25 1
++msg:2:4:¡De veritas, de veritas,<BR>de verdad!<KEY>
++msg:2:4:...Y parece que le<BR>pusieron "Jardín<BR>de Ámbar"...<KEY><W><C>
+=68 2
++msg:1:1:...Jardín de Ámbar.<KEY><W><C>
+=71 4
++msg:2:4:...<KEY><W><C>
+=3 1
++msg:1:1:...¿Charme?<KEY><W><C>
+=78 15
++msg:2:4:Zzz... Zzz...<KEY><W><C>
+=94 15
++msg:1:1:Este...<KEY><W><C>
+=110 23
++msg:2:4:¡Ah! Perdona... Perdona...<KEY>
++msg:2:4:Cuando tengas ocasión,<BR>ve a explorarla, anda.<KEY>
++msg:2:4:Igual encuentras<BR>tesoros raros... Digo,<BR>"objetos", ¿eh?<KEY><W><C>
+=136 2
++msg:1:1:Sí, podría ser.<KEY><W><C>
+=25 1
++msg:2:4:Bueeeno, yo me vuelvo<BR>a la tabernaaa...<KEY><W><C>
+=94 2
++msg:1:1:Ah, sí...<KEY>
++msg:1:1:¡Muchas gracias por venir<BR>hasta aquí a avisarme!<KEY><W><C>
+=145 7
++msg:1:1:Una mazmorra nueva...<KEY><W><C>
+=153 4

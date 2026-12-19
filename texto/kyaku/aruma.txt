@@ -1,0 +1,40 @@
+@kyaku/aruma.txt
+=1 18
++msg00:00:s00:Esto...
++msg00:00:sno:...
++msg01:00:s00:Esto...
++msg01:00:sno:...
++msg01:00:s11:Esto... Lo quiero.
++msg02:00:s01:¿Cuántos pix?
++msg02:00:s01:...Ya veo.
++msg03:00:s02:Muy poco...
++msg03:00:s07:No estoy de acuerdo.
++msg04:00:s02:Muy caro...
++msg03:00:s07:Oferta inaceptable.
++msg05:00:s05:Entendido.
++msg05:00:s05:Comprendido.
++msg06:00:s02:Imposible.
++msg06:00:s04:No lo entiendo.
++msg06:00:s03:Incomprensible.
++msg07:00:s02:Imposible.
++msg07:00:s04:No lo entiendo.
++msg07:00:s03:Incomprensible.
++msg08:00:s10:No lo necesito.
++msg08:00:s10:...Incorrecto.
++msg09:00:s01:¿No... hay?
++msg09:00:s05:Entendido.
++msg05:00:s05:Comprendido...
++msg10:00:s02:Imposible.
++msg10:00:s01:...Ya veo.
++msg11:00:s02:Imposible.
++msg11:00:s01:Continuar carece<BR>de sentido...
++msg11:00:s01:Negociación fallida...
++msg12:00:s11:Quiero<BR><S>.
++msg12:00:s00:Busco...<BR><S>.
++msg13:00:s05:Entendido.
++msg13:00:s05:Comprendido.
++msg15:00:sno:Necesito <D1><BR><S>.<C><DA> vendré<BR>a comprar. ¿Es posible?
++msg16:00:sno:Vengo por mi pedido<BR>de <S>.
++msg17:00:s01:Ya veo...
++msg18:00:s04:No estabas el día<BR>acordado...
++msg19:00:s02:Imposible... Dinero<BR>insuficiente.

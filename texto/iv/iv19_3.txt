@@ -1,0 +1,24 @@
+@iv/iv19_3.ivt
+=1 12
++msg:0:2:¿Tienes un momento?<KEY><W><C>
+=14 10
++msg:1:1:¿Qué pasa?<KEY><W><C>
+=2 1
++msg:0:2:Olvidé decirte que si<BR>pasas mucho tiempo en un<BR>piso de la mazmorra,<KEY>
+=28 1
++msg:0:2:aparece un enemigo que se<BR>encarga de expulsarte.<BR>Ten cuidado.<KEY><W><C>
+=30 3
++msg:1:1:¡¿Qué?!<KEY><W><C>
+=34 2
++msg:0:2:Por cierto, acaba<BR>de aparecer.<KEY>
++msg:0:2:Si ves un enemigo<BR>que parece una nube<BR>anaranjada,<KEY>
++msg:0:2:lo primero que debes<BR>hacer es huir.<KEY><W><C>
+=39 3
++msg:0:2:¡Es absolutamente<BR>invencible!<KEY><W><C>
+=43 16
++msg:1:1:¡Esas cosas se avisan<BR>anteeees!<KEY><W><C>
+=2 1
++msg:0:2:Descuida. En cuanto<BR>cambies de piso, tardará<BR>en volver a aparecer.<KEY><W><C>
+=62 3
++msg:1:1:Si es que llegamos<BR>al otro piso...<KEY><W><C>
+=66 6

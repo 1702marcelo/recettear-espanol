@@ -1,0 +1,12 @@
+@iv/iv1_6.ivt
+=1 11
++msg:0:2:Veo que ya terminaste<BR>de colocar todo.<KEY><W><C>
+=13 10
++msg:1:1:...¿Así está bien?<KEY><W><C>
+=24 4
++msg:0:2:Para empezar, diría<BR>que sí.<KEY>
++msg:0:2:Ahora te enseñaré cómo<BR>comprar y vender.<KEY>
++msg:0:2:Ponte detrás del<BR>mostrador, por favor.<KEY><W><C>
+=31 3
++msg:1:1:¡Sí!<KEY><W><C>
+=35 6

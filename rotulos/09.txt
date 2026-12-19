@@ -1,0 +1,69 @@
+@ ivent/congra
+p 186 142 140 18 fff6c1 3 3.4
+t 183 137 145 26 lema 11.5,sin=3.6,period=50 Cómo abrir tu tienda
+x 0 169 512 343
+t 58 169 396 35 gracias 25,hor ¡Gracias por jugar!
+t 30 206 452 25 creador 13,hor Una presentación de
+t 31 227 450 22 creador 15,hor EasyGameStation y Carpe Fulgur LLC
+t 57 253 205 21 creador 13,l EasyGameStation
+t 57 276 208 22 rol 14,l,font Dirección, guion y gráficos
+t 57 295 205 21 nombreC 13,l Muracha
+t 57 318 205 20 rol 14,l,font Programación principal
+t 57 337 205 21 nombreC 13,l Thor
+t 57 360 205 22 rol 14,l,font Diseño de personajes, 2D y 3D
+t 57 380 205 21 nombreC 13,l Jun Saiku
+t 57 403 205 21 rol 14,l,font Asistencia de guion
+t 57 423 205 21 nombreC 13,l Kohri Amakuchi
+t 57 446 205 21 rol 14,l,font Música
+t 57 466 205 21 nombreC 13,l Equipo m_box
+t 273 253 213 21 creador 13,l Carpe Fulgur · Versión inglesa
+t 273 276 213 22 rol 14,l,font Dirección y edición
+t 273 295 213 21 nombreC 13,l Andrew Dice
+t 273 318 213 20 rol 14,l,font Traducción al inglés
+t 273 337 213 21 nombreC 13,l Robin Light-Williams
+t 273 360 213 22 rol 14,l,font Diseño de interfaz
+t 273 380 213 21 nombreC 13,l Nicholas Carson
+@ ivent/game_staff
+x 0 0 480 1024
+t 10 80 460 39 credits 22 Equipo de EasyGameStation
+t 10 150 460 29 puesto 23,font Programación principal
+t 10 183 460 29 persona 23,font Thor
+t 10 246 460 30 puesto 23,font Dirección, guion, niveles y gráficos
+t 10 280 460 30 persona 23,font Muracha
+t 10 345 460 34 puesto 23,font Diseño de personajes
+t 10 379 460 32 persona 23,font Jun Saiku
+t 10 444 460 31 puesto 23,font Asistencia de guion
+t 10 478 460 31 persona 23,font Kohri Amakuchi
+t 10 573 460 38 credits 22 Carpe Fulgur · Versión inglesa
+t 10 643 460 30 puesto 23,font Dirección y edición
+t 10 678 460 30 persona 23,font Andrew Dice
+t 10 742 460 32 puesto 23,font Traducción al inglés
+t 10 775 460 32 persona 23,font Robin Light-Williams
+t 10 841 460 32 puesto 23,font Diseño de interfaz
+t 10 874 460 32 persona 23,font Nicholas Carson
+@ ivent/voice_staff
+x 0 0 480 74
+t 0 14 480 43 credits 23 Reparto de voces
+x 0 930 480 94
+t 0 937 480 45 puesto 24,font Chica de la ciudad · Aonoi
+@ ivent/music_staff
+x 0 0 480 150
+t 0 27 480 40 credits 23 Música
+t 0 93 480 46 puesto 25,font Equipo m_box
+@ ivent/song_staff
+x 0 0 480 85
+t 0 41 480 47 credits 23 Tema principal
+x 0 150 480 210
+t 0 171 480 49 puesto 25,font Música de Sarumotto
+t 0 217 480 47 puesto 25,font Letra de Araibear
+t 0 265 480 47 puesto 25,font Interpretado por Sora Yuizuki
+@ ivent/staff
+x 0 0 640 128
+t 3 19 634 39 credits 21 RECETTEAR
+t 3 62 634 39 credits 20 Créditos
+@ ivent/thankyou
+x 0 0 480 64
+t 3 2 474 55 credits 22 ¡Gracias por jugar!
+@ ivent/egs_pre
+x 0 0 640 64
+t 3 3 634 53 credits 22 EasyGameStation presenta

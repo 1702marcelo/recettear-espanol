@@ -1,0 +1,88 @@
+RECETTEAR EN ESPAÑOL
+Versión 1.0.0 para Windows
+Traducido por Tacamine
+
+Traducción no oficial del japonés al español latino. Se aplica sobre la edición
+inglesa 1.108 de Recettear en Steam. Las voces y la canción se oyen en japonés.
+
+Proyecto y descargas
+https://github.com/1702marcelo/recettear-espanol
+
+CÓMO INSTALAR
+
+1. En Steam, deja el idioma del juego en inglés. El parche usa esa edición
+   como base técnica. No necesitas descargar la versión japonesa.
+2. Cierra Recettear y su configurador. Extrae todo el ZIP en una carpeta
+   donde puedas escribir, separada de la carpeta del juego.
+3. Abre Instalar.cmd. Si el instalador no encuentra el juego, escribe
+   la ruta de la carpeta que contiene recettear.exe y pulsa Intro.
+4. Comprueba la carpeta indicada. Escribe S y pulsa Intro para continuar.
+   Con N puedes cancelar. Espera a que termine la preparación del video y
+   aparezca el aviso de instalación completa.
+5. Cada vez que quieras jugar, con Steam abierto, abre Jugar.cmd desde la
+   carpeta del parche. Deja el juego en inglés en las propiedades de Steam.
+   Si lo iniciaste desde la biblioteca, abre Jugar.cmd en la pantalla de
+   título. De lo contrario, parte de los menús aparecerá en inglés.
+
+Necesitas Windows de 64 bits, .NET Framework 4.8, el compilador de C# de
+ese entorno y Media Foundation con soporte para WMV. En Windows N puede
+hacer falta el paquete de características multimedia. Conviene dejar unos
+500 MB libres en la unidad del juego para los archivos de trabajo.
+
+Los comandos compilan localmente el código de esta carpeta en Compilado.
+El parche no descarga archivos ni solicita contraseñas. El instalador guarda
+los 13 originales en Recettear-ES.respaldo dentro de la carpeta del juego.
+Conserva tanto ese respaldo como la carpeta desde donde abres Jugar.cmd.
+
+Jugar.cmd inicia Recettear a través de Steam o reconoce la sesión abierta.
+Verifica la versión y la ubicación del juego, traduce textos de los menús
+en la memoria de esa sesión y se cierra. El archivo recettear.exe queda
+intacto. Al cerrar el juego se descartan los cambios de la sesión.
+
+CÓMO VERIFICAR Y VOLVER AL INGLÉS
+
+Verificar.cmd comprueba la integridad de los datos de traducción y el
+estado de tu copia. Si ya instalaste el parche, también comprueba los
+archivos traducidos y el respaldo.
+
+Para desinstalarlo, cierra Recettear y el configurador. Ejecuta Restaurar.cmd.
+Comprueba la ruta, escribe S y pulsa Intro. Espera la confirmación de que
+los archivos originales se restauraron. Las partidas y los ajustes personales
+se mantienen. Restaura el original antes de cambiar de idioma o de aplicar
+otra versión del parche.
+
+Si la instalación se interrumpe, conserva el respaldo, cierra el juego
+y prueba Verificar.cmd. Si te informa de una instalación parcial, ejecuta
+Restaurar.cmd y después Instalar.cmd. Si algún archivo se modificó por otra
+vía, revisa el aviso y conserva una copia de tus cambios antes de continuar.
+
+CONTROLES Y LECTURA
+
+De forma predeterminada, las flechas mueven al personaje o el cursor.
+Z acepta y ataca. X cancela o usa una habilidad. C muestra detalles o
+cambia de habilidad. Esc abre la pausa durante el juego.
+
+Puedes abrir manual\manual.htm desde la carpeta de Recettear. Para leer
+las escenas, las instrucciones y las fichas de objetos en el navegador,
+ejecuta Lectura.cmd una vez instalado el parche. En la carpeta Lectura,
+junto a los comandos, encontrarás cuatro documentos.
+
+  Manual.html    Manual ilustrado con instrucciones de teclado.
+  Tienda.html    Clases, regateo, controles, habilidades y boletines.
+  Catalogo.html  Objetos, textos ampliados, precios y recetas enlazadas.
+  Escenas.html   Historias por personajes, con diálogos y desenlaces.
+
+Recorre los encabezados de nivel 2 y 3 con un lector de pantalla. También
+puedes buscar por palabras con Ctrl + F en el navegador. Estos documentos
+son de consulta y funcionan fuera del juego. No describen la partida en vivo.
+
+ACERCA DEL PROYECTO
+
+Recettear es obra de EasyGameStation. La edición inglesa es de Carpe Fulgur.
+Este parche independiente se elaboró con inteligencia artificial. Incluye
+solo la traducción, las instrucciones de composición y el código necesario
+para aplicarla sobre una copia compatible. No se incluye el juego.
+
+Para avisar de un error, indica la escena o menú, quién habla y los pasos
+para reproducirlo en la sección Issues del repositorio. Evita adjuntar tus
+partidas, datos personales, códigos de acceso o archivos completos del juego.

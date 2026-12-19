@@ -1,0 +1,29 @@
+@iv/iv10_1.ivt
+=1 16
++msg:4:0:¡Oh, jo, jo, jo! ¡Para<BR>conocer al enemigo,<BR>nada como infiltrarse!<KEY>
++msg:4:0:Con mi dominio del<BR>espionaje, esto es<BR>cosa de...<KEY><W><C>
+=20 24
++msg:1:1:...Disculpe.<KEY><W><C>
+=45 3
++msg:4:0:Mmm...<KEY>
++msg:4:0:La decoración es<BR>de lo más pobre. ¡Nada<BR>del otro mundo!<KEY>
+=9 1
++msg:4:0:...¿Será que tiene<BR>mercancía especial?<KEY>
++msg:4:0:¿Tendrá algún artículo<BR>extraordinario que atraiga<BR>a la gente?<KEY>
+=9 1
++msg:4:0:¿Uno de esos animales<BR>blancos y negros que<BR>prohíben los tratados...?<KEY>
++msg:4:0:¿O alguno de esos libros<BR>que padre dice que aún<BR>no puedo leer?<KEY><W><C>
+=59 2
++msg:1:1:...Disculpe.<KEY><W><C>
+=62 15
++msg:4:0:¡Ay, por favor! ¡Qué<BR>fastidio!<KEY>
++msg:4:0:¿No ve que estoy en plena<BR>reflexión?<KEY><W><C>
+=79 15
++msg:1:1:...Este... ¿Podría<BR>al menos salir de la caja<BR>de cartón?<KEY><W><C>
+=96 22
++msg:4:0:¡¿Eh?!<KEY><W><C>
+=3 1
++msg:1:1:...<KEY><W><C>
+=14 1
++msg:4:0:...<KEY><W><C>
+=123 6

@@ -1,0 +1,19 @@
+@iv/iv14_13.ivt
+=1 20
++msg:1:1:Ya cantan los cuervos,<BR>me voy a casita...<KEY>
++msg:1:1:Ya está atardeciendo.<KEY><W><C>
+=23 1
++msg:0:2:Siempre se te ve tan<BR>contenta.<KEY><W><C>
+=25 2
++msg:1:1:...<KEY>
++msg:1:1:Hace poquito todavía<BR>odiaba los atardeceres,<BR>¿sabes?<KEY>
++msg:1:1:Porque tenía que volver<BR>a una casa donde no<BR>había nadie.<KEY><W><C>
+=30 2
++msg:0:2:...<KEY><W><C>
+=33 3
++msg:1:1:Pero...<KEY><W><C>
+=37 2
++msg:1:1:ahora que estás tú,<BR>Tear, ya no me importa<BR>ni un poquito.<KEY><W><C>
+=40 2
++msg:0:2:...<KEY><W><C>
+=44 6

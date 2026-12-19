@@ -1,0 +1,14 @@
+@iv/iv8_4.ivt
+=1 30
++msg:1:1:¡Ah, Nagi! ¡Hola!<KEY><W><C>
+=32 26
++msg:4:8:Ay, hola.<KEY>
++msg:4:8:Justo ahora iba de camino<BR>a su tienda.<KEY>
++msg:4:8:Creo que ya me falta<BR>poquito para llegar...<KEY><W><C>
+=61 15
++msg:1:1:...¿Poquito?<KEY><W><C>
+=77 2
++msg:0:2:...La esperaremos. Con<BR>mucha paciencia.<KEY><W><C>
+=80 2
++msg:4:8:Sí, espérenme, ¿eh?<KEY><W><C>
+=83 11

@@ -1,0 +1,73 @@
+@iv/iv13_4.ivt
+=1 11
++msg:4:5:...<KEY><W><C>
+=13 27
++msg:1:1:Je, je, je.<KEY>
++msg:1:1:¡Puse todo mi talento<BR>en este camuflaje<BR>y quedó perfecto!<KEY>
++msg:1:1:¡Era lo que debimos hacer<BR>desde el principio!<KEY><W><C>
+=44 1
++msg:0:2:¿Te das cuenta de que<BR>ahora las sospechosas<BR>somos nosotras?<KEY><W><C>
++msg:1:1:¡No te preocupes por<BR>los detalles!<KEY><W><C>
++msg:0:2:...<KEY><W><C>
+=51 1
++msg:1:1:¡Ah, Tear! ¡Escóndete<BR>bien!<KEY><W><C>
+=53 18
++msg:0:2:¿Cómo acabé metida<BR>en esto...?<KEY><W><C>
+=72 19
++msg:0:2:¡¿Ese es...?!<KEY><W><C>
+=92 18
++msg:5:7:¡¿Eh?!<KEY>
++msg:5:7:¡Pero si es Caillou!<BR>¿Viniste de visita?<KEY><W><C>
+=112 9
++msg:4:5:¡Ah! ¡¿E-Elan?!<KEY><W><C>
+=122 3
++msg:5:7:No te quedes ahí parado,<BR>hombre. ¿Por qué no<BR>entras?<KEY>
++msg:5:7:Todos tienen muchas ganas<BR>de verte, ¿sabes?<KEY><W><C>
+=127 2
++msg:4:5:...<KEY><W><C>
+=37 1
++msg:5:7:No has asomado la cara<BR>ni una sola vez desde<BR>aquel día.<KEY>
++msg:5:7:¿A qué viene tanta<BR>distancia entre nosotros?<KEY><W><C>
+=134 3
++msg:4:5:N-no puedo. Yo ya no<BR>puedo entrar aquí...<KEY><W><C>
+=138 2
++msg:5:7:¿Eh? ¿Te lo prohibieron<BR>tus nuevos padres?<KEY><W><C>
+=127 2
++msg:4:5:No... No es eso, pero...<KEY><W><C>
+=122 2
++msg:5:7:Entonces, ¿qué te detiene?<KEY>
++msg:5:7:Aunque ahora vivas en otro<BR>sitio, todos siguen<BR>siendo tus amigos.<KEY>
++msg:5:7:Y si tú eres feliz ahora,<BR>ellos también lo serán.<KEY><W><C>
+=149 2
++msg:4:5:...Elan.<KEY><W><C>
+=37 1
++msg:5:7:Anda, ¿quieres que entre<BR>contigo si te da un poco<BR>de miedo?<KEY><W><C>
+=154 2
++msg:4:5:¡N-no hace falta!<BR>Yo puedo solo...<KEY><W><C>
+=157 2
++msg:5:7:¿Ah, sí? En ese caso...<BR>¡A jugar!<KEY><W><C>
+=149 2
++msg:4:5:...<KEY><W><C>
+=163 2
++msg:5:7:¿Eh? ¿Qué pasa?<KEY><W><C>
+=166 2
++msg:4:5:G... Gra...<KEY>
+=155 1
++msg:4:5:¡No, nada!<KEY><W><C>
+=171 7
++msg:4:16:¡Ah, Caillou! ¡Cuánto<BR>tiempo!<KEY><W><C>
++msg:4:17:¿Cómo has estado?<BR>¡Ven a jugar!<KEY><W><C>
++msg:4:5:Ah... Sí.<KEY><W><C>
+=181 14
++msg:5:7:Bueno, bueno...<KEY>
++msg:5:7:Parece que hoy no van<BR>a necesitarme.<KEY><W><C>
+=197 9
++msg:1:1:Así que Caillou antes<BR>vivía en el orfanato.<KEY><W><C>
+=22 1
++msg:0:2:Eso parece.<KEY><W><C>
++msg:1:1:...<KEY><W><C>
+=210 2
++msg:1:1:...¿Nos vamos a casa?<KEY><W><C>
+=213 2
++msg:0:2:Sí, será lo mejor...<KEY><W><C>
+=216 11

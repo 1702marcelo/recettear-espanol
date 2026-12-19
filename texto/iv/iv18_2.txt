@@ -1,0 +1,21 @@
+@iv/iv18_2.ivt
+=1 14
++msg:4:10:...Asignar variables.<BR>Ajustar dificultad.<BR>Colocar piedras mágicas.<KEY>
++msg:4:10:Verificar flujo de<BR>energía. Ajustar margen<BR>de error y ruido... Listo.<KEY>
++msg:4:10:Iniciar transferencia...<BR>3, 2, 1... Fin.<KEY>
+=18 1
++msg:4:10:Ajuste de pisos...<BR>completado.<KEY><W><C>
+=20 32
++msg:1:1:¡Hola, Arma!<KEY>
+=53 1
++msg:1:1:¿Qué haces aquí?<KEY><W><C>
+=14 1
++msg:4:10:Nada... en especial.<KEY><W><C>
+=57 2
++msg:1:1:Ah, claro... ¡Desde<BR>aquí el atardecer se<BR>ve precioso!<KEY>
++msg:1:1:Yo también me quedo<BR>aquí embobada y Tear me<BR>regaña a cada rato.<KEY><W><C>
+=14 1
++msg:4:10:¿El atardecer es...<BR>precioso?<KEY><W><C>
+=63 2
++msg:1:1:¡Sí! Me encanta ver cómo<BR>se pone el sol...<KEY><W><C>
+=66 8

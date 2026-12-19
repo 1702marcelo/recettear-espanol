@@ -1,0 +1,74 @@
+@iv/iv7_7.ivt
+=1 29
++msg:4:9:Ya están aquí...<KEY><W><C>
+=3 1
++msg:1:1:Griff... ¿Qué es eso?<KEY><W><C>
+=29 1
++msg:4:9:Es el monstruo que<BR>sellaron aquí.<KEY>
+=35 1
++msg:4:9:...Aunque tal vez<BR>debería llamarlo un dios<BR>demoníaco.<KEY><W><C>
+=3 1
++msg:0:2:¡¿Un dios demoníaco?!<KEY><W><C>
+=40 2
++msg:4:9:Lleva siglos dormido,<BR>pero está a punto<BR>de despertar...<KEY><W><C>
+=43 2
++msg:0:2:S-si algo así volviera<BR>a la vida...<KEY><W><C>
+=46 2
++msg:4:9:Mi pueblo necesita poder.<KEY>
++msg:4:9:De tanto escondernos<BR>de los humanos, muchos<BR>perdieron el valor.<KEY>
++msg:4:9:¡Nos hace falta un poder<BR>que nos dé ánimos y a<BR>ellos les dé miedo!<KEY><W><C>
+=53 3
++msg:1:1:...No puede ser.<KEY><W><C>
+=29 1
++msg:4:9:¿Lo entiendes ya?<KEY>
++msg:4:9:Para los humanos,<BR>somos algo que temer,<BR>un enemigo que abatir.<KEY>
++msg:4:9:Al fin y al cabo, demonios<BR>y humanos solo podemos...<KEY><W><C>
+=65 2
++msg:1:1:¡N-no es cierto!<KEY><W><C>
+=68 2
++msg:4:9:¡¿Qué?!<KEY><W><C>
+=71 2
++msg:1:1:Griff... ¡¿Es que piensa<BR>convertirse en el Rey<BR>Demonio?!<KEY><W><C>
+=75 2
++msg:4:9:...<KEY>
++msg:4:9:...Sí, esa es mi<BR>intención. ¿Por qué?<KEY><W><C>
+=3 1
++msg:1:1:Eso de ser el Rey Demonio,<BR>a estas alturas...<KEY>
++msg:1:1:¡¿Lo está diciendo<BR>en serio?!<KEY><W><C>
+=82 22
++msg:4:9:...¡¿Eh?!<KEY>
++msg:4:9:¿Qué tiene de malo ser<BR>el Rey Demonio?<KEY><W><C>
+=107 2
++msg:1:1:Admito que es un sueño<BR>a lo grande y eso me<BR>parece maravilloso.<KEY>
+=72 1
++msg:1:1:Pero...<KEY>
++msg:1:1:¡Póngase a pensar un poco<BR>más en serio en su futuro!<KEY>
++msg:1:1:¡¡Hasta a mí me da<BR>vergüenza oírlo!!<KEY><W><C>
+=119 17
++msg:4:9:No esperaba que me lo<BR>dijeras tan a la cara...<KEY><W><C>
+=137 2
++msg:1:1:¡Ah!<KEY>
+=140 2
++msg:1:1:Perdón, se me escapó...<KEY><W><C>
+=143 4
++msg:4:9:...En fin.<KEY>
++msg:4:9:Pronto tendré un poder<BR>digno del Rey Demonio...<KEY>
++msg:4:9:Aún no ha despertado<BR>del todo, ¡pero me basta<BR>con su brazo!<KEY>
+=47 1
++msg:4:9:¡Allá voy!<KEY><W><C>
+=152 2
++msg:1:1:Griff... ¿Se acuerda de lo<BR>que me dijo en la tienda?<KEY>
++msg:1:1:"Si la próxima vez que nos<BR>veamos aún me consideras<BR>un cliente..."<KEY><W><C>
+=156 2
++msg:4:9:...<KEY><W><C>
+=3 1
++msg:1:1:...Pues sigo pensando<BR>exactamente lo mismo<BR>que entonces.<KEY>
+=161 1
++msg:1:1:¡Cuando acabe la pelea,<BR>venga de compras<BR>a la tienda!<KEY><W><C>
+=163 3
++msg:4:9:...Ya veo.<KEY>
+=47 1
++msg:4:9:¡En ese caso, intenta<BR>detenerme!<KEY><W><C>
+=169 3
++msg:0:2:¡Ahí viene!<KEY><W><C>
+=173 11

@@ -1,0 +1,28 @@
+@iv/iv14_2.ivt
+=1 22
++msg:1:1:Mmm...<KEY><C><W>
+=24 1
++msg:0:2:¿Qué sucede?<KEY><C><W>
+=4 1
++msg:1:1:¿Será rico el alcohol?<KEY><C><W>
+=24 1
++msg:0:2:Yo lo probé una sola vez,<BR>hace tiempo.<KEY><C><W>
+=30 2
++msg:1:1:Ohhh, Tear, qué adulta<BR>eres.<KEY><C><W>
+=33 2
++msg:0:2:Pero olía tanto<BR>a barril...<KEY><C><W>
+=36 2
++msg:1:1:¿A barril?<KEY><C><W>
+=24 1
++msg:0:2:Sí. Será por los años<BR>que pasa en el barril,<BR>pero olía tanto a madera<KEY>
++msg:0:2:que sentí como si<BR>estuviera masticando<BR>un tronco...<KEY><C><W>
+=4 1
++msg:1:1:...No suena muy rico.<KEY><C><W>
+=45 2
++msg:0:2:Francamente, me cuesta<BR>entender por qué le gusta<BR>tanto a la gente.<KEY>
++msg:0:2:Eso sí, como mercancía<BR>es excelente. Siempre<BR>se vende.<KEY><C><W>
+=50 2
++msg:1:1:Así que huele a barril...<KEY><C><W>
+=33 2
++msg:0:2:A barril, en efecto...<KEY><C><W>
+=56 6
