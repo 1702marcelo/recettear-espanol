@@ -12,7 +12,7 @@
 +msg:2:6:...¿Mi hermana?<KEY>
 +msg:2:6:...<KEY><W><C>
 =46 21
-+msg:2:6:¡Ah, es verdad! ¡¡Tengo<BR>que buscar a mi hermana!!<KEY><W><C>
++msg:2:6:¡Ah, es verdad!<BR>¡¡Tengo que buscar<BR>a mi hermana!!<KEY><W><C>
 =68 17
 +msg:0:2:...Parece que de veras<BR>se le había olvidado.<KEY><W><C>
 =86 1

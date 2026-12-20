@@ -29,8 +29,8 @@
 =28 1
 +msg:0:2:Ya tenemos el permiso<BR>para abrir, pero antes<BR>de empezar<KEY>
 +msg:0:2:lo cortés es ir<BR>a presentarnos.<KEY>
-+msg:0:2:En el Gremio de Mercaderes<BR>también venden al<BR>por mayor.<KEY>
-+msg:0:2:Aprovechemos la visita<BR>para abastecer la tienda.<KEY><C><W>
++msg:0:2:En el Gremio<BR>de Mercaderes también<BR>venden al por mayor.<KEY>
++msg:0:2:Aprovechemos la visita<BR>para abastecer<BR>la tienda.<KEY><C><W>
 =99 3
 +msg:1:1:¡Sí, entendido! ¡Vamos<BR>de una vez!<KEY><C><W>
 =103 4

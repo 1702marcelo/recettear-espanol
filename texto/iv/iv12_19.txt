@@ -4,7 +4,7 @@
 =30 2
 +msg:1:1:Qué alivio... Vuelves<BR>a ser tú.<KEY><W><C>
 =33 1
-+msg:4:10:La sobrecarga del combate<BR>interrumpió la conexión<BR>por un momento.<KEY><W><C>
++msg:4:10:La carga del combate<BR>cortó la conexión<BR>unos instantes.<KEY><W><C>
 =36 2
 +msg:1:1:¡Esa es la Arma<BR>que conozco!<KEY><W><C>
 =33 1
@@ -13,8 +13,8 @@
 +msg:0:2:¡Espere! Pero entonces...<KEY><W><C>
 =33 1
 +msg:4:10:Tranquila. Solo quedará<BR>bloqueado el control<BR>externo.<KEY>
-+msg:4:10:La generación de mazmorras<BR>seguirá funcionando...<KEY>
-+msg:4:10:La ciudad y el sustento<BR>de los aventureros no se<BR>verán afectados.<KEY><W><C>
++msg:4:10:La generación<BR>de mazmorras<BR>seguirá funcionando...<KEY>
++msg:4:10:La ciudad y el sustento<BR>de los aventureros no<BR>se verán afectados.<KEY><W><C>
 =28 1
 +msg:0:2:¡No me refiero a eso!<KEY>
 =52 1
@@ -38,8 +38,8 @@
 =76 2
 +msg:1:1:Eso quiere decir...<KEY><W><C>
 =33 1
-+msg:4:10:Perderé casi todo mi poder<BR>sobre las mazmorras,<BR>pero...<KEY>
-+msg:4:10:quiero estar con ustedes.<KEY>
++msg:4:10:Perderé casi todo<BR>mi poder sobre<BR>las mazmorras, pero...<KEY>
++msg:4:10:quiero estar<BR>con ustedes.<KEY>
 +msg:4:10:Ir de compras...<BR>es divertido.<KEY><W><C>
 =28 1
 +msg:1:1:Arma...<KEY><W><C>

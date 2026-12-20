@@ -11,13 +11,13 @@
 +msg:2:4:Si vas por ahí diciendo<BR>esas cosas,<KEY>
 +msg:2:4:¡no te cuento la última<BR>novedad en licores<BR>deliciosos!<KEY><W><C>
 =45 2
-+msg:0:2:¡No tengo el menor interés<BR>en esa información!<KEY><W><C>
++msg:0:2:¡No tengo<BR>el menor interés<BR>en esa información!<KEY><W><C>
 =48 2
 +msg:2:4:Últimamente hay uno<BR>que llaman "ponshu"...<KEY><W><C>
 =51 3
 +msg:0:2:¿No dijo que no me lo<BR>contaría?<KEY><W><C>
 =23 1
-+msg:2:4:La verdad es que el ponshu<BR>se hace con arroz y...<KEY><W><C>
++msg:2:4:La verdad<BR>es que el ponshu<BR>se hace con arroz y...<KEY><W><C>
 =57 3
 +msg:0:2:¡Le estoy diciendo<BR>que no me interesa esa<BR>información!<KEY><W><C>
 =61 15

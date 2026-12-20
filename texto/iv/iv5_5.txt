@@ -9,14 +9,14 @@
 +msg:3:1:¡Nada de eso! ¡Aunque<BR>no lo parezca, estoy<BR>ocupadísima!<KEY><W><C>
 =55 2
 +msg:2:5:Ajá. Bueno, a lo<BR>que iba...<KEY>
-+msg:2:5:¿Sabías que restringieron<BR>el comercio de objetos<BR>de hechicería?<KEY><W><C>
++msg:2:5:¿Sabías que ahora es<BR>más difícil comerciar con<BR>objetos de magia negra?<KEY><W><C>
 =60 16
 +msg:3:1:...¿Eh?<KEY><W><C>
 =77 2
 +msg:2:5:...<KEY><W><C>
 =80 14
 +msg:1:2:Algo he oído.<KEY>
-+msg:1:2:Por eso la iglesia se<BR>deshizo de muchos que ya<BR>no podía vender.<KEY><W><C>
++msg:1:2:Por eso la iglesia<BR>se deshizo de muchos<BR>que ya no podía vender.<KEY><W><C>
 =97 2
 +msg:2:5:Como era de esperar<BR>de la dueña, está muy<BR>bien informada.<KEY><W><C>
 =100 2
@@ -33,7 +33,7 @@
 =119 10
 +msg:1:2:¿Su tarjeta...?<KEY><W><C>
 =9 1
-+msg:3:1:¡Ya sé! Vamos a recoger<BR>esos objetos y devolverlos<BR>a la iglesia.<KEY><W><C>
++msg:3:1:¡Ya sé! Vamos a recoger<BR>esos objetos y<BR>devolverlos a la iglesia.<KEY><W><C>
 =55 2
 +msg:2:5:...<KEY><W><C>
 =135 6
@@ -42,12 +42,12 @@
 +msg:3:1:¿Eh?<KEY><W><C>
 =145 2
 +msg:2:5:¡Es la ocasión perfecta<BR>para volver a ponerlos<BR>en circulación!<KEY>
-+msg:2:5:Así me será más fácil<BR>comprarlos, para empezar,<KEY>
-+msg:2:5:¡y ni la iglesia puede<BR>intervenir en el comercio<BR>general!<KEY><W><C>
++msg:2:5:Así me será<BR>más fácil comprarlos,<BR>para empezar,<KEY>
++msg:2:5:¡y ni la iglesia<BR>puede intervenir<BR>en el comercio general!<KEY><W><C>
 =3 1
 +msg:1:2:Entiendo...<KEY>
 +msg:1:2:El Gremio de Mercaderes<BR>y la iglesia tienen<BR>competencias distintas.<KEY>
-+msg:1:2:Ninguno puede inmiscuirse<BR>en los asuntos del otro...<KEY><W><C>
++msg:1:2:Ninguno puede<BR>inmiscuirse en los<BR>asuntos del otro...<KEY><W><C>
 =80 1
 +msg:3:1:¿A eso le dicen...<BR>burocracia?<KEY><W><C>
 =112 2
@@ -63,7 +63,7 @@
 =3 1
 +msg:3:1:¡Bueno, cuento contigo!<BR>¡Espero mucho de ti!<KEY><W><C>
 =49 1
-+msg:2:5:Si vamos juntos, al menos<BR>asegúrate de identificar<BR>bien las cosas.<KEY><W><C>
++msg:2:5:Si vienes, al menos<BR>identifica bien<BR>los objetos.<KEY><W><C>
 =180 2
 +msg:3:1:¡Sí, déjamelo a mí!<KEY><W><C>
 =183 8

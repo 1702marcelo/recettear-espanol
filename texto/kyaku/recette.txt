@@ -19,7 +19,7 @@
 +msg01:04:s09:¿Le gusta algo así?
 +msg01:04:s12:¡Tachááán! ¿Es esto<BR>o no es esto?
 +msg01:01:s09:Mmm, a ver... ¿Qué<BR>tal algo así?
-+msg01:04:s12:¡Para eso, nada como esto!
++msg01:04:s12:¡Para eso, nada<BR>como esto!
 +msg01:04:s09:¿Qué le parece algo<BR>de este tipo?
 +msg01:04:s09:Ah, ¿era esto?
 +msg02:03:s11:Perdón, justo ahora<BR>no tengo...

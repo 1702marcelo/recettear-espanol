@@ -1,19 +1,19 @@
 @iv/iv15_4.ivt
 =1 26
-+msg:1:1:...Por mucho que venga, no<BR>me acostumbro al ambiente<BR>de la taberna.<KEY><W><C>
++msg:1:1:...Por mucho que venga,<BR>no me acostumbro al<BR>ambiente de la taberna.<KEY><W><C>
 =29 4
 +msg:2:0:¡Eh! ¡Pero si es la<BR>pequeña Recette!<KEY><W><C>
 =34 30
 +msg:1:1:¡Ah, el señor del Gremio<BR>de Mercaderes!<KEY><W><C>
 =65 2
-+msg:2:11:¿Tú también viniste a<BR>echarte un trago, Recette?<KEY><W><C>
++msg:2:11:¿Tú también viniste<BR>a echarte un trago,<BR>Recette?<KEY><W><C>
 =4 1
-+msg:1:1:No, solo pasaba por aquí.<KEY>
-+msg:1:1:Usted sí que vino a beber,<BR>¿verdad?<KEY><W><C>
++msg:1:1:No, solo pasaba<BR>por aquí.<KEY>
++msg:1:1:Usted sí que vino<BR>a beber, ¿verdad?<KEY><W><C>
 =71 2
 +msg:2:11:¡Ya lo creo!<KEY><W><C>
 =4 1
-+msg:1:1:Si no se modera, se va<BR>a enojar su esposa, ¿sabe?<KEY><W><C>
++msg:1:1:Si no se modera,<BR>se va a enojar<BR>su esposa, ¿sabe?<KEY><W><C>
 =76 2
 +msg:2:11:¡Bah! ¡Si le tuviera<BR>miedo a mi mujer, no<BR>podría beber en paz!<KEY><W><C>
 =79 15

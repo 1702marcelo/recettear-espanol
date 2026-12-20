@@ -4,7 +4,7 @@
 =29 1
 +msg:1:0:¡¿Una ladrona?!<KEY><W><C>
 =31 2
-+msg:2:4:Ese tesoro me lo quedo yo.<KEY><W><C>
++msg:2:4:Ese tesoro<BR>me lo quedo yo.<KEY><W><C>
 =29 1
 +msg:1:0:¡No lo permitiré!<KEY><W><C>
 =37 2

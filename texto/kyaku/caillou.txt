@@ -3,7 +3,7 @@
 +msg00:00:s01:Quiero que me compres<BR>esto.
 +msg00:00:s01:Cómprame esto, anda.
 +msg00:00:s02:Ya no necesito esto.
-+msg00:00:s01:Me lo vas a comprar, ¿no?
++msg00:00:s01:Me lo vas<BR>a comprar, ¿no?
 +msg00:00:s02:Anda, te vendo esto.
 +msg00:01:s02:Vine a hacerte el favor<BR>de venderte algo.
 +msg00:00:s02:Ya no lo necesito, así<BR>que te lo vendo.
@@ -15,7 +15,7 @@
 +msg01:01:s03:Te veo muy desocupada.<BR>Te compraré esto.
 +msg01:03:s03:¿Aquí lo vendían? Tanto<BR>caminar para nada...
 +msg01:02:s03:¡Oye! ¡¿Eso de ahí está<BR>a la venta?!
-+msg01:00:s03:Busco material para un<BR>experimento. Tal vez esto<BR>sirva de sustituto...
++msg01:00:s03:Busco algo para un<BR>experimento. Tal vez<BR>esto sirva en su lugar...
 +msg02:01:s09:Para ser tú, me<BR>recomendaste algo bueno.
 +msg02:01:s09:Para ser tú, no elegiste<BR>nada mal.
 +msg02:01:s08:Supongo que sirve...<BR>Me conformaré con eso.
@@ -30,7 +30,7 @@
 +msg03:02:s06:¿Tan poco vale?
 +msg03:02:s13:A ver, eso ya es<BR>demasiado poco.
 +msg04:02:s10:Bájalo un poco, anda.
-+msg04:02:s15:¡Es carísimo! ¡Bájalo más!
++msg04:02:s15:¡Es carísimo!<BR>¡Bájalo más!
 +msg04:03:s15:¡Que sigue siendo caro!
 +msg04:03:s15:Qué caro.
 +msg04:02:s17:¿Cómo? Ni de broma<BR>vale tanto.
@@ -42,15 +42,15 @@
 +msg05:00:s26:Bueno, así está bien.
 +msg05:00:s18:Más o menos lo que<BR>esperaba.
 +msg05:01:s18:Eso será lo que vale.
-+msg05:01:s18:Bueno, está bien. Es mejor<BR>precio del que esperaba.
++msg05:01:s18:Bueno, está bien.<BR>Es mejor precio<BR>del que esperaba.
 +msg05:00:s18:Bueno, así está bien.
-+msg06:02:s17:¡¿Qué?! ¡¿Cómo voy a pagar<BR>semejante precio?!
++msg06:02:s17:¡¿Qué?! ¡¿Cómo voy a<BR>pagar semejante precio?!
 +msg06:02:s21:Te estás burlando de mí,<BR>¿verdad?
 +msg06:02:s14:¡¿Tanto?! ¿En qué<BR>estabas pensando?
 +msg06:02:s14:¡E-ese precio es<BR>una estupidez!
 +msg06:02:s20:Contigo no se puede<BR>hablar.
-+msg06:02:s22:Tonta, ¿quién va a comprar<BR>eso a ese precio?
-+msg06:02:s19:Por supuesto que no puedo.
++msg06:02:s22:Tonta, ¿quién<BR>va a comprar<BR>eso a ese precio?
++msg06:02:s19:Por supuesto<BR>que no puedo.
 +msg07:00:s10:Fui un tonto por<BR>pedírtelo a ti.
 +msg07:02:s20:Ya me voy.
 +msg07:03:s20:...Me cansé de tratar<BR>contigo.
@@ -65,7 +65,7 @@
 +msg09:00:s10:Entonces ya me voy.
 +msg09:00:s11:Más te vale tenerlo<BR>la próxima vez.
 +msg10:00:s11:Buscaré una tienda<BR>más barata.
-+msg10:02:s22:¡Como si fuera a comprar<BR>en esta tienda! ¡Tonta,<BR>tonta!
++msg10:02:s22:¡Como si fuera a<BR>comprar en esta tienda!<BR>¡Tonta, tonta!
 +msg11:02:s11:A ese precio no me dan<BR>ganas de vender.
 +msg11:02:s11:¿Qué es eso? Ya, déjalo.
 +msg11:02:s11:¿Qué clase de oferta<BR>es esa? Mejor me voy<BR>a otra tienda.
@@ -73,14 +73,14 @@
 +msg12:01:s25:Estoy buscando<BR><S>.
 +msg12:01:s25:Quiero<BR><S>.
 +msg12:01:s25:¿No vendes<BR><S>?
-+msg12:01:s25:Tienes<BR><S>, ¿no?
++msg12:01:s25:Tienes<BR><S>,<BR>¿no?
 +msg13:01:s26:Qué remedio. Acepto<BR>ese precio.
 +msg13:01:s18:Bueno, así está bien.
 +msg13:01:s18:Supongo que es lo<BR>que vale.
-+msg13:01:s18:Para ser tú, lo has hecho<BR>bastante bien.
-+msg15:00:s25:Quiero <D1><BR><S>.<C><DA> vendré a<BR>comprar. Tenlo todo listo.
-+msg16:00:s00:¿Ya tienes mi pedido<BR>de <S>?
++msg13:01:s18:Para ser tú, lo has<BR>hecho bastante bien.
++msg15:00:s25:Quiero <D1><BR><S>.<C><DA><BR>vendré a comprar.<BR>Tenlo todo listo.
++msg16:00:s00:¿Ya tienes mi pedido de<BR><S>?
 +msg16:00:s00:¡Eh! Vengo a buscar<BR>mi pedido de<BR><S>.
-+msg17:03:s05:Vaya, no sirves para nada.
++msg17:03:s05:Vaya, no sirves<BR>para nada.
 +msg18:02:s05:¡Si tienes un pedido,<BR>al menos abre la tienda!<BR>Bah, olvídalo.
 +msg19:03:s19:Hoy no traje dinero.

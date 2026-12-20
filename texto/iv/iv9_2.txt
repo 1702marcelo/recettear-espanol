@@ -2,14 +2,14 @@
 =1 22
 +msg:1:1:¡Bienvenidaaa!<KEY><W><C>
 =24 22
-+msg:1:1:¡Ah! ¡La chica que el otro<BR>día miraba por la ventana!<KEY>
++msg:1:1:¡Ah! ¡La chica<BR>que el otro día miraba<BR>por la ventana!<KEY>
 =47 2
 +msg:1:1:¡Por fin se animó<BR>a entrar!<KEY><W><C>
 =50 1
 +msg:4:0:...Arma.<KEY><W><C>
 =52 2
 +msg:1:1:¿Eh?<KEY>
-+msg:1:1:Ah, ¿su nombre? Señorita<BR>Arma, ¿verdad?<KEY><W><C>
++msg:1:1:Ah, ¿su nombre?<BR>Señorita Arma, ¿verdad?<KEY><W><C>
 =50 1
 +msg:4:10:No "señorita Arma".<BR>Solo "Arma".<KEY><W><C>
 =52 2
@@ -27,7 +27,7 @@
 =73 14
 +msg:1:1:Este...<KEY><W><C>
 =88 5
-+msg:1:1:...Y así, más o menos,<BR>aquí compramos y vendemos<BR>objetos.<KEY><W><C>
++msg:1:1:...Y así, más o menos,<BR>aquí compramos<BR>y vendemos objetos.<KEY><W><C>
 =94 2
 +msg:4:10:...Entendido.<KEY><W><C>
 =64 2
@@ -39,24 +39,24 @@
 =108 4
 +msg:4:10:¿Algún problema?<KEY><W><C>
 =113 2
-+msg:1:1:¡Para comprar algo tienes<BR>que pagar dinero!<KEY><W><C>
++msg:1:1:¡Para comprar algo<BR>tienes que pagar dinero!<KEY><W><C>
 =50 1
 +msg:4:10:¿Qué es "dinero"?<KEY><W><C>
 =119 15
 +msg:1:1:...¿Tendré que<BR>explicárselo todo desde<BR>el principio?<KEY><W><C>
 +msg:1:1:A ver, "dinero" es algo<KEY>
-+msg:1:1:que se mide en una unidad<BR>llamada "pix"...<KEY><W><C>
++msg:1:1:que se mide en una<BR>unidad llamada "pix"...<KEY><W><C>
 =137 6
-+msg:1:1:Y según el tipo de objeto,<BR>el precio varía...<KEY><W><C>
++msg:1:1:Y según el tipo de<BR>objeto, el precio varía...<KEY><W><C>
 =144 5
 +msg:1:1:Y entonces el héroe<BR>dijo "¡Hasta aquí llega<BR>mi viaje!".<KEY><W><C>
 =88 5
-+msg:1:1:...Y por eso hace falta<BR>dinero para comprar cosas.<KEY><W><C>
++msg:1:1:...Y por eso hace<BR>falta dinero<BR>para comprar cosas.<KEY><W><C>
 =94 2
 +msg:4:10:...Entendido.<KEY>
 +msg:4:10:Ahora no tengo dinero.<BR>No puedo comprar...<KEY><W><C>
 =160 6
-+msg:1:1:¡Vuelve pronto, por favor!<KEY><W><C>
++msg:1:1:¡Vuelve pronto,<BR>por favor!<KEY><W><C>
 =167 2
 +msg:1:1:...<KEY>
 =170 2

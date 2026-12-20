@@ -4,15 +4,15 @@
 =23 1
 +msg:4:19:Es natural que se<BR>desvanezca. La crearon<BR>Prime y Tear.<KEY>
 =25 1
-+msg:4:19:...Ahora tampoco nosotras<BR>estamos a salvo.<KEY><W><C>
++msg:4:19:...Ahora tampoco<BR>nosotras estamos<BR>a salvo.<KEY><W><C>
 =27 2
 +msg:1:1:¡Eso me da igual!<BR>¡Voy a llamar a Tear<BR>para que vuelva!<KEY><W><C>
 =30 2
-+msg:4:19:Esa manía tuya de actuar<BR>sin pensar y no dar<BR>el brazo a torcer...<KEY>
++msg:4:19:Esa manía tuya de<BR>actuar sin pensar y no<BR>dar el brazo a torcer...<KEY>
 =33 1
 +msg:4:19:Te confieso que no me<BR>desagrada.<KEY><W><C>
 =3 1
-+msg:1:1:¡Llamémoslas! ¡Nos van a<BR>oír, de eso estoy segura!<KEY><W><C>
++msg:1:1:¡Llamémoslas!<BR>¡Nos van a oír,<BR>de eso estoy segura!<KEY><W><C>
 =37 2
 +msg:4:19:¡Desde luego! ¡Prime<BR>y yo siempre hemos<BR>estado juntas!<KEY>
 +msg:4:19:...Y lo seguiremos<BR>estando.<KEY><W><C>

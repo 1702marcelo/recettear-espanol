@@ -6,7 +6,7 @@
 =33 5
 +msg:1:1:¡Sí!<KEY>
 =39 1
-+msg:1:1:Pero quién se iba<BR>a imaginar que el paquete<BR>traía eso...<KEY><W><C>
++msg:1:1:Pero quién se iba<BR>a imaginar que el<BR>paquete traía eso...<KEY><W><C>
 =41 15
 +msg:0:2:De veras, ese jefe<BR>del gremio...<KEY><W><C>
 =58 2
@@ -21,7 +21,7 @@
 +msg:0:2:Nada... Ese de ahí es...<KEY><W><C>
 =73 5
 +msg:1:1:Ah...<KEY>
-+msg:1:1:Es el señor de la taberna,<BR>¿no? El que debe tanto<BR>dinero.<KEY><W><C>
++msg:1:1:Es el señor<BR>de la taberna, ¿no? El<BR>que debe tanto dinero.<KEY><W><C>
 =30 1
 +msg:0:2:Sí. ¿Qué hará ahí,<BR>escondido detrás<BR>del muro...?<KEY><W><C>
 =82 2

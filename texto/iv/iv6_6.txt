@@ -14,11 +14,11 @@
 +msg:4:7:Bueno... Últimamente<BR>no pisaba mucho las<BR>mazmorras,<KEY>
 +msg:4:7:pero al verte, Recette,<BR>pensé que yo también<BR>debería trabajar.<KEY><W><C>
 =49 3
-+msg:1:1:Je, je... Me da un poquito<BR>de vergüenza oír eso.<KEY><W><C>
++msg:1:1:Je, je...<BR>Me da un poquito<BR>de vergüenza oír eso.<KEY><W><C>
 =53 6
 +msg:4:7:Así que ya sabes,<BR>contrátame a mí también<BR>de vez en cuando.<KEY><W><C>
 =3 1
-+msg:1:1:¡Sí! ¡Cuando llegue el<BR>momento, cuento con usted!<KEY><W><C>
++msg:1:1:¡Sí! ¡Cuando llegue<BR>el momento, cuento<BR>con usted!<KEY><W><C>
 =63 3
-+msg:4:7:¡Claro! ¡Tú déjamelo a mí!<KEY><W><C>
++msg:4:7:¡Claro! ¡Tú déjamelo<BR>a mí!<KEY><W><C>
 =67 6

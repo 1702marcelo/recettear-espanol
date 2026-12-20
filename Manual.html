@@ -130,7 +130,7 @@ footer { color:var(--suave); font-size:.92rem; }
 <!--foto-tienda-->
 <h3>Un buen cliente también puede ser un buen compañero</h3>
 <p>Las mazmorras atraen aventureros de todas partes. Hoy le vendes una espada a uno de ellos. Mañana, si lo contratas, puede que salga a explorar contigo llevando esa misma espada. Y lo que traigan de vuelta podrá llenar los estantes de Recettear.</p>
-<div class="nota"><p><strong>Para empezar</strong>, abre <code>Jugar.cmd</code> en la carpeta del parche y elige <strong>Nueva partida</strong>. Usa las flechas para moverte, <kbd>Z</kbd> para aceptar, <kbd>X</kbd> para volver y <kbd>Esc</kbd> para abrir la pausa. Si cambiaste las teclas, consulta tu configuración.</p></div>
+<div class="nota"><p><strong>Para empezar</strong>, usa <code>Jugar.cmd</code> o abre el juego desde Steam con el <a href="#install">parámetro de lanzamiento de la traducción</a>. Elige <strong>Nueva partida</strong>. Usa las flechas para moverte, <kbd>Z</kbd> para aceptar, <kbd>X</kbd> para volver y <kbd>Esc</kbd> para abrir la pausa. Si cambiaste las teclas, consulta tu configuración.</p></div>
 <p>En este manual, cada capítulo tiene un encabezado de nivel dos. Puedes usar la lista de encabezados de tu lector de pantalla o buscar una palabra con <kbd>Ctrl</kbd> + <kbd>F</kbd>. Las ilustraciones son opcionales. Toda la información necesaria se explica también en el texto.</p>
 <p class="volver"><a href="#indice">Volver al índice</a></p>
 </section>
@@ -262,7 +262,7 @@ footer { color:var(--suave); font-size:.92rem; }
 <p>Colócate en la entrada del mostrador y pulsa el botón 1. Al principio apenas podrás hacer más que elegir <strong>Abrir tienda</strong>. Con la experiencia llegarán nuevas opciones, como cambiar el piso, las paredes o la distribución de las mesas.</p>
 <!--foto-paredes-->
 <h3>Cómo acordar el precio</h3>
-<p>Cuando llegue el cliente, dale la bienvenida y fíjate en el artículo que te muestra. El precio que aparece al principio es el precio base. El botón 3 permite consultar los detalles durante la negociación.</p>
+<p>Cuando llegue el cliente, dale la bienvenida y fíjate en el artículo que te muestra. El precio que aparece al principio es el precio base. El botón 3 permite consultar los detalles durante la negociación. Si aparece «Destacado» sobre el nombre, se trata de uno de los artículos estrella. Con «Aceptar» presentas tu oferta. Con «Corregir» puedes cambiar la cifra antes de confirmarla.</p>
 <dl>
 <dt>¿Cuánto le cobro?</dt>
 <dd>El cliente quiere comprar. Sube la cifra con la flecha hacia arriba. Procura vender por encima del precio base, pero recuerda que pedir demasiado puede hacer que el cliente se marche.</dd>
@@ -355,7 +355,10 @@ footer { color:var(--suave); font-size:.92rem; }
 <h2 id="t-install">Inicio y configuración</h2>
 <p>Esta adaptación corresponde a la edición de Recettear para Windows distribuida en inglés por Steam. El parche toma de esa edición los archivos que el juego necesita para ejecutarse y utiliza el japonés como fuente de la traducción.</p>
 <h3>Abrir el juego</h3>
-<p>Con Steam abierto, ejecuta <code>Jugar.cmd</code> desde la carpeta del parche cada vez que quieras jugar. El comando inicia Recettear a través de Steam y traduce las etiquetas de los menús de esa sesión. Si entraste desde la biblioteca de Steam, también puedes abrir <code>Jugar.cmd</code> con Recettear ya en la pantalla de título. Mantén el idioma de la instalación en inglés. Seleccionar japonés puede hacer que Steam cambie los archivos sobre los que se aplica el parche.</p>
+<p>Mantén la edición inglesa en las propiedades del juego. Con Steam abierto puedes usar <code>Jugar.cmd</code> desde la carpeta del parche. Si ya estás jugando y ves menús en inglés, abre ese mismo comando para completar la traducción en la sesión actual.</p>
+<h3>Inicio desde Steam y el acceso del escritorio</h3>
+<p>Para jugar directamente desde la biblioteca o desde un acceso de Steam, abre <code>Steam.cmd</code> en la carpeta del parche. Copia la línea completa que termina en <code>%command%</code>, incluidas las comillas. En la biblioteca, abre las propiedades de Recettear. En la pestaña <strong>General</strong>, pega la línea en <strong>Configuraciones de lanzamiento</strong> o <strong>Parámetros de lanzamiento</strong>. Si el campo ya contiene otro parámetro, consérvalo y usa <code>Jugar.cmd</code>.</p>
+<p>Conserva la carpeta del parche en su lugar. En modo ventana, la barra debe decir <strong>Archivo, Ver, Ayuda</strong>. Si dice <strong>File, Display, Help</strong>, los menús de esa sesión aún están en inglés. El inicio automático solo funciona cuando Steam abre el juego con el parámetro correcto.</p>
 <p>Para ajustar el juego antes de empezar, elige el configurador al iniciarlo o abre <code>custom.exe</code> en la carpeta de Recettear. Cuando termines, pulsa <strong>Guardar y salir</strong>. <strong>Cancelar</strong> descarta los cambios y <strong>Restablecer</strong> recupera los ajustes iniciales.</p>
 <h3>Pantalla y fluidez</h3>
 <dl>
@@ -377,7 +380,7 @@ footer { color:var(--suave); font-size:.92rem; }
 <dd><strong>Luces sencillas</strong> quita los haces de luz. <strong>Texturas de baja resolución</strong> reduce el detalle de las superficies. <strong>Sin mipmaps</strong> puede hacer que el fondo se vea más nítido, aunque también puede producir parpadeos. <strong>Sin efectos de pantalla</strong> simplifica el fondo del menú de pausa. También puedes probar el <strong>Modo de bajo consumo</strong>.</dd>
 </dl>
 <h3>Quitar el parche o desinstalar el juego</h3>
-<p>Si solo quieres recuperar el idioma original, cierra el juego y el configurador y ejecuta <code>Restaurar.cmd</code> desde la carpeta del parche. Para desinstalar el juego completo, guarda una copia de tus partidas, restaura el original y desinstala Recettear desde la biblioteca de Steam.</p>
+<p>Para recuperar el idioma original, cierra el juego y el configurador. Si añadiste la línea de la traducción en las propiedades de Steam, retírala. Después ejecuta <code>Restaurar.cmd</code> desde la carpeta del parche. Para desinstalar el juego completo, guarda una copia de tus partidas, restaura el original y desinstala Recettear desde la biblioteca de Steam.</p>
 <p class="volver"><a href="#indice">Volver al índice</a></p>
 </section>
 

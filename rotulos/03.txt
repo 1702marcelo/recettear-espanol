@@ -61,6 +61,6 @@ t 579 901 103 22 cargando 12,w=1.6 CARGA
 c 795 900 112 17 769 900 7 17
 t 796 900 110 19 guardando 11 GUARDANDO
 x 321 901 68 52
-t 321 906 64 41 abrev 22 Día
+t 321 900 65 44 abrev 31,fit,p=3 Día
 x 321 963 97 57
 t 322 967 92 35 racha 17 ¡Racha!

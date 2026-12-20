@@ -2,14 +2,14 @@
 =1 30
 +msg:0:2:...Otra vez bebiendo.<KEY><W><C>
 =32 10
-+msg:2:4:Ay, qué manera de decirlo.<BR>¿Tú también quieres,<BR>Teaaaar?<KEY><W><C>
++msg:2:4:Ay, qué manera<BR>de decirlo. ¿Tú también<BR>quieres, Teaaaar?<KEY><W><C>
 =5 1
 +msg:0:2:Me abstendré, gracias.<KEY><W><C>
 =47 3
 +msg:2:4:...Qué poco sociable.<BR>Bueno, entonces tú,<BR>Recette.<KEY><W><C>
 =52 14
 +msg:1:1:¿Eh? ¿Yo? Este...<KEY><W><C>
-+msg:0:2:¡Déjela en paz, por favor!<BR>Esta borracha, de veras...<KEY><W><C>
++msg:0:2:¡Déjela en paz, por<BR>favor! Esta borracha,<BR>de veras...<KEY><W><C>
 =69 2
 !chr:5:center:-330
 =72 2
@@ -17,10 +17,10 @@
 =75 15
 +msg:0:2:¿Quién es ese...?<KEY><W><C>
 =91 17
-+msg:4:0:Anda, haz una excepción...<BR>¡Por favor, jefe!<KEY><W><C>
++msg:4:0:Anda, haz<BR>una excepción...<BR>¡Por favor, jefe!<KEY><W><C>
 =73 1
 +msg:5:0:¡Te he dicho que no!<KEY>
-+msg:5:0:Ya me debes una fortuna.<KEY>
++msg:5:0:Ya me debes<BR>una fortuna.<KEY>
 +msg:5:0:¡Si te sigo fiando,<BR>me vas a arruinar!<KEY><W><C>
 =41 1
 +msg:4:0:Uf...<KEY><W><C>
@@ -32,7 +32,7 @@
 +msg:2:4:Ah, es lo de siempre.<KEY>
 +msg:2:4:Ese tipo vive pidiendo<BR>fiado y siempre lo<BR>acaban echando.<KEY>
 =137 2
-+msg:2:4:En cuestión de pobreza,<BR>podría competir con Louie.<KEY>
++msg:2:4:En cuestión de pobreza,<BR>podría competir<BR>con Louie.<KEY>
 +msg:2:4:En fin, por su propio<BR>bien, ni se acerquen<BR>a él, ¿eh?<KEY><W><C>
 =141 2
 +msg:0:2:¡Detesto a la gente<BR>irresponsable con el<BR>dinero!<KEY><W><C>
@@ -41,5 +41,5 @@
 =37 1
 +msg:2:4:Este licorcito es tan<BR>suave que hasta Recette<BR>podría...<KEY><W><C>
 =150 2
-+msg:0:2:¡He dicho que no, gracias!<KEY><W><C>
++msg:0:2:¡He dicho que no,<BR>gracias!<KEY><W><C>
 =153 8

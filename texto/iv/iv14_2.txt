@@ -6,7 +6,7 @@
 =4 1
 +msg:1:1:¿Será rico el alcohol?<KEY><C><W>
 =24 1
-+msg:0:2:Yo lo probé una sola vez,<BR>hace tiempo.<KEY><C><W>
++msg:0:2:Yo lo probé una sola<BR>vez, hace tiempo.<KEY><C><W>
 =30 2
 +msg:1:1:Ohhh, Tear, qué adulta<BR>eres.<KEY><C><W>
 =33 2
@@ -14,12 +14,12 @@
 =36 2
 +msg:1:1:¿A barril?<KEY><C><W>
 =24 1
-+msg:0:2:Sí. Será por los años<BR>que pasa en el barril,<BR>pero olía tanto a madera<KEY>
++msg:0:2:Sí. Quizá por los años<BR>en el barril, olía<BR>tanto a madera<KEY>
 +msg:0:2:que sentí como si<BR>estuviera masticando<BR>un tronco...<KEY><C><W>
 =4 1
 +msg:1:1:...No suena muy rico.<KEY><C><W>
 =45 2
-+msg:0:2:Francamente, me cuesta<BR>entender por qué le gusta<BR>tanto a la gente.<KEY>
++msg:0:2:Francamente, me cuesta<BR>entender por qué le<BR>gusta tanto a la gente.<KEY>
 +msg:0:2:Eso sí, como mercancía<BR>es excelente. Siempre<BR>se vende.<KEY><C><W>
 =50 2
 +msg:1:1:Así que huele a barril...<KEY><C><W>

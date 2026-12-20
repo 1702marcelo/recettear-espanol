@@ -16,14 +16,14 @@
 =56 2
 +msg:5:20:¿Te preocupaste por mí,<BR>señorita?<KEY><W><C>
 =59 3
-+msg:3:19:En absoluto. Estaba segura<BR>de que volverías.<KEY>
-+msg:3:19:¡Desde luego, no me puse<BR>a lloriquear como Recette!<KEY><W><C>
++msg:3:19:En absoluto. Estaba<BR>segura de que volverías.<KEY>
++msg:3:19:¡Desde luego, no<BR>me puse a lloriquear<BR>como Recette!<KEY><W><C>
 =64 3
 +msg:5:20:Ah, ¿sí...?<KEY><W><C>
 =68 15
 +msg:3:19:¿Q-qué insinúas?<KEY><W><C>
 =84 3
-+msg:2:1:Pero cuando llegamos aquí,<BR>Alouette estaba...<KEY><W><C>
++msg:2:1:Pero cuando llegamos<BR>aquí, Alouette estaba...<KEY><W><C>
 =88 23
 +msg:3:19:¡¿D-de qué estás<BR>hablando?!<KEY><W><C>
 =112 10

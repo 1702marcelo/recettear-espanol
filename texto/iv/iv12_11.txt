@@ -9,7 +9,7 @@
 =19 22
 +msg:3:25:¡¡Yaaaaah!!<KEY><C><W>
 =42 1
-+msg:0:2:Lo está dando todo, pero<BR>lleva las de perder.<KEY>
++msg:0:2:Lo está dando<BR>todo, pero lleva<BR>las de perder.<KEY>
 +msg:0:2:¿Lo ayudamos?<KEY><C><W>
 =45 14
 +msg:1:1:...Este...<KEY><C><W>
@@ -58,7 +58,7 @@
 +msg:3:25:...<KEY>
 +msg:3:25:Zzz...<KEY><C><W>
 =141 4
-+msg:1:1:¡Muy bien, en marcha! ¡Que<BR>estamos perdiendo tiempo!<KEY><C><W>
++msg:1:1:¡Muy bien, en marcha!<BR>¡Que estamos<BR>perdiendo tiempo!<KEY><C><W>
 =146 2
 +msg:0:2:Ah, sí...<KEY><C><W>
 =149 4

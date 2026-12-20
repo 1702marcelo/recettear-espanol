@@ -1,5 +1,5 @@
 RECETTEAR EN ESPAÑOL
-Versión 1.0.0 para Windows
+Versión 1.1.0 para Windows
 Traducido por Tacamine
 
 Traducción no oficial del japonés al español latino. Se aplica sobre la edición
@@ -7,6 +7,13 @@ inglesa 1.108 de Recettear en Steam. Las voces y la canción se oyen en japonés
 
 Proyecto y descargas
 https://github.com/1702marcelo/recettear-espanol
+
+ACTUALIZACIÓN DESDE LA VERSIÓN 1.0.0
+
+Extrae la versión 1.1.0 completa en una carpeta nueva. Cierra el juego y su
+configurador y ejecuta el nuevo Instalar.cmd. Detecta la versión anterior,
+comprueba los originales y ofrece actualizar. Conserva todas las partidas.
+Después, configura el inicio desde Steam o usa el nuevo Jugar.cmd.
 
 CÓMO INSTALAR
 
@@ -19,10 +26,29 @@ CÓMO INSTALAR
 4. Comprueba la carpeta indicada. Escribe S y pulsa Intro para continuar.
    Con N puedes cancelar. Espera a que termine la preparación del video y
    aparezca el aviso de instalación completa.
-5. Cada vez que quieras jugar, con Steam abierto, abre Jugar.cmd desde la
-   carpeta del parche. Deja el juego en inglés en las propiedades de Steam.
-   Si lo iniciaste desde la biblioteca, abre Jugar.cmd en la pantalla de
-   título. De lo contrario, parte de los menús aparecerá en inglés.
+5. Para jugar desde la biblioteca o el acceso directo de Steam, sigue los
+   pasos del apartado siguiente. También puedes iniciar cada sesión con
+   Jugar.cmd desde la carpeta del parche.
+
+INICIO DESDE STEAM Y EL ACCESO DIRECTO
+
+1. Al concluir la instalación verás una línea entre comillas seguida de
+   %command%. Abre Steam.cmd para volver a mostrarla cuando quieras.
+2. Copia la línea completa, incluidas las comillas y %command%.
+3. En la biblioteca de Steam, entra en las propiedades de Recettear. En
+   General, busca Configuraciones de lanzamiento o Parámetros de lanzamiento.
+   Pega la línea en ese campo y cierra el panel.
+   Si ya hay otros parámetros, consérvalos y usa Jugar.cmd.
+4. Usa el botón Jugar o tu acceso de Steam. Mantén la carpeta del parche
+   en su ubicación. Si la mueves, genera y pega la nueva línea con Steam.cmd.
+
+En modo ventana debes ver Archivo, Ver y Ayuda en la barra. Si aún dice
+File, Display y Help, abre Jugar.cmd con el juego abierto. Si hace falta,
+sal del menú actual y vuelve a entrar para que se actualice el texto.
+Compilado\UltimoInicio.txt indica el resultado de la última apertura con
+el parámetro de lanzamiento de Steam.
+
+REQUISITOS Y FUNCIONAMIENTO
 
 Necesitas Windows de 64 bits, .NET Framework 4.8, el compilador de C# de
 ese entorno y Media Foundation con soporte para WMV. En Windows N puede
@@ -32,7 +58,13 @@ hacer falta el paquete de características multimedia. Conviene dejar unos
 Los comandos compilan localmente el código de esta carpeta en Compilado.
 El parche no descarga archivos ni solicita contraseñas. El instalador guarda
 los 13 originales en Recettear-ES.respaldo dentro de la carpeta del juego.
-Conserva tanto ese respaldo como la carpeta desde donde abres Jugar.cmd.
+Conserva ese respaldo y la carpeta completa de la traducción.
+
+Steam.cmd prepara la opción de inicio. El instalador y Steam.cmd crean
+Compilado\RecettearSteam.exe a partir del código publicado. Este programa
+acepta únicamente la edición comprobada de Recettear y su configurador.
+No cambia las preferencias de Steam. La línea que pegas en las propiedades
+solo se aplica a este juego.
 
 Jugar.cmd inicia Recettear a través de Steam o reconoce la sesión abierta.
 Verifica la versión y la ubicación del juego, traduce textos de los menús
@@ -45,11 +77,12 @@ Verificar.cmd comprueba la integridad de los datos de traducción y el
 estado de tu copia. Si ya instalaste el parche, también comprueba los
 archivos traducidos y el respaldo.
 
-Para desinstalarlo, cierra Recettear y el configurador. Ejecuta Restaurar.cmd.
+Para desinstalarlo, cierra Recettear y el configurador. Si configuraste el
+inicio desde Steam, retira la línea de la traducción en las propiedades
+del juego. Ejecuta Restaurar.cmd.
 Comprueba la ruta, escribe S y pulsa Intro. Espera la confirmación de que
 los archivos originales se restauraron. Las partidas y los ajustes personales
-se mantienen. Restaura el original antes de cambiar de idioma o de aplicar
-otra versión del parche.
+se mantienen. Restaura el original antes de cambiar de idioma en Steam.
 
 Si la instalación se interrumpe, conserva el respaldo, cierra el juego
 y prueba Verificar.cmd. Si te informa de una instalación parcial, ejecuta

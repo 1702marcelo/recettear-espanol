@@ -13,7 +13,7 @@
 +msg:2:4:Ay, Recette, ¿ni eso<BR>sabes?<KEY>
 +msg:2:4:...<KEY>
 =48 1
-+msg:2:4:¡Profesora Tear, adelante!<KEY><W><C>
++msg:2:4:¡Profesora Tear,<BR>adelante!<KEY><W><C>
 =50 16
 +msg:0:2:...A ver, para explicarlo<BR>de manera sencilla,<KEY>
 =67 1

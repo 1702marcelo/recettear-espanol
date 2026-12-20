@@ -4,16 +4,16 @@
 +msg:1:1:Oye, Tear.<KEY>
 +msg:1:1:¿Quién soy yo para<BR>decirle a Griff que está<BR>equivocado?<KEY><W><C>
 =3 1
-+msg:0:2:Ahora que lo dices, fuiste<BR>bastante dura con él.<KEY><W><C>
++msg:0:2:Ahora que lo dices,<BR>fuiste bastante<BR>dura con él.<KEY><W><C>
 =26 14
 +msg:1:1:Mmm... Lo sabía.<KEY><W><C>
 =41 1
 +msg:0:2:...Sin embargo,<KEY>
 +msg:0:2:si de verdad hubiera<BR>querido acabar con<BR>nosotras,<KEY>
-+msg:0:2:creo que habría recurrido<BR>a métodos mucho más<BR>despiadados.<KEY>
++msg:0:2:creo que habría<BR>recurrido a métodos<BR>mucho más despiadados.<KEY>
 +msg:0:2:...Y aun así decidió<BR>no hacerlo.<KEY><W><C>
 =46 1
-+msg:0:2:Quizá, en el fondo, quería<BR>que lo detuviéramos.<KEY><W><C>
++msg:0:2:Quizá, en el fondo,<BR>quería<BR>que lo detuviéramos.<KEY><W><C>
 =48 1
 +msg:1:1:Tear...<KEY><W><C>
 =50 2

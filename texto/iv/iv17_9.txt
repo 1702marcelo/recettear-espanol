@@ -17,14 +17,14 @@
 =52 2
 +msg:4:9:Qué estupidez...<KEY><W><C>
 =55 2
-+msg:1:1:Entonces, ¿por qué nunca<BR>lo vemos de día?<KEY><W><C>
++msg:1:1:Entonces, ¿por qué<BR>nunca lo vemos de día?<KEY><W><C>
 =38 1
 +msg:4:9:...<KEY>
 +msg:4:9:Es que de día...<BR>hay demasiada luz.<BR>Y me molesta.<KEY><W><C>
 =4 1
 +msg:1:1:...Ah, ya veo.<KEY>
 =36 1
-+msg:1:1:Pues para lo poco que le<BR>da el sol, está bastante<BR>bronceado.<KEY><W><C>
++msg:1:1:Pues para lo poco<BR>que le da el sol, está<BR>bastante bronceado.<KEY><W><C>
 =65 2
 +msg:4:9:Mira, esto no es que me<BR>haya bronceado...<KEY><W><C>
 =68 11

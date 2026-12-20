@@ -4,9 +4,9 @@
 =14 10
 +msg:1:1:¿Qué pasa?<KEY><W><C>
 =2 1
-+msg:0:2:Olvidé decirte que si<BR>pasas mucho tiempo en un<BR>piso de la mazmorra,<KEY>
++msg:0:2:Olvidé decirte que si<BR>pasas mucho tiempo en<BR>un piso de la mazmorra,<KEY>
 =28 1
-+msg:0:2:aparece un enemigo que se<BR>encarga de expulsarte.<BR>Ten cuidado.<KEY><W><C>
++msg:0:2:aparece un enemigo<BR>que se encarga de<BR>expulsarte. Ten cuidado.<KEY><W><C>
 =30 3
 +msg:1:1:¡¿Qué?!<KEY><W><C>
 =34 2

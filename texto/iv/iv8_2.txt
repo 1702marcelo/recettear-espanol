@@ -18,7 +18,7 @@
 =89 15
 +msg:4:0:¿Qué acaba de decir...?<KEY><W><C>
 =105 2
-+msg:0:2:Ya me imaginaba que no se<BR>había dado cuenta...<KEY>
++msg:0:2:Ya me imaginaba que no<BR>se había dado cuenta...<KEY>
 =34 1
 +msg:0:2:Está dentro de una<BR>mazmorra.<KEY><W><C>
 =110 3
@@ -27,13 +27,13 @@
 =115 2
 +msg:1:1:¡Guau, qué pedazo<BR>de puerro!<KEY><W><C>
 =118 3
-+msg:4:0:Fue una muy buena compra.<KEY><W><C>
++msg:4:0:Fue una muy buena<BR>compra.<KEY><W><C>
 =122 3
 +msg:0:2:¡Pero qué importa<BR>el puerro!<KEY><W><C>
 =126 16
 +msg:0:2:Creo que aquí falla<BR>algo más que el sentido<BR>de la orientación...<KEY><W><C>
 =110 2
-+msg:4:0:Pensaba preparar sukiyaki<BR>para cenar.<KEY><W><C>
++msg:4:0:Pensaba preparar<BR>sukiyaki para cenar.<KEY><W><C>
 =147 22
 +msg:1:1:¡¿S-sukiyaki?!<KEY><W><C>
 =170 2

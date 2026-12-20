@@ -269,15 +269,15 @@ P 1C4DF8 127A1C
 P 1C4E00 127B14
 P 1C4E04 12861C
 P 1C4E08 128964
-J 1C4E64 116	Elige los objetos que vas a llevar.<BR>Para ir a la mazmorra, elige "¡Vamos!"<BR>al principio de la lista.
-J 1C4ED8 76	Llevas demasiados objetos.<BR>Para entrar debes<BR>dejar al menos %d.
+J 1C4E64 116	Elige los objetos que vas a llevar.<BR>Después, selecciona "¡Vamos!"<BR>al principio de la lista.
+J 1C4ED8 76	Llevas demasiados objetos.<BR>Para poder entrar,<BR>deja al menos %d.
 J 1C4F38 8	Gratis
-J 1C4F48 28	Un joven que sueña con ser
-J 1C4F64 32	un gran espadachín. Versátil
-J 1C4F84 32	y fácil de manejar.
-J 1C4FAC 28	Una enigmática ladrona.
-J 1C4FC8 28	Desorienta a sus rivales
-J 1C4FE4 28	con su rapidez.
+J 1C4F48 28	Joven espadachín que sueña
+J 1C4F64 32	con ser un gran aventurero.
+J 1C4F84 32	Versátil y fácil de manejar.
+J 1C4FAC 28	Una misteriosa ladrona.
+J 1C4FC8 28	Confunde a sus enemigos
+J 1C4FE4 28	con su gran velocidad.
 J 1C5008 36	Un maguito muy descarado.
 J 1C502C 28	Es débil con los puños,
 J 1C5048 32	pero su magia es poderosa.
@@ -327,17 +327,17 @@ J 1C559C 12	En %d días
 J 1C55AC 12	¡Listo!
 J 1C55C8 12	%d %s+%d
 J 1C55D4 8	%d %s
-J 1C55E8 16	P. alto %s
-J 1C55F8 16	P. bajo %s
-J 1C5608 16	P. base %s
+J 1C55E8 16	Precio alto %s
+J 1C55F8 16	Precio bajo %s
+J 1C5608 16	Precio base %s
 J 1C5618 16	Destacado
 J 1C5628 24	¿Cuánto le ofrezco?
-J 1C5640 24	¿Cuánto le cobro?
-J 1C5658 20	%s%% del p. base
+J 1C5640 24	¿Cuánto le pido?
+J 1C5658 20	%s%% del valor base
 J 1C566C 16	Aceptar encargo
 J 1C567C 8	Negarse
-J 1C5684 8	¡Bien!
-J 1C568C 12	Reintentar
+J 1C5684 8	Aceptar
+J 1C568C 12	Corregir
 J 1C56A4 60	¡Llegan en masa! %s en busca de %s.
 J 1C5A04 20	Equipar lo mejor
 J 1C5A18 72	El resultado será un misterio<BR>hasta que lo intentes.
@@ -367,12 +367,12 @@ J 1C5D78 36	Usaste %s.<BR>Defensa +%d.
 J 1C5D9C 40	Usaste %s.<BR>No hubo efecto.
 J 1C5DCC 20	Compra: %s
 J 1C5DE0 16	Venta: %s
-J 1C5DF0 16	P. base: %s
+J 1C5DF0 16	Precio base: %s
 J 1C5E00 16	¡Por las nubes!
 J 1C5E10 12	Al alza
 J 1C5E1C 16	¡Por el piso!
 J 1C5E2C 12	A la baja
-J 1C5E38 24	En tu poder: %d
+J 1C5E38 24	Tienes: %d
 J 1C5E50 20	Del aventurero
 J 1C5E64 8	Tipo
 J 1C5E6C 8	Tipo
@@ -399,7 +399,7 @@ J 1C5FEC 8	DMAG%d\s
 J 1C6038 8	Máquina
 J 1C6048 12	Reordenar
 J 1C6054 8	Nada
-J 1C605C 16	%s: quedan %d
+J 1C605C 16	%s (x%d)
 J 1C6090 16	No se vende
 J 1C60A0 16	Agotado
 J 1C60B0 24	Del aventurero
@@ -481,7 +481,7 @@ J 1CB468 8	Def.M.
 J 1CB490 8	Música
 J 1CB498 8	Sonido
 J 1CB4A0 8	Voz
-J 1CB4A8 16	Velocidad texto
+J 1CB4A8 16	Ritmo del texto
 J 1CB4B8 24	Consejos de Chante
 J 1CB4DC 8	Lenta
 J 1CB4EC 8	Rápida
@@ -565,27 +565,27 @@ J 1CE5D8 8	Fusión
 J 1CE5E0 8	Salir
 J 1CE5E8 8	Salir
 J 1CE5F0 12	Ampliar
-J 1CE5FC 4	Nvo
+J 1CE5FC 4	!
 J 1CE600 20	¿Qué es el gremio?
-J 1CE614 20	¿Qué se hace aquí?
+J 1CE614 20	¿Qué puedo hacer?
 J 1CE628 24	El nivel mercantil
 J 1CE640 16	La ciudad
-J 1CE650 20	Sin identificar
+J 1CE650 20	Objetos misteriosos
 J 1CE664 16	La fusión
 J 1CE674 12	Volver
-J 1CE680 4	Nvo
+J 1CE680 4	!
 J 1CE684 72	¡Lee bien las otras<BR>opciones antes de<BR>comprar!
-J 1CE6CC 48	¡Ya estoy en el mercado!<BR>¿Qué hago?
-J 1CE6FC 44	¿Quieres comprar algo<BR>en el gremio?
-J 1CE728 28	¿Vendes lo que te sobra?
-J 1CE744 52	Si tienes alguna duda,<BR>pregúntame.
-J 1CE778 48	Para hacer una fusión<BR>necesitas materiales.
+J 1CE6CC 48	¡Llegué al mercado!<BR>¿Qué hago ahora?
+J 1CE6FC 44	Aquí tienes lo que<BR>vende el gremio.
+J 1CE728 28	¿Vendes lo que sobra?
+J 1CE744 52	Si tienes dudas,<BR>pregúntame.
+J 1CE778 48	Para la fusión hacen<BR>falta materiales.
 J 1CE7A8 20	Louie, espadachín
 J 1CE7BC 28	¡Vuelve cuando quieras!
 J 1CE7D8 28	¡Vuelve cuando quieras!
-J 1CE7F8 36	¡A comprar al mercado!
-J 1CE81C 56	¡Venderé lo que me sobra!
-J 1CE860 20	¡Ya me voy!
+J 1CE7F8 36	¡Voy de compras!
+J 1CE81C 56	¡Voy a vender lo que<BR>ya no necesito!
+J 1CE860 20	¡Hora de irme!
 J 1CE874 40	Ampliar la tienda<BR>cuesta %d pix.
 J 1D02D4 16	Falta archivo
 J 1D04F8 44	Elige una partida para jugar con ventaja.
@@ -593,7 +593,7 @@ J 1D0524 36	¿Borrar todas las partidas?
 J 1D05A8 8	VACÍO
 J 1D05B0 8	PUNTOS
 J 1D05BC 8	CICLO
-J 1D05C8 20	HORA %3d:%02d:%02d
+J 1D05C8 20	TIEMPO %d:%02d:%02d
 J 1D05DC 8	Sin fin
 J 1D05E4 12	Con ventaja
 J 1D05F0 16	S. desde cero
@@ -632,31 +632,31 @@ J 1D07D0 201	Partimos del precio<BR>base. Para subirlo,<BR>pulsa arriba.
 J 1D08F8 201	Prueba a pedir más<BR>que el precio base.
 J 1D0C70 201	Así no. Ofrece un precio<BR>superior al precio base,<BR>por favor.
 J 1D0EC0 201	Eso es. Así se fija<BR>el precio.
-J 1D0FE8 201	Si el cliente acepta<BR>el precio que le propones,<BR>¡trato hecho!
+J 1D0FE8 201	Si el cliente acepta el<BR>precio que le propones,<BR>¡trato hecho!
 J 1D1110 201	Si pides demasiado,<BR>el cliente se enojará<BR>y se irá.
-J 1D1238 201	Lo difícil es saber hasta<BR>dónde puedes llegar.
-J 1D1360 201	...También puede parecerle<BR>caro, pero no tanto<BR>como para irse.
+J 1D1238 201	Lo difícil es saber<BR>hasta dónde<BR>puedes llegar.
+J 1D1360 201	...También puede<BR>parecerle caro, pero no<BR>tanto como para irse.
 J 1D1488 201	En ese caso, seguirán<BR>negociando.
 J 1D15B0 201	Tendrás que fijar<BR>un nuevo precio.
-J 1D16D8 201	Si lo bajas, será más<BR>probable que te lo compre.<BR>Aunque...
-J 1D1800 201	Hay clientes que aceptan<BR>aunque no bajes el precio.
-J 1D1928 201	Muchos piden un descuento<BR>por si tienen suerte.
+J 1D16D8 201	Si lo bajas, será<BR>más probable que te<BR>lo compre. Aunque...
+J 1D1800 201	Hay clientes<BR>que aceptan aunque<BR>no bajes el precio.
+J 1D1928 201	Muchos piden<BR>un descuento<BR>por si tienen suerte.
 J 1D1A50 201	La cantidad de intentos<BR>depende de la fidelidad<BR>del cliente.
 J 1D1B78 201	Al principio no podrás<BR>negociar muchas veces,
-J 1D1CA0 201	pero eso irá cambiando<BR>a medida que te conozcan.
-J 1D1DC8 201	Ahora pongamos en práctica<BR>todo lo aprendido.
+J 1D1CA0 201	pero eso irá<BR>cambiando a medida<BR>que te conozcan.
+J 1D1DC8 201	Ahora pongamos<BR>en práctica todo<BR>lo aprendido.
 J 1D2018 201	¡Sí!
 J 1D2268 201	¡Ah, bienvenida!
 J 1D2390 201	¿Me vendería esto?
 J 1D25E0 201	A ver... El precio.<BR>Tenía que pedir más<BR>que el precio base.
-J 1D2A80 201	¿Vender a ese precio? ¿Qué<BR>crees que es un negocio?
+J 1D2A80 201	¿Vender a ese precio?<BR>¿Qué crees<BR>que es un negocio?
 J 1D2CD0 201	Bueno, a ese precio sí<BR>lo vendes, pero ganas<BR>muy poco.
 J 1D2DF8 201	Prueba con un precio<BR>un poco más alto.
-J 1D3048 201	Sí, vender al precio base<BR>es una posibilidad.
+J 1D3048 201	Sí, vender al precio<BR>base es una posibilidad.
 J 1D3170 201	Prueba con un precio<BR>un poco más alto.
 J 1D33C0 201	Quizá a ese precio te lo<BR>compren sin regatear.
 J 1D34E8 201	Pero vamos a practicar<BR>cómo negociar un<BR>descuento.
-J 1D3738 201	A ese precio es probable<BR>que te pidan una rebaja.
+J 1D3738 201	A ese precio es<BR>probable que te pidan<BR>una rebaja.
 J 1D3988 201	¡Con ese precio se irán<BR>de inmediato!
 J 1D3BD8 201	Empecemos a regatear.
 J 1D3D00 201	Lo ideal sería ir<BR>bajando de a poco,<BR>pero hay un límite.
@@ -668,22 +668,22 @@ J 1D42C8 201	Empecemos.
 J 1D43F0 201	¿Me lo podría dejar<BR>un poco más barato?
 J 1D4518 201	A ver... Otro precio.<BR>Cuidado con bajarlo<BR>demasiado...
 J 1D4890 201	¡Te has excedido con la<BR>rebaja! Perderás dinero.
-J 1D4AE0 201	Si vendes por debajo del<BR>precio base, ganarás poco.
+J 1D4AE0 201	Si vendes por debajo<BR>del precio base,<BR>ganarás poco.
 J 1D4D30 201	Sí, una rebaja así me<BR>parece razonable.
 J 1D4F80 201	Bajaste el precio.<BR>Ahora le toca decidir<BR>al cliente.
 J 1D51D0 201	Sí, a ese precio quizá<BR>puedas mantenerte firme.
 J 1D5420 201	Insistir en ese precio<BR>tal vez sea demasiado<BR>arriesgado.
-J 1D5670 201	Si subes el precio,<BR>caerás mal y es probable<BR>que no compren.
+J 1D5670 201	Si subes el precio,<BR>caerás mal y es<BR>probable que no compren.
 J 1D59E8 201	...Y así funciona.
-J 1D5B10 201	Para terminar, hagamos una<BR>venta de principio a fin.
+J 1D5B10 201	Para terminar,<BR>hagamos una venta<BR>de principio a fin.
 J 1D5C38 201	Si logras venderme<BR>algo, habrás terminado<BR>la lección.
 J 1D5D60 201	Empecemos.
-J 1D5FB0 201	Me gustaría llevarme esto.
+J 1D5FB0 201	Me gustaría<BR>llevarme esto.
 J 1D60D8 201	Intentémoslo otra vez.<BR>Practica conmigo hasta<BR>que logres vender.
 J 1DEF10 201	Ya te vas acostumbrando<BR>a vender, ¿verdad?
 J 1DF038 201	¡Sí, ya le tomé la mano!
 J 1DF160 201	Pero un negocio no<BR>consiste solo en vender.
-J 1DF288 201	A veces los clientes<BR>vendrán a vendernos cosas.
+J 1DF288 201	A veces los clientes<BR>vendrán a vendernos<BR>cosas.
 J 1DF3B0 201	¿Ah, sí?
 J 1DF4D8 201	Creo que pronto tendrás<BR>visitas de ese tipo.
 J 1DF600 201	Pero ya compro en el<BR>mercado. No será tan<BR>difícil, ¿no?
@@ -692,36 +692,36 @@ J 1DF850 201	Tendrás que negociar<BR>con el cliente, igual<BR>que al vender.
 J 1DF978 201	Ah... Eso suena difícil...
 J 1DFAA0 201	En esencia, es como<BR>vender.
 J 1DFBC8 201	Mira el precio base<BR>de lo que te traigan<BR>y haz una oferta.
-J 1DFCF0 201	Tu objetivo es comprar por<BR>debajo del precio base.
+J 1DFCF0 201	Tu objetivo<BR>es comprar por debajo<BR>del precio base.
 J 1DFE18 201	¡Ah, claro! Vender caro<BR>y comprar barato.
 J 1DFF40 201	Así es. Es la base<BR>del comercio.
 J 1E0068 201	Haré de clienta para<BR>que practiques.
 J 1E0190 201	Verás que es fácil.<BR>Ya sabes vender.
 J 1E02B8 201	¡Sííí!
 J 1E0508 201	¡Bienvenida!
-J 1E0758 201	¿Me podría comprar esto?
-J 1E0880 201	A ver... Tengo que ofrecer<BR>menos que el precio base.
+J 1E0758 201	¿Me podría<BR>comprar esto?
+J 1E0880 201	A ver... Tengo<BR>que ofrecer menos<BR>que el precio base.
 J 1E09A8 201	¿Cuánto le daré?
 J 1E0D20 201	Si ofreces tan poco,<BR>el cliente se irá.
 J 1E0F70 201	Sí, así está bien.
 J 1E11C0 201	Si lo quieres a toda<BR>costa, puedes pagar<BR>el precio base...
 J 1E12E8 201	Pero para practicar,<BR>ofrece menos que el<BR>precio base.
-J 1E1538 201	Al cliente le encantará...<BR>pero así no ganarás nada.
+J 1E1538 201	Al cliente le encantará...<BR>pero así no<BR>ganarás nada.
 J 1E1660 201	Pero para practicar,<BR>ofrece menos que el<BR>precio base.
-J 1E18B0 201	...¿Acaso quieres arruinar<BR>la tienda pagando tanto?
+J 1E18B0 201	...¿Acaso quieres<BR>arruinar la tienda<BR>pagando tanto?
 J 1E1B00 201	Ahora vamos a negociar.
-J 1E1C28 201	También en esto se parece<BR>a una venta.
+J 1E1C28 201	También en esto<BR>se parece a una venta.
 J 1E1D50 201	Mira cómo reacciona<BR>el cliente y ajusta<BR>tu oferta.
 J 1E1E78 201	¡Vale!
 J 1E1FA0 201	Empecemos.
 J 1E20C8 201	¿No me podría dar<BR>un poquito más?
-J 1E21F0 201	Veamos... Tengo que subir<BR>un poquito la oferta, ¿no?
+J 1E21F0 201	Veamos... Tengo<BR>que subir un poquito<BR>la oferta, ¿no?
 J 1E2568 201	¡Si ya le parece poco!<BR>¿Cómo se te ocurre<BR>ofrecerle menos?
 J 1E27B8 201	Sí, con esa oferta quizá<BR>puedas mantenerte firme.
 J 1E2A08 201	Muy bien. Intenta<BR>acercarte al límite<BR>sin pasarte.
 J 1E2C58 201	Es demasiado. Lo<BR>entendería si fuera<BR>una pieza muy rara...
 J 1E2FD0 201	...Y eso es todo.
-J 1E30F8 201	Para terminar, hagamos una<BR>compra de principio a fin.
+J 1E30F8 201	Para terminar,<BR>hagamos una compra<BR>de principio a fin.
 J 1E3220 201	Si logras comprarme<BR>algo, habrás terminado<BR>la lección.
 J 1E3348 201	Empecemos.
 J 1ED650 201	Veo que ya te<BR>acostumbraste a comprar<BR>y vender.
@@ -729,14 +729,14 @@ J 1ED778 201	Je, je... ¿Tú crees?
 J 1ED8A0 201	Pero los clientes no<BR>siempre saben lo que<BR>quieren comprar.
 J 1ED9C8 201	¿Cómo que no?
 J 1EDAF0 201	Hay quienes aún no se<BR>han decidido.
-J 1EDC18 201	Por ejemplo, ¿qué preparar<BR>para la cena?
+J 1EDC18 201	Por ejemplo, ¿qué<BR>preparar para la cena?
 J 1EDD40 201	Nos toca aconsejarlos<BR>y elegir el producto<BR>adecuado.
-J 1EDE68 201	¿Y-yo podré hacer eso...?
-J 1EDF90 201	Además, en las mesas no<BR>cabe todo lo que tenemos.
+J 1EDE68 201	¿Y-yo podré<BR>hacer eso...?
+J 1EDF90 201	Además, en las mesas<BR>no cabe todo<BR>lo que tenemos.
 J 1EE0B8 201	Muchos se rinden si<BR>no ven lo que buscan<BR>en las mesas.
 J 1EE1E0 201	Los habituales saben<BR>que hay más. Te pedirán<BR>una espada, por ejemplo.
 J 1EE308 201	En ese caso, enséñales<BR>un objeto que les<BR>pueda gustar.
-J 1EE430 201	Ahí es donde se ve quién<BR>tiene talento para esto.
+J 1EE430 201	Ahí es donde se ve<BR>quién tiene talento<BR>para esto.
 J 1EE558 201	Q-qué difícil parece...
 J 1EE680 201	Probemos con un ejemplo.
 J 1EE7A8 201	Es como vender,<BR>con la diferencia<BR>de que tú eliges.
@@ -745,16 +745,16 @@ J 1EE9F8 201	¡Sííí!
 J 1EEC48 201	¡Bienvenida!
 J 1EED70 201	Quisiera una espada.
 J 1EEE98 201	...¿Cualquier espada<BR>sirve?
-J 1EEFC0 201	Elige la que creas que más<BR>le gustará al cliente.
+J 1EEFC0 201	Elige la que creas<BR>que más le gustará<BR>al cliente.
 J 1EF0E8 201	El aventurero llevará<BR>a la mazmorra el equipo<BR>útil que le vendas.
 J 1EF210 201	Ahorrarás espacio y ese<BR>equipo no se perderá<BR>si caen.
 J 1EF338 201	Vale la pena hacerles<BR>una rebaja si es<BR>un buen equipo.
 J 1EF460 201	Pasa lo mismo con los<BR>accesorios. Piénsalo<BR>antes de vender.
 J 1EF588 201	¿Lograré acordarme<BR>de todo?
 J 1EF6B0 201	En los detalles verás<BR>iconos que indican quién<BR>usa cada pieza.
-J 1EF7D8 201	Sigamos donde estábamos.
+J 1EF7D8 201	Sigamos donde<BR>estábamos.
 J 1EF900 201	Quisiera una espada.
-J 1EFC78 201	Eso es. Ahora sigue como<BR>en una venta normal.
+J 1EFC78 201	Eso es. Ahora sigue<BR>como en una venta<BR>normal.
 J 1EFEC8 201	¡Alguien que pidió<BR>una espada no te va<BR>a comprar eso!
 J 1F0118 201	Para terminar, hagámoslo<BR>todo de principio a fin.
 J 1F0240 201	Si logras venderme<BR>algo, habrás terminado<BR>la lección.

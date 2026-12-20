@@ -10,7 +10,7 @@ namespace RecettearES
         // Estas posiciones ASCII imprimibles no se usan en los textos visibles.
         // La fuente cambia su dibujo, sin ocupar otra columna en los menús.
         const string Letras="áéíóúüñ¿¡ÁÉÍÚ";
-        const string Casillas="[]^~_|@{}'&$`";
+        const string Casillas="[]^~_|@{}*&$`";
         internal static byte[] Codificar(string texto)
         {
             byte[] resultado=new byte[texto.Length];

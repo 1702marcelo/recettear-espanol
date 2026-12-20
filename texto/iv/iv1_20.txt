@@ -1,18 +1,18 @@
 @iv/iv1_20.ivt
 =1 28
-+msg:3:2:Qué agradable es la brisa<BR>de la noche.<KEY><W><C>
++msg:3:2:Qué agradable<BR>es la brisa de la noche.<KEY><W><C>
 =30 2
 +msg:1:1:Sí, es verdad...<KEY><C><W>
 =33 2
 +msg:3:2:Todavía no hace ni<BR>tres meses que llegué<BR>a esta ciudad.<KEY>
-+msg:3:2:Y en tan poco tiempo nos<BR>han pasado tantas cosas...<KEY><W><C>
++msg:3:2:Y en tan poco tiempo<BR>nos han pasado<BR>tantas cosas...<KEY><W><C>
 =37 2
 +msg:1:1:¡Ya lo creo! Yo nunca<BR>habría imaginado<KEY>
 +msg:1:1:que acabaría abriendo<BR>una tienda de objetos<BR>para pagar una deuda.<KEY><C><W>
 =41 3
 +msg:3:2:Cuando llegué, daba<BR>por hecho que acabarías<BR>odiándome.<KEY>
 +msg:3:2:Y, aun así, siempre<BR>confiaste en mí...<KEY>
-+msg:3:2:¿Por qué depositaste tanta<BR>confianza en mí?<KEY>
++msg:3:2:¿Por qué depositaste<BR>tanta confianza en mí?<KEY>
 +msg:3:2:¿Cómo haces para ver<BR>siempre el lado bueno<BR>de todo?<KEY><W><C>
 =50 2
 +msg:1:1:...<KEY><C><W>
@@ -22,7 +22,7 @@
 +msg:1:1:¿Quieres que te diga<BR>la verdad?<KEY>
 +msg:1:1:Cuando me vi con esa<BR>deuda enorme y tuve<BR>que abrir la tienda,<KEY>
 =60 2
-+msg:1:1:¡lo primero que pensé fue<BR>que parecía divertido!<KEY>
++msg:1:1:¡lo primero que pensé<BR>fue que parecía<BR>divertido!<KEY>
 =23 1
 +msg:1:1:Conocí a tanta gente...<BR>Cuando estaba sola,<BR>ni me lo imaginaba.<KEY>
 +msg:1:1:Llevé la tienda, fui<BR>a explorar mazmorras...<KEY>

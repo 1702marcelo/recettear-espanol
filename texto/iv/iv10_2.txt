@@ -12,17 +12,17 @@
 +msg:4:0:El propietario de la<BR>gigantesca cadena de<BR>tiendas Bicbashi...<KEY><W><C>
 =59 2
 +msg:4:19:...es mi padre. Soy<BR>Alouette, su única hija.<KEY>
-+msg:4:19:Todos me llaman "señorita<BR>Alouette",<KEY>
++msg:4:19:Todos me llaman<BR>"señorita Alouette",<KEY>
 +msg:4:19:pero a ti te concedo<BR>el privilegio de llamarme<BR>"doña Alouette".<KEY><W><C>
 =66 2
 +msg:1:1:Este... ¿Bicbashi?<KEY><W><C>
 =69 12
-+msg:0:2:Es enorme. 15 mil millones<BR>de capital y 500 mil<BR>millones de pix en ventas.<KEY><W><C>
++msg:0:2:Capital de 15 mil millones<BR>y ventas de 500 mil<BR>millones de pix.<KEY><W><C>
 =83 1
 +msg:1:1:Ah, Tear.<KEY><W><C>
 =85 1
-+msg:0:2:Vine a ver de dónde salía<BR>tanto alboroto...<KEY>
-+msg:0:2:¿Qué ocurre con Bicbashi?<KEY><W><C>
++msg:0:2:Vine a ver de dónde<BR>salía tanto alboroto...<KEY>
++msg:0:2:¿Qué ocurre<BR>con Bicbashi?<KEY><W><C>
 =83 1
 +msg:1:1:Ni idea...<KEY><W><C>
 =90 3
@@ -41,7 +41,7 @@
 +msg:1:1:...¿Un hada?<KEY><W><C>
 =137 3
 +msg:3:0:¿Qué pasa? ¿De qué te<BR>sorprendes?<KEY>
-+msg:3:0:Si tú también tienes una.<KEY><W><C>
++msg:3:0:Si tú también<BR>tienes una.<KEY><W><C>
 =142 3
 +msg:3:20:¡Soy Prime! Digamos<BR>que soy la niñera<BR>de la señorita.<KEY><W><C>
 =146 2
@@ -50,9 +50,9 @@
 +msg:1:1:Mucho gusto.<KEY><W><C>
 +msg:0:2:...<KEY><W><C>
 =21 1
-+msg:3:20:¡Encantada de conocerte a<BR>ti también, alumna modelo!<KEY><W><C>
++msg:3:20:¡Encantada de conocerte<BR>a ti también,<BR>alumna modelo!<KEY><W><C>
 =154 3
-+msg:0:2:¡¿Eh?! ...¿Lo dice por mí?<KEY><W><C>
++msg:0:2:¡¿Eh?! ...¿Lo dice<BR>por mí?<KEY><W><C>
 =158 3
 +msg:3:20:¿Y por quién va a ser?<BR>No veo a otra por aquí.<KEY><W><C>
 =162 2
@@ -68,7 +68,7 @@
 =138 1
 +msg:3:20:¡Vamos, andando!<KEY><W><C>
 =182 11
-+msg:4:19:¡Escúchame bien, Recette!<KEY>
++msg:4:19:¡Escúchame<BR>bien, Recette!<KEY>
 +msg:4:19:Que no se te suba<BR>el éxito a la cabeza.<BR>Poco te va a durar.<KEY>
 +msg:4:19:Mientras yo esté aquí...<KEY><W><C>
 =196 3

@@ -2,7 +2,7 @@
 =1 29
 +msg:3:1:Ay, ay, parece que va<BR>a llover.<KEY><W><C>
 =31 1
-+msg:1:2:Sí, volvamos cuanto antes.<KEY><W><C>
++msg:1:2:Sí, volvamos<BR>cuanto antes.<KEY><W><C>
 =33 10
 +msg:4:10:Dentro de 20 minutos<BR>caerán 15 milímetros<BR>de lluvia...<KEY><W><C>
 =44 3
@@ -16,7 +16,7 @@
 =56 2
 +msg:3:1:A mí, cuando me da<BR>frío, me duelen las<BR>articulaciones...<KEY><W><C>
 =59 2
-+msg:1:2:En tu caso es simplemente<BR>falta de ejercicio.<KEY><W><C>
++msg:1:2:En tu caso<BR>es simplemente falta<BR>de ejercicio.<KEY><W><C>
 =62 2
 +msg:3:1:Uf...<KEY><W><C>
 =65 11

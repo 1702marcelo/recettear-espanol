@@ -11,7 +11,7 @@
 =27 10
 +msg:2:14:Mmm...<KEY>
 +msg:2:14:Pensándolo bien,<BR>la plaza de noche da<BR>un poquito de miedo.<KEY>
-+msg:2:14:Dicen que por aquí<BR>aparece un espectro negro<BR>de garras enormes...<KEY><W><C>
++msg:2:14:Dicen que por aquí ronda<BR>un fantasma negro<BR>de enormes garras...<KEY><W><C>
 =40 2
 +msg:4:9:Oye, ¿tienes un<BR>momento...?<KEY><W><C>
 =43 5

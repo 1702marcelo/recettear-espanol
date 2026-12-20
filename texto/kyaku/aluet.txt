@@ -1,30 +1,30 @@
 @kyaku/aluet.txt
 =1 25
-+msg00:08:s00:Es una pena, pero te haré<BR>el favor de vendértelo.<C>Quizá le dé algo<BR>de brillo a esta tienda<BR>tan pobretona.
++msg00:08:s00:Es una pena,<BR>pero te haré el favor<BR>de vendértelo.<C>Quizá le dé algo<BR>de brillo a esta tienda<BR>tan pobretona.
 +msg01:01:s06:Vaya, qué buen artículo<BR>para ser tu tienda.
-+msg01:01:s08:Que yo venga a hacer<BR>mis compras aquí es todo<BR>un honor para ti.
++msg01:01:s08:Que yo venga a hacer<BR>mis compras aquí es<BR>todo un honor para ti.
 +msg02:01:s13:Para ser tú, Recette,<BR>no has elegido mal.
 +msg02:04:s05:Vaya, así que sí lo<BR>tenías.
-+msg03:02:s12:¿De veras me crees<BR>capaz de traer semejante<BR>baratija?
++msg03:02:s12:¿De veras me crees<BR>capaz de traer<BR>semejante baratija?
 +msg03:06:s09:Ni siquiera conoces<BR>el valor de las cosas.
-+msg03:05:s10:¡Ni sabe lo que valen<BR>las cosas! Los pobres son<BR>todo un misterio.
-+msg04:05:s06:Vaya, ¿será que no tienes<BR>ojo para estas cosas?
++msg03:05:s10:¡Ni sabe lo que valen<BR>las cosas! Los pobres<BR>son todo un misterio.
++msg04:05:s06:Vaya, ¿será<BR>que no tienes ojo<BR>para estas cosas?
 +msg04:06:s09:Ni siquiera conoces<BR>el valor de las cosas.
-+msg04:03:s10:No saber apreciar<BR>el valor de las cosas...<BR>La pobreza es un pecado.
++msg04:03:s10:No saber apreciar el<BR>valor de las cosas... La<BR>pobreza es un pecado.
 +msg05:01:s01:Bueno, así está bien.
 +msg05:01:s01:En fin... Me dignaré<BR>a aceptar.
 +msg06:06:s11:Ni hablar.
 +msg07:06:s14:¿Acaso eres tonta?
 +msg07:06:s11:Ni hablar.
 +msg08:05:s06:Vaya, parece que es<BR>demasiado para la mente<BR>del pueblo llano.
-+msg09:08:s04:Dudo mucho que una tienda<BR>como esta tenga lo<BR>que yo deseo.
++msg09:08:s04:Dudo mucho que una<BR>tienda como esta tenga<BR>lo que yo deseo.
 +msg10:02:s14:No hay nada más<BR>que hablar.
 +msg11:02:s14:No hay nada más<BR>que hablar.
 +msg12:08:s00:Podría hacerte<BR>el favor de comprar<BR><S>.
-+msg13:01:s01:Bien, me parece aceptable.
++msg13:01:s01:Bien, me parece<BR>aceptable.
 +msg15:01:s00:Deseo comprar <D1><BR><S>.<C><DA> lo<BR>quiero todo listo.
-+msg16:01:s00:Vengo a recoger mi pedido<BR>de <S>.
-+msg16:01:s05:Mi pedido de<BR><S> ya<BR>está listo, ¿verdad?
++msg16:01:s00:Vengo a recoger<BR>mi pedido de<BR><S>.
++msg16:01:s05:Mi pedido de<BR><S><BR>ya está listo, ¿verdad?
 +msg17:08:s04:Era de esperar en una<BR>tienda así.
-+msg18:02:s14:¡Mira que olvidarte de mi<BR>encargo...! ¡Qué descaro!
++msg18:02:s14:¡Mira que olvidarte<BR>de mi encargo...!<BR>¡Qué descaro!
 +msg19:03:sno:¿Qué miras? Por pura<BR>casualidad, hoy no llevo<BR>tanto encima.

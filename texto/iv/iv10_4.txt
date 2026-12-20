@@ -12,7 +12,7 @@
 +msg:4:19:...¿Qué está diciendo?<KEY>
 +msg:4:19:¡¿Que han comprado<BR>nuestra empresa?!<KEY><W><C>
 =23 1
-+msg:1:26:Sé que a ti también<BR>podría causarte problemas,<BR>pero...<KEY><W><C>
++msg:1:26:Sé que a ti también<BR>podría causarte<BR>problemas, pero...<KEY><W><C>
 =41 2
 +msg:4:19:¡No lo permitiré! ¡De<BR>ninguna manera!<KEY>
 +msg:4:19:¡Iré yo misma a poner<BR>las cosas en claro!<KEY><W><C>

@@ -4,7 +4,7 @@
 =25 3
 +msg:2:4:Qué gusto, Recette...<BR>¡Siempre tan alegre<BR>y llena de energía!<KEY><W><C>
 =29 2
-+msg:4:1:¡Sí! ¡Un buen comerciante<BR>saluda con mucha alegría<BR>y energía!<KEY><W><C>
++msg:4:1:¡Sí! ¡Un buen<BR>comerciante saluda con<BR>mucha alegría y energía!<KEY><W><C>
 =32 2
 +msg:2:4:¡Y hoy te traigo un<BR>premio por eso!<KEY><W><C>
 =35 8
@@ -51,17 +51,17 @@
 +msg:3:2:...¿Qué se trae entre<BR>manos?<KEY><W><C>
 =188 2
 +msg:2:4:Oye, Tear...<KEY>
-+msg:2:4:¿De veras te dedicas solo<BR>a cobrar deudas?<KEY><W><C>
++msg:2:4:¿De veras te dedicas<BR>solo a cobrar deudas?<KEY><W><C>
 =193 16
 +msg:3:2:...¡¿Cómo?!<KEY><W><C>
 =210 2
-+msg:2:4:No sé, me da la impresión<BR>de que andas detrás<BR>de algo más.<KEY><W><C>
++msg:2:4:No sé, me da la<BR>impresión de que andas<BR>detrás de algo más.<KEY><W><C>
 =216 2
 +msg:3:2:Pero si yo...<KEY><W><C>
 =219 3
-+msg:2:4:Si le tomas tanto cariño,<BR>luego va a doler, ¿no?<KEY>
++msg:2:4:Si le tomas tanto<BR>cariño, luego va<BR>a doler, ¿no?<KEY>
 =19 1
-+msg:2:4:Aunque mira quién habla...<KEY><W><C>
++msg:2:4:Aunque mira<BR>quién habla...<KEY><W><C>
 =227 3
 +msg:2:4:...<KEY>
 +msg:2:4:¿Puedo confiar en ti?<KEY><W><C>
@@ -73,14 +73,14 @@
 =26 1
 +msg:2:4:¿Me habré metido donde<BR>no me llaman?<KEY><W><C>
 =241 2
-+msg:3:2:Todos los clientes de esta<BR>tienda hacen lo mismo.<KEY>
++msg:3:2:Todos los clientes<BR>de esta tienda<BR>hacen lo mismo.<KEY>
 =92 1
 +msg:3:2:Esa niña...<KEY>
-+msg:3:2:Debe de tener algo que nos<BR>vuelve así a quienes<BR>la rodeamos.<KEY><W><C>
++msg:3:2:Debe de tener algo<BR>que nos vuelve así<BR>a quienes la rodeamos.<KEY><W><C>
 =32 2
 +msg:2:4:...Tienes razón.<KEY><W><C>
 =250 11
-+msg:4:1:¿Ya terminaron de hablar?<KEY><W><C>
++msg:4:1:¿Ya terminaron<BR>de hablar?<KEY><W><C>
 =25 2
 +msg:2:4:Sí, gracias. Y te la<BR>devuelvo de una pieza,<BR>como prometí.<KEY><W><C>
 =265 2

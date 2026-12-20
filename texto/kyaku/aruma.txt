@@ -34,7 +34,7 @@
 +msg13:00:s05:Entendido.
 +msg13:00:s05:Comprendido.
 +msg15:00:sno:Necesito <D1><BR><S>.<C><DA> vendré<BR>a comprar. ¿Es posible?
-+msg16:00:sno:Vengo por mi pedido<BR>de <S>.
++msg16:00:sno:Vengo por mi pedido de<BR><S>.
 +msg17:00:s01:Ya veo...
 +msg18:00:s04:No estabas el día<BR>acordado...
 +msg19:00:s02:Imposible... Dinero<BR>insuficiente.

@@ -17,7 +17,7 @@
 =56 3
 +msg:1:20:...Ah, claro.<KEY>
 +msg:1:20:La señorita... ¡Alouette<BR>me está llamando!<KEY>
-+msg:1:20:Tengo que salir de aquí...<BR>¿Pero cómo?<KEY>
++msg:1:20:Tengo que salir<BR>de aquí... ¿Pero cómo?<KEY>
 +msg:1:20:Yo sola no puedo...<KEY><W><C>
 =63 15
 +msg:1:20:¿Eh? Si es...<KEY><W><C>
@@ -30,7 +30,7 @@
 =88 1
 +msg:2:2:...<KEY><W><C>
 =7 1
-+msg:1:19:¡Tú también oyes cómo te<BR>llaman, ¿verdad?!<KEY>
++msg:1:19:¡Tú también oyes cómo<BR>te llaman, ¿verdad?!<KEY>
 +msg:1:19:¡Es la voz de la persona<BR>que tanto quieres!<KEY><W><C>
 =99 3
 +msg:3:20:¡Tear!<KEY><W><C>

@@ -4,7 +4,7 @@
 =22 1
 +msg:0:2:Tantas piedras mágicas<BR>y de semejante tamaño...<KEY><W><C>
 =24 2
-+msg:1:1:¿Vamos a subir un montón<BR>de niveles?<KEY><W><C>
++msg:1:1:¿Vamos a subir<BR>un montón de niveles?<KEY><W><C>
 =27 2
 +msg:0:2:¿Qué estás diciendo?<KEY>
 +msg:0:2:Sería imposible manejar<BR>algo así...<KEY><W><C>

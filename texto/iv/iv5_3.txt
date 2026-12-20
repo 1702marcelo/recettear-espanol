@@ -24,7 +24,7 @@
 =76 15
 +msg:2:5:Ya estás otra vez<BR>con eso...<KEY>
 =45 1
-+msg:2:5:Bueno, aunque no seas<BR>la dueña, aprende al menos<BR>a atender bien.<KEY>
++msg:2:5:Bueno, aunque no seas<BR>la dueña, aprende<BR>al menos a atender bien.<KEY>
 +msg:2:5:Porque de ahora en<BR>adelante voy a venir<BR>a menudo.<KEY><W><C>
 =95 5
 +msg:1:1:¡Jum!<KEY>

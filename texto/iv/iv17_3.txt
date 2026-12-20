@@ -4,7 +4,7 @@
 =24 2
 +msg:1:1:Alouette, te veo muy<BR>contenta.<KEY><W><C>
 =27 2
-+msg:4:19:Sí. Ahora voy a ir a comer<BR>foie gras con padre.<KEY><W><C>
++msg:4:19:Sí. Ahora voy a ir<BR>a comer foie gras<BR>con padre.<KEY><W><C>
 =30 15
 +msg:1:1:¿Qué es el "fuá gras"?<KEY><W><C>
 =46 2
@@ -21,7 +21,7 @@
 =31 1
 +msg:1:1:Ahhh... ¿Será rico?<KEY><W><C>
 =27 2
-+msg:4:19:Es un manjar de lujo. Por<BR>supuesto que es delicioso.<KEY>
++msg:4:19:Es un manjar de lujo.<BR>Por supuesto<BR>que es delicioso.<KEY>
 +msg:4:19:No tiene consistencia<BR>alguna,<KEY>
 +msg:4:19:resulta extrañamente<BR>empalagoso y grasiento...<KEY>
 +msg:4:19:Una exquisitez sin igual.<KEY><W><C>

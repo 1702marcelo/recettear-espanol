@@ -25,7 +25,7 @@
 =76 2
 +msg:1:1:¿Eh?<KEY><W><C>
 =79 2
-+msg:4:9:¡No puedo permitir que se<BR>sigan entrometiendo<BR>en mis planes!<KEY><W><C>
++msg:4:9:¡No puedo permitir que<BR>se sigan entrometiendo<BR>en mis planes!<KEY><W><C>
 =82 7
 +msg:1:1:¡G-Griff!<KEY><W><C>
 +msg:0:2:¡Cuidado! ¡Apártate!<KEY><W><C>

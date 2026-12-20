@@ -13,7 +13,7 @@
 +msg:1:1:¡Ah! Qué bien se llevan<BR>esas hermanas.<KEY><W><C>
 =56 2
 +msg:1:1:...Oye, Tear.<KEY>
-+msg:1:1:¿Cómo crees que nos verá<BR>la gente a nosotras?<KEY><W><C>
++msg:1:1:¿Cómo crees<BR>que nos verá la gente<BR>a nosotras?<KEY><W><C>
 =4 1
 +msg:0:2:¿Cómo que cómo?<KEY><W><C>
 =53 2
@@ -22,18 +22,18 @@
 +msg:0:2:Lo dudo bastante. Soy<BR>un hada, para empezar.<KEY><W><C>
 =68 2
 +msg:1:1:Ah, claro...<KEY>
-+msg:1:1:Pero me haría un poquito<BR>de ilusión que nos<BR>vieran así.<KEY><W><C>
++msg:1:1:Pero me haría<BR>un poquito de ilusión<BR>que nos vieran así.<KEY><W><C>
 =72 2
 +msg:0:2:¿De veras?<KEY><W><C>
 =53 2
-+msg:1:1:¡Como yo soy más grande,<BR>sería la hermana mayor!<KEY><W><C>
++msg:1:1:¡Como yo soy<BR>más grande, sería<BR>la hermana mayor!<KEY><W><C>
 =78 2
 +msg:0:2:...¡¿Cómo te atreves<BR>a decir semejante<BR>disparate?!<KEY><W><C>
 =68 2
 +msg:1:1:Mmm... Entonces, ¿la<BR>hermana mayor serías<BR>tú, Tear?<KEY>
 =54 1
 +msg:1:1:Pues así también me<BR>gusta...<KEY>
-+msg:1:1:¿Verdad que sí, hermanita?<KEY><W><C>
++msg:1:1:¿Verdad que sí,<BR>hermanita?<KEY><W><C>
 =87 2
 +msg:0:2:Si sigues diciendo<BR>tonterías, me voy sin ti.<KEY><W><C>
 =90 7

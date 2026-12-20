@@ -4,7 +4,7 @@
 =24 3
 +msg:1:1:¡Ah, Elan! ¡Así que vino<BR>a visitarnos!<KEY><W><C>
 =21 1
-+msg:4:7:No creo que pueda comprar<BR>nada muy caro, pero...<KEY><W><C>
++msg:4:7:No creo que pueda<BR>comprar nada<BR>muy caro, pero...<KEY><W><C>
 =3 1
 +msg:1:1:No importa. Mirar es<BR>gratis.<KEY><W><C>
 =32 2
@@ -19,9 +19,9 @@
 +msg:1:1:Tear, él es Elan,<BR>el aventurero.<KEY><W><C>
 +msg:0:2:En este establecimiento<BR>no se fía. ¿Lo sabía?<KEY><W><C>
 =71 16
-+msg:4:7:Ay, caray... ¿Me viste<BR>aquella vez en la taberna?<KEY>
++msg:4:7:Ay, caray...<BR>¿Me viste aquella vez<BR>en la taberna?<KEY>
 =9 1
-+msg:4:7:Aquí voy a pagar como se<BR>debe, tranquila.<KEY><W><C>
++msg:4:7:Aquí voy a pagar<BR>como se debe, tranquila.<KEY><W><C>
 =90 2
 +msg:0:2:En ese caso, no hay<BR>problema. ¡Bienvenido<BR>a Recettear!<KEY><W><C>
 =93 2

@@ -1,10 +1,10 @@
 @iv/iv1_25.ivt
 =1 6
-+msg:2:11:Al subir tu nivel<BR>mercantil podrás fusionar<BR>objetos en el gremio.<KEY>
++msg:2:11:Con más nivel mercantil<BR>podrás fusionar<BR>objetos en el gremio.<KEY>
 +msg:2:11:Muchos objetos solo<BR>se consiguen así.<BR>¡Sácale provecho!<KEY>
 +msg:2:11:Si los materiales llevan<BR>números como "+2",<BR>el resultado mejora.<KEY>
 +msg:2:11:Eso sí, la fusión<BR>elige por su cuenta la<BR>combinación más potente.<KEY>
-+msg:2:11:Cuanto mayor sea el número<BR>tras el "+", más fuerte<BR>será el objeto.<KEY>
++msg:2:11:Cuanto mayor sea el<BR>número tras el "+", más<BR>fuerte será el objeto.<KEY>
 +msg:2:11:Y al venderlo te<BR>ganarás más fácilmente<BR>la confianza del cliente.<KEY>
 +msg:2:11:A medida que suba tu<BR>nivel mercantil, habrá<BR>más fusiones.<KEY><W><C>
 =23 1

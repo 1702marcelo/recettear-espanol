@@ -10,12 +10,12 @@
 +msg:2:22:Tengo la costumbre de<BR>salir a pasear los días<BR>lindos como hoy.<KEY>
 +msg:2:22:Cuando me da el sol,<BR>me salta el corazón<BR>de alegría.<KEY><W><C>
 =45 2
-+msg:0:2:En efecto, qué agradables<BR>son los días soleados.<KEY>
++msg:0:2:En efecto,<BR>qué agradables son<BR>los días soleados.<KEY>
 =53 1
 +msg:0:2:Entonces, ¿no sale<BR>de paseo cuando hace<BR>mal tiempo?<KEY><W><C>
 =49 2
-+msg:2:22:Qué va. Cuando llueve<BR>también tengo la costumbre<BR>de salir a pasear.<KEY>
-+msg:2:22:Es divertido ver la ciudad<BR>tan distinta de cuando<BR>hace sol.<KEY><W><C>
++msg:2:22:Qué va. Doy mi paseo<BR>de todos los días,<BR>llueva o no.<KEY>
++msg:2:22:Es divertido ver<BR>la ciudad tan distinta<BR>de cuando hace sol.<KEY><W><C>
 =34 1
 =3 1
 +msg:0:2:O sea que... ¿sale<BR>a pasear todos los días?<KEY><W><C>

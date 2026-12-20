@@ -8,7 +8,7 @@
 +msg:4:19:¿Tú también estás<BR>explorando la mazmorra?<KEY>
 +msg:4:19:¿Con un acompañante<BR>de tan poca monta?<KEY><W><C>
 =31 22
-+msg:1:1:¡Jum! ¡Nada de poca monta!<KEY><W><C>
++msg:1:1:¡Jum! ¡Nada<BR>de poca monta!<KEY><W><C>
 =55 2
 +msg:4:19:Bueno, supongo que<BR>para alguien como tú<BR>es lo adecuado.<KEY>
 =59 1

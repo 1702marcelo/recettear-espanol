@@ -8,7 +8,7 @@ namespace RecettearES
 {
     internal sealed class Instalacion
     {
-        const string Copia="Recettear-ES.respaldo";
+        internal const string Copia="Recettear-ES.respaldo";
         const string Indice="archivos.sha256";
         const string Formato="Recettear-ES/1 ";
         readonly string juego,raiz,respaldo;
@@ -145,16 +145,20 @@ namespace RecettearES
             Console.WriteLine("Parche {0} instalado. Los {1} archivos en español y los {1} originales del respaldo coinciden con sus sumas SHA-256.",version,n);
         }
 
-        internal void Jugar()
+        internal void ComprobarSesion()
         {
             if(!Directory.Exists(respaldo))
                 throw new InvalidOperationException("Usa Instalar.cmd antes de empezar a jugar en español.");
             Huellas.VerificarParche(raiz);
             ComprobarBase();
             LeerRespaldo();
-            if(version!=Programa.Version)throw new InvalidOperationException("Usa Jugar.cmd del parche instalado.");
+            if(version!=Programa.Version)throw new InvalidOperationException("Usa la carpeta de la versión instalada. Si actualizaste el parche, revisa el parámetro de Steam.");
             ExigirEstado(despues);
-            Etiquetas.Jugar(juego,raiz);
+        }
+        internal void Jugar(bool desdeSteam=false)
+        {
+            ComprobarSesion();
+            Etiquetas.Jugar(juego,raiz,desdeSteam);
         }
 
         internal void CrearLectura()
@@ -169,20 +173,20 @@ namespace RecettearES
             Lectura.Crear(juego,raiz);
         }
 
-        void Preparar(string etapa)
+        void Preparar(string etapa,bool actualizar=false)
         {
             Console.WriteLine("Traduciendo el configurador y verificando las etiquetas de los menús…");
             Etiquetas.Validar(juego,raiz);
-            byte[] config=Interfaz.Configurar(File.ReadAllBytes(EnJuego("custom.exe")),raiz);
+            byte[] config=Interfaz.Configurar(File.ReadAllBytes(actualizar?EnCopia("custom.exe"):EnJuego("custom.exe")),raiz);
             File.WriteAllBytes(Path.Combine(etapa,"custom.exe"),config);
-            var edicion=new Edicion(juego);
+            var edicion=new Edicion(juego,actualizar?EnCopia("bmpdata.bin"):EnJuego("bmpdata.bin"));
             Fuente.Ampliar(edicion);
             Textos.Aplicar(edicion,raiz);
             Rotulos.Componer(edicion,raiz);
             if(edicion.cambios.Count!=400)throw new InvalidDataException("Faltan recursos.");
             Console.WriteLine("Empaquetando y comprobando los recursos de la traducción…");
             File.WriteAllBytes(Path.Combine(etapa,"bmpdata.bin"),edicion.Empaquetar());
-            var fotos=Pelicula.Crear(EnJuego("recet_op.wmv"),Path.Combine(etapa,"recet_op.wmv"),edicion.cambios["bmp/choushuu.tga"]);
+            var fotos=Pelicula.Crear(actualizar?EnCopia("recet_op.wmv"):EnJuego("recet_op.wmv"),Path.Combine(etapa,"recet_op.wmv"),edicion.cambios["bmp/choushuu.tga"]);
             Console.WriteLine("Preparando el manual en español…");
             Manual.Crear(raiz,juego,etapa,fotos);
         }
@@ -304,24 +308,57 @@ namespace RecettearES
             Directory.CreateDirectory(ruta);
             return ruta;
         }
-        internal void Instalar(bool automatico)
+        // Preparar con los originales antes de retirar la versión anterior.
+        // De este modo, un error de composición o del codificador de vídeo
+        // deja la instalación activa y sus copias exactamente como estaban.
+        void Actualizar()
+        {
+            string etapa=NuevaEtapa();
+            try
+            {
+                Preparar(etapa,true);
+                Steam.Cerrado(juego);
+                ComprobarBase();
+                ExigirEstado(despues);
+                foreach(string id in archivos)Coincide(EnCopia(id),antes[id]);
+                Restaurar(true);
+                Originales();
+                despues.Clear();
+                CrearRespaldo(etapa);
+                Aplicar(etapa,antes,despues);
+                Console.WriteLine("Actualización instalada. Puedes iniciar desde Steam con el parámetro de lanzamiento o usar Jugar.cmd.");
+            }
+            catch(RecuperacionException){etapa=null;throw;}
+            finally {if(etapa!=null)Limpiar(etapa);}
+        }
+        internal bool Instalar(bool automatico)
         {
             if(Directory.Exists(respaldo))
             {
                 Verificar();
-                if(Traducidos(EstadoActual())==archivos.Count && version==Programa.Version)
+                if(Traducidos(EstadoActual())!=archivos.Count)
+                    throw new InvalidOperationException("Usa Restaurar.cmd antes de instalar otra vez.");
+                if(version==Programa.Version)
+                {
                     Console.WriteLine("Esta versión ya está instalada. No hay cambios.");
-                else throw new InvalidOperationException("Usa Restaurar.cmd antes de instalar otra vez.");
-                return;
+                    return true;
+                }
+                if(version!="1.0.0")throw new InvalidOperationException("Usa Restaurar.cmd antes de cambiar de versión.");
+                Steam.Cerrado(juego);
+                Console.WriteLine("Se actualizará 1.0.0 a "+Programa.Version+" sin tocar partidas ni preferencias.");
+                Console.WriteLine("Primero se preparará el nuevo parche. El respaldo original se comprobará antes de cambiar de versión.");
+                if(!Aceptar(automatico)){Console.WriteLine("Actualización cancelada.");return false;}
+                Actualizar();
+                return true;
             }
             Steam.Cerrado(juego);
             Huellas.VerificarParche(raiz);
             Originales();
             Console.WriteLine("Se traducirán los recursos, el configurador, la introducción y el manual.");
-            Console.WriteLine("Jugar.cmd iniciará el juego por Steam y traducirá las etiquetas de esa sesión en memoria.");
+            Console.WriteLine("Jugar.cmd o la opción de Steam traducirán las etiquetas de cada sesión en memoria.");
             Console.WriteLine("El archivo recettear.exe se conserva intacto.");
             Console.WriteLine("Los originales se conservarán en {0}. Las partidas y los ajustes se mantienen.",Copia);
-            if(!Aceptar(automatico)){Console.WriteLine("Instalación cancelada.");return;}
+            if(!Aceptar(automatico)){Console.WriteLine("Instalación cancelada.");return false;}
             string etapa=NuevaEtapa();
             try
             {
@@ -333,12 +370,13 @@ namespace RecettearES
                 CrearRespaldo(etapa);
                 Console.WriteLine("Instalando y comprobando el resultado…");
                 Aplicar(etapa,antes,despues);
-                Console.WriteLine("Parche instalado. Abre Jugar.cmd en cada partida y deja el idioma de Steam en inglés.");
+                Console.WriteLine("Parche instalado. Mantén la edición inglesa en Steam y usa Jugar.cmd o el parámetro de lanzamiento.");
                 Console.WriteLine("Puedes consultar manual\\manual.htm en la carpeta del juego.");
                 Console.WriteLine("Lectura.cmd crea documentos opcionales para consultar con un lector de pantalla.");
             }
             catch(RecuperacionException){etapa=null;throw;}
             finally {if(etapa!=null)Limpiar(etapa);}
+            return true;
         }
         internal void Restaurar(bool automatico)
         {

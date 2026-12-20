@@ -1,11 +1,11 @@
 @iv/iv1_10.ivt
 =1 6
-+msg:2:11:Un gremio viene a ser una<BR>asociación de ayuda mutua.<KEY>
++msg:2:11:Un gremio viene<BR>a ser una asociación<BR>de ayuda mutua.<KEY>
 +msg:2:11:Los precios varían<BR>de una tienda a otra.<KEY>
-+msg:2:11:Y si no sabes cuál es<BR>el precio base, mal puedes<BR>hacer negocios, ¿no?<KEY>
++msg:2:11:Y si no sabes cuál es el<BR>precio base, mal puedes<BR>hacer negocios, ¿no?<KEY>
 +msg:2:11:El Gremio de Mercaderes<BR>se encarga de eso y<BR>estabiliza los precios.<KEY>
 +msg:2:11:Por eso, para poner<BR>un negocio hay que<BR>inscribirse aquí.<KEY>
 +msg:2:11:Recettear ya está<BR>inscrita, por supuesto.<KEY>
-+msg:2:11:Ser miembro tiene<BR>sus ventajas. Puedes<BR>abastecerte en el gremio.<KEY>
++msg:2:11:Ser socio tiene<BR>ventajas. Puedes<BR>comprar en el gremio.<KEY>
 +msg:2:11:Para eso estamos los<BR>mercaderes. ¡Aprovecha<BR>sin miedo!<KEY><W><C>
 =20 1

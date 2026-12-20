@@ -10,7 +10,7 @@
 =39 2
 +msg:5:1:¿Qué pasa? Qué serio<BR>viene hoy...<KEY>
 =42 1
-+msg:5:1:¿N-no será que viene<BR>a pedirme la mano de Tear?<KEY><W><C>
++msg:5:1:¿N-no será que viene<BR>a pedirme la mano<BR>de Tear?<KEY><W><C>
 =45 4
 +msg:4:9:...¿De qué hablas?<KEY><W><C>
 =50 2
@@ -21,7 +21,7 @@
 +msg:5:1:¡¿Eh?! ...¡¿Quééé?!<KEY><W><C>
 =69 2
 +msg:4:9:¿Por qué te sorprende<BR>tanto...?<KEY>
-+msg:4:9:¿Acaso esto no es "algo<BR>que se da a los humanos"?<KEY>
++msg:4:9:¿Acaso esto no<BR>es "algo que se da<BR>a los humanos"?<KEY>
 +msg:4:9:Eso me dijo la mujer<BR>que se pasa el día<BR>en la taberna...<KEY><W><C>
 =28 1
 +msg:5:1:Pero... Griff,<BR>¡¿cuándo entró al Gremio<BR>de Aventureros?!<KEY><W><C>
@@ -48,7 +48,7 @@
 =119 6
 +msg:5:1:Muchas gracias, Griff.<KEY><W><C>
 =33 2
-+msg:4:9:Jum... ¡No necesito que me<BR>des las gracias!<KEY><W><C>
++msg:4:9:Jum... ¡No necesito<BR>que me des las gracias!<KEY><W><C>
 =110 2
 +msg:5:1:...<KEY>
 =16 1

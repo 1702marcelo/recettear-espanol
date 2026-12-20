@@ -16,19 +16,19 @@
 =64 16
 +msg:2:5:Qué remedio... La verdad,<BR>hay materiales difíciles<BR>de conseguir.<KEY>
 +msg:2:5:El hígado de un limo<BR>común será muy pequeño.<BR>Necesitas uno grande.<KEY>
-+msg:2:5:Para el ala de murciélago,<BR>acaba con uno de esos<BR>ojos voladores.<KEY>
-+msg:2:5:A las ratas gigantes y a<BR>los kobolds les encanta<BR>el carbón ritual.<KEY><W><C>
++msg:2:5:¿El ala de murciélago?<BR>Mata a uno de esos<BR>ojos voladores.<KEY>
++msg:2:5:A las ratas gigantes<BR>y a los kobolds les<BR>encanta el carbón ritual.<KEY><W><C>
 =85 2
 +msg:1:1:¿Kobolds?<KEY><W><C>
 =88 2
-+msg:2:5:¿No has visto unos<BR>monstruos como perros<BR>que a veces tiran piedras?<KEY>
++msg:2:5:¿Viste esos monstruos<BR>como perros que a veces<BR>tiran piedras?<KEY>
 +msg:2:5:Esos son kobolds.<BR>Según la tradición,<BR>son espíritus menores.<KEY><W><C>
 =92 3
 +msg:1:1:Ah, conque eso son...<KEY><W><C>
 =64 2
-+msg:2:5:Todo aventurero sabe eso,<BR>pero en fin...<KEY>
++msg:2:5:Todo aventurero sabe<BR>eso, pero en fin...<KEY>
 =89 1
 +msg:2:5:Yo también tengo cosas<BR>que hacer. Date prisa,<BR>¿quieres?<KEY><W><C>
 =104 5
-+msg:1:1:¡Grrr! ¡Qué rabia no poder<BR>contestarle nada!<KEY><W><C>
++msg:1:1:¡Grrr! ¡Qué rabia no<BR>poder contestarle nada!<KEY><W><C>
 =110 4

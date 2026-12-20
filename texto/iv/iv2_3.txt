@@ -10,7 +10,7 @@
 +msg:3:2:¿Adónde se habrá ido<BR>mientras tanto?<KEY>
 +msg:3:2:Por mucho que haya<BR>que saldar la deuda,<BR>pedirle de repente<KEY>
 +msg:3:2:que abra una tienda...<BR>¿No habré sido demasiado<BR>exigente?<KEY>
-+msg:3:2:La pobre estaba bastante<BR>desconcertada.<KEY>
++msg:3:2:La pobre estaba<BR>bastante desconcertada.<KEY>
 +msg:3:2:...<KEY><W><C>
 =67 32
 +msg:3:2:¿Eh? Pero si está ahí...<KEY><W><C>
@@ -22,11 +22,11 @@
 +msg:3:2:...¿Y eso qué es?<KEY><W><C>
 =27 1
 +msg:1:1:¡El letrero de la tienda!<BR>¿A que quedó lindo?<KEY>
-+msg:1:1:Es que sin uno de estos,<BR>una tienda no parece<BR>una tienda.<KEY><C><W>
++msg:1:1:Es que sin uno<BR>de estos, una tienda<BR>no parece una tienda.<KEY><C><W>
 =21 1
-+msg:3:2:Sí, bueno... Vaya, qué<BR>hábil eres con las manos.<KEY><W><C>
++msg:3:2:Sí, bueno... Vaya,<BR>qué hábil eres<BR>con las manos.<KEY><W><C>
 =184 2
-+msg:1:1:Je, je. Se me dan bastante<BR>bien las manualidades.<KEY><C><W>
++msg:1:1:Je, je. Se me dan<BR>bastante bien<BR>las manualidades.<KEY><C><W>
 =187 2
 +msg:3:2:...Sin duda es un letrero<BR>magnífico, pero...<KEY><W><C>
 =190 14
@@ -35,11 +35,11 @@
 +msg:3:2:El nombre de la tienda...<BR>¿De veras quieres<BR>llamarla así?<KEY><W><C>
 =207 19
 +msg:1:1:"Recette" y "Tear"<BR>juntas... ¡"Recettear"!<KEY>
-+msg:1:1:¿A que es un buen nombre?<KEY><W><C>
++msg:1:1:¿A que es un buen<BR>nombre?<KEY><W><C>
 =21 1
 +msg:3:2:Pero es que yo...<KEY><W><C>
 =231 8
-+msg:1:1:Las que vamos a abrir<BR>esta tienda somos las dos,<BR>¿verdad?<KEY>
++msg:1:1:Las que vamos a abrir<BR>esta tienda somos<BR>las dos, ¿verdad?<KEY>
 +msg:1:1:Le puse ese nombre<BR>para que siempre nos<BR>acordemos de eso.<KEY>
 =241 1
 +msg:1:1:...¿No te gusta?<KEY><C><W>

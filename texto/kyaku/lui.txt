@@ -1,15 +1,15 @@
 @kyaku/lui.txt
 =1 41
 +msg00:00:s02:Oye, esto de aquí,<BR>¿me lo compras?
-+msg00:03:s03:Este mes estoy en apuros.<BR>¿Me compras esto?
++msg00:03:s03:Este mes estoy<BR>en apuros.<BR>¿Me compras esto?
 +msg00:03:s02:Le tenía cariño, pero<BR>la necesidad aprieta.
 +msg00:00:s02:¿Se puede vender esto?
 +msg00:04:s07:¡Es una reliquia<BR>de mi familia!
 +msg00:02:s02:...Ya no me hace<BR>falta esto.
 +msg00:03:s02:Me da un poco de pena<BR>venderlo...
 +msg00:00:s07:Mira lo que encontré<BR>en una mazmorra.
-+msg00:00:s06:Lo recogí en una mazmorra.
-+msg00:00:s02:Me apareció esto mientras<BR>limpiaba.
++msg00:00:s06:Lo recogí<BR>en una mazmorra.
++msg00:00:s02:Me apareció esto<BR>mientras limpiaba.
 +msg00:01:s06:Esto me lo traje<BR>de una mazmorra.
 +msg00:04:s07:¡Creo que esto es todo<BR>un hallazgo!
 +msg01:01:s08:¡Oh, dame esto!
@@ -19,7 +19,7 @@
 +msg01:04:s10:¡Justo lo que estaba<BR>buscando!
 +msg01:00:s16:Lo estuve buscando.<BR>¿De veras lo vendes?
 +msg01:02:s08:Este mes ando corto,<BR>pero... ¡quiero esto!
-+msg01:03:s11:Tenías que tenerlo justo<BR>cuando no tengo dinero...
++msg01:03:s11:Tenías que tenerlo<BR>justo cuando no<BR>tengo dinero...
 +msg01:03:s11:Siempre se me antojan<BR>cosas cuando estoy<BR>sin un pix...
 +msg01:01:s08:¡Buenas! Me llevo eso.
 +msg01:00:s16:¡Oye, oye! ¿En serio<BR>vendes esto?
@@ -27,24 +27,24 @@
 +msg01:04:s10:Así que lo vendían aquí...
 +msg01:04:s10:¡Ohhh! ¡Esto es lo<BR>que quería!
 +msg01:02:s08:¡Es la leyenda hecha<BR>realidad! ¡¡Por favor,<BR>véndemelo!!
-+msg02:04:s05:Me gusta, ¿cuánto cuesta?
++msg02:04:s05:Me gusta,<BR>¿cuánto cuesta?
 +msg02:04:s09:¡Eso, eso! ¿Cuánto sale?
 +msg02:04:s05:¡Ohhh! ¡Qué bueno!<BR>¿Cuánto cuesta?
-+msg02:01:s12:Una apuesta segura, ¿eh?<BR>¿Cuánto sale?
++msg02:01:s12:Una apuesta segura,<BR>¿eh? ¿Cuánto sale?
 +msg02:01:s12:Sí, eso está bien.<BR>¿Cuánto cuesta?
-+msg02:00:s13:Bueno, con eso me arreglo.<BR>¿Cuánto?
++msg02:00:s13:Bueno, con eso me<BR>arreglo. ¿Cuánto?
 +msg02:01:s12:¡Vaya, sí que tienes<BR>cosas buenas!
 +msg02:01:s12:¡Si tú lo recomiendas,<BR>Recette, me lo llevo!
-+msg02:00:s13:¿Eso...? Bueno, está bien.
++msg02:00:s13:¿Eso...? Bueno,<BR>está bien.
 +msg03:03:s14:¿Eh...? ¿No me das<BR>un poquito más?
-+msg03:03:s18:Oye, oye. ¿Tan poco vale?
++msg03:03:s18:Oye, oye.<BR>¿Tan poco vale?
 +msg03:02:s15:¡Un poquito más!
 +msg03:04:s16:Ja, ja, ja... Qué broma<BR>de mal gusto...
 +msg03:02:s17:¡Todavía no! ¡No voy<BR>a ceder tan fácil!
 +msg03:03:s17:No estoy conforme<BR>con ese precio.
 +msg03:02:s17:¡Todavía no! ¡Sé que<BR>puedes subir más!
 +msg03:03:s18:Me dijeron que valía<BR>bastante.
-+msg03:02:s17:¡Mi alma me dice que esto<BR>vale mucho más!
++msg03:02:s17:¡Mi alma me dice que<BR>esto vale mucho más!
 +msg03:03:s03:Mi abuelita, que en paz<BR>descanse, decía que esto<BR>era valioso.
 +msg04:03:s19:...Espera, eso está<BR>caro, ¿no?
 +msg04:03:s18:Oye, oye. ¿Tanto cuesta?
@@ -63,23 +63,23 @@
 +msg05:01:s23:Contigo no hay quien<BR>pueda, Recette. Está<BR>bien, acepto.
 +msg05:00:s24:Mmm... Bueno, eso será,<BR>más o menos...
 +msg05:00:s24:Un precio razonable...<BR>supongo.
-+msg06:02:s25:¡¿Cómo quieres que pague<BR>semejante precio?!
++msg06:02:s25:¡¿Cómo quieres que<BR>pague semejante precio?!
 +msg06:03:s25:¡Sabes que no tengo<BR>tanto dinero!
 +msg06:03:s25:...Me es imposible.
 +msg06:03:s26:Ay... Ya me parecía<BR>que no iba a poder.
 +msg06:03:s26:Mejor me voy a casa<BR>por hoy.
-+msg06:03:s26:La verdad, ya me imaginaba<BR>que no podría...
++msg06:03:s26:La verdad,<BR>ya me imaginaba<BR>que no podría...
 +msg07:04:s25:¡Bien! Olvidemos esta<BR>conversación...
 +msg07:03:s25:A ese precio no te lo<BR>puedo vender...
-+msg07:02:s25:¡Está bien que sea barato,<BR>pero esto ya es demasiado!
-+msg07:00:s26:Buscaré una tienda donde<BR>me paguen más.
++msg07:02:s25:¡Está bien que sea<BR>barato, pero esto<BR>ya es demasiado!
++msg07:00:s26:Buscaré una tienda<BR>donde me paguen más.
 +msg08:00:s27:Mmm, no era eso lo<BR>que buscaba.
 +msg08:00:s28:Eso no me hace mucha<BR>falta.
 +msg08:00:s27:Creía que tú sí me<BR>entenderías.
 +msg08:00:s28:No era algo de ese tipo.
 +msg08:00:s28:Eso no lo quiero.
-+msg08:00:s29:¿Me escuchaste bien cuando<BR>te dije lo que quería?
-+msg08:00:s29:No... Eso no es, ¿verdad?
++msg08:00:s29:¿Me escuchaste<BR>bien cuando te dije<BR>lo que quería?
++msg08:00:s29:No... Eso no<BR>es, ¿verdad?
 +msg09:00:s31:Ya veo. Perdona<BR>la molestia.
 +msg09:00:s31:¿No hay?
 +msg09:00:s32:Si no tienes, qué se<BR>le va a hacer...
@@ -88,25 +88,25 @@
 +msg10:00:s33:Qué remedio. Iré a una<BR>tienda más barata.
 +msg10:03:s33:Tendré que buscar una<BR>tienda más barata...
 +msg10:00:s33:Por más que insista,<BR>nada, ¿eh? Voy a probar<BR>en otro lado.
-+msg10:00:s32:Me parece que seguir aquí<BR>es perder el tiempo.
-+msg11:00:s33:Iré a donde me paguen más.
++msg10:00:s32:Me parece que seguir<BR>aquí es perder<BR>el tiempo.
++msg11:00:s33:Iré a donde<BR>me paguen más.
 +msg11:03:s33:A buscar una tienda<BR>que me pague más...
 +msg11:00:s33:Por más que insista,<BR>nada, ¿eh? Voy a probar<BR>en otro lado.
-+msg11:00:s32:Me parece que seguir aquí<BR>es perder el tiempo.
++msg11:00:s32:Me parece que seguir<BR>aquí es perder<BR>el tiempo.
 +msg12:00:s35:Quería comprar<BR><S>.
 +msg12:00:s34:¿Tendrás<BR><S>?
 +msg12:00:s35:¿Me venderías<BR><S>?
 +msg12:00:s34:¿No tienes<BR><S>?
 +msg13:04:s21:¡Muy bien! Acepto ese<BR>precio.
-+msg13:04:s22:¡Me salvaste! Con esto voy<BR>a poder arreglármelas.
-+msg13:00:s23:Supongo que eso está bien.
++msg13:04:s22:¡Me salvaste!<BR>Con esto voy<BR>a poder arreglármelas.
++msg13:00:s23:Supongo<BR>que eso está bien.
 +msg13:01:s22:Me diste más de lo<BR>que esperaba.
-+msg13:04:s21:¡A ese precio te lo vendo!
++msg13:04:s21:¡A ese precio<BR>te lo vendo!
 +msg13:04:s21:¡Sí! Eso me parece bien.
 +msg13:00:s23:Mmm... Bueno, eso será,<BR>más o menos...
 +msg13:00:s23:Un precio razonable...<BR>supongo.
-+msg15:00:s04:Quiero <D1><BR><S>.<C><DA> vengo a<BR>comprar. ¿Me lo preparas?
-+msg16:01:s01:¿Está listo mi pedido<BR>de <S>?
++msg15:00:s04:Quiero <D1><BR><S>.<C><DA><BR>vengo a comprar.<BR>¿Me lo preparas?
++msg16:01:s01:¿Está listo mi pedido de<BR><S>?
 +msg16:04:s01:¡Buenas! Vengo<BR>por mi pedido de<BR><S>.
 +msg17:03:s11:Ya veo... Qué problema.
 +msg18:03:s32:¡Si te hice un encargo,<BR>tienes que estar<BR>en la tiendaaa!

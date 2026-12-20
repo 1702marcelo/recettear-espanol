@@ -21,8 +21,8 @@
 =31 2
 +msg:2:14:Ja, ja, ja... Dicho<BR>así, me da un poco<BR>de vergüenza.<KEY><W><C>
 =3 1
-+msg:0:2:...De todas formas, por la<BR>noche refresca bastante.<KEY>
-+msg:0:2:Tenga mucho cuidado de no<BR>resfriarse, por favor.<KEY><W><C>
++msg:0:2:...De todas formas,<BR>por la noche<BR>refresca bastante.<KEY>
++msg:0:2:Tenga mucho cuidado<BR>de no resfriarse,<BR>por favor.<KEY><W><C>
 =54 2
 +msg:2:14:Gracias. Tendré cuidado.<KEY><W><C>
 =73 8

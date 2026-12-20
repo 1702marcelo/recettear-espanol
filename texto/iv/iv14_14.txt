@@ -11,7 +11,7 @@
 +msg:0:2:Qué sorpresa.<KEY><W><C>
 +msg:1:1:¡Qué sorpresaaa!<KEY><W><C>
 =28 2
-+msg:2:03:Por ahora recé para que me<BR>caiga algo de comer.<KEY><W><C>
++msg:2:03:Por ahora recé para que<BR>me caiga algo de comer.<KEY><W><C>
 =47 16
 +msg:0:2:...¿Para eso sirve<BR>también la iglesia?<KEY><W><C>
 =64 3

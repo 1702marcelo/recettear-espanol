@@ -7,12 +7,13 @@ namespace RecettearES
 {
     internal static class Programa
     {
-        internal const string Version="1.0.0";
+        internal const string Version="1.1.0";
         static void Ayuda()
         {
             Console.WriteLine("Instalar.cmd [carpeta] [--si]");
             Console.WriteLine("Verificar.cmd [carpeta]");
             Console.WriteLine("Jugar.cmd [carpeta]");
+            Console.WriteLine("Steam.cmd [carpeta]");
             Console.WriteLine("Lectura.cmd [carpeta]");
             Console.WriteLine("Restaurar.cmd [carpeta] [--si]");
             Console.WriteLine("Si no indicas una carpeta se buscará el juego en Steam. Escribe entre comillas las rutas con espacios.");
@@ -41,13 +42,19 @@ namespace RecettearES
                 Console.WriteLine("Carpeta del juego");
                 Console.WriteLine(juego);
                 bool nuevo;
-                using(var unico=new Mutex(true,@"Local\RecettearES_Instalacion_70400",out nuevo))
+                using(var unico=new Mutex(true,InicioSteam.Unico,out nuevo))
                 {
                     if(!nuevo)throw new InvalidOperationException("Ya se está ejecutando otra operación de este parche.");
                     var instalacion=new Instalacion(juego,raiz);
                     switch(tarea)
                     {
-                        case "instalar": instalacion.Instalar(automatico);break;
+                        case "instalar":
+                            if(instalacion.Instalar(automatico))InicioSteam.Instrucciones();
+                            break;
+                        case "steam":
+                            instalacion.ComprobarSesion();
+                            InicioSteam.Instrucciones();
+                            break;
                         case "verificar": instalacion.Verificar();break;
                         case "jugar": instalacion.Jugar();break;
                         case "lectura": instalacion.CrearLectura();break;

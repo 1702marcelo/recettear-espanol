@@ -18,7 +18,7 @@
 =77 15
 +msg:2:0:Uf...<KEY>
 =93 1
-+msg:2:0:Que una enana como esta<BR>venga a hablarme con tanta<BR>confianza...<KEY><W><C>
++msg:2:0:Que una enana como<BR>esta venga a hablarme<BR>con tanta confianza...<KEY><W><C>
 =95 3
 +msg:2:0:...Hoy no es mi día.<KEY><W><C>
 =99 27

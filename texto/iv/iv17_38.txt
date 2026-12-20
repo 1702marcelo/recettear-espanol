@@ -4,12 +4,12 @@
 =31 1
 +msg:1:1:¿Eh? ¿Hoy viniste sola?<BR>¿Y Alouette?<KEY><W><C>
 =33 2
-+msg:2:20:Tampoco estamos pegadas<BR>todo el santo día, ¿sabes?<KEY><W><C>
++msg:2:20:Tampoco estamos<BR>pegadas todo el santo<BR>día, ¿sabes?<KEY><W><C>
 =36 3
 +msg:1:1:¿Ah, no?<KEY><W><C>
 =40 2
-+msg:2:20:Conozco a la señorita<BR>desde niña. Antes éramos<BR>inseparables,<KEY>
-+msg:2:20:pero bueno... eso no puede<BR>durar para siempre.<KEY><W><C>
++msg:2:20:Conozco a la señorita<BR>desde niña. Antes<BR>éramos inseparables,<KEY>
++msg:2:20:pero bueno...<BR>eso no puede durar<BR>para siempre.<KEY><W><C>
 =46 2
 +msg:2:20:...Aunque, a ver,<KEY>
 =49 1

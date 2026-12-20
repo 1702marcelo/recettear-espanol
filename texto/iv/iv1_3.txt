@@ -4,7 +4,7 @@
 =22 22
 +msg:2:11:¡Hombre! Ustedes son...<BR>A ver si me acuerdo...<KEY>
 =7 1
-+msg:2:11:¡La pequeña Recette y la<BR>cobradora de deudas!<KEY><W><C>
++msg:2:11:¡La pequeña Recette y<BR>la cobradora de deudas!<KEY><W><C>
 =47 14
 +msg:0:2:...No se equivoca, pero...<KEY>
 +msg:0:2:¿Tendría la bondad<BR>de dejar de llamarme "la<BR>cobradora de deudas"?<KEY><W><C>
@@ -13,15 +13,15 @@
 =67 2
 +msg:2:11:¡Ja, ja, ja! Bueno,<BR>perdón por eso.<KEY><W><C>
 =70 2
-+msg:2:11:Y díganme, ¿cómo van los<BR>preparativos de la tienda?<KEY><W><C>
++msg:2:11:Y díganme, ¿cómo<BR>van los preparativos<BR>de la tienda?<KEY><W><C>
 =73 3
-+msg:0:2:Muy bien, gracias a usted.<KEY>
++msg:0:2:Muy bien, gracias<BR>a usted.<KEY>
 +msg:0:2:Vinimos a saludarlo con<BR>motivo de la apertura.<KEY><W><C>
 =67 2
-+msg:2:11:¡Vaya! Gracias por tomarse<BR>la molestia de venir.<KEY>
++msg:2:11:¡Vaya! Gracias<BR>por tomarse<BR>la molestia de venir.<KEY>
 +msg:2:11:Si se les complica algo,<BR>no duden en decírmelo.<KEY><W><C>
 =19 1
-+msg:0:2:Le agradecemos su apoyo.<KEY><W><C>
++msg:0:2:Le agradecemos<BR>su apoyo.<KEY><W><C>
 =15 1
 +msg:1:1:E-esto... Muchas gracias<BR>por su apoyo.<KEY><W><C>
 =43 1

@@ -5,7 +5,7 @@
 =20 11
 +msg:1:1:¿Eh?... ¿Tear?<KEY>
 +msg:1:1:Ah, claro... Estoy<BR>dormida.<KEY>
-+msg:1:1:¿Y si al final resulta<BR>que todo fue un sueño...?<BR>Ojalá...<KEY>
++msg:1:1:¿Y si al final<BR>resulta que todo fue<BR>un sueño...? Ojalá...<KEY>
 =34 1
 +msg:1:1:Pero... ¿desde qué parte<BR>me gustaría que fuera<BR>un sueño?<KEY>
 +msg:1:1:Yo...<KEY><W><C>
@@ -23,10 +23,10 @@
 +msg:1:1:¿Eh? Yo... ¿qué estaba<BR>haciendo?<KEY><C><W>
 =110 2
 +msg:0:2:Es admirable que sigas<BR>tan dormida con los ojos<BR>abiertos.<KEY>
-+msg:0:2:Ayer fuimos a presentarnos<BR>al gremio<KEY>
++msg:0:2:Ayer fuimos a<BR>presentarnos al gremio<KEY>
 +msg:0:2:y después abrimos<BR>la tienda un rato.<BR>¿Ya lo olvidaste?<KEY>
-+msg:0:2:Y eso que hoy empezamos<BR>a llevar el negocio<BR>en serio...<KEY>
-+msg:0:2:A este paso, me preocupa<BR>lo que nos espera.<KEY><C><W>
++msg:0:2:Y eso que hoy<BR>empezamos a llevar<BR>el negocio en serio...<KEY>
++msg:0:2:A este paso,<BR>me preocupa<BR>lo que nos espera.<KEY><C><W>
 =29 1
 +msg:1:1:...<KEY>
 =97 2
@@ -38,7 +38,7 @@
 =29 1
 +msg:1:1:Me parece... que estaba<BR>soñando.<KEY>
 +msg:1:1:...<KEY>
-+msg:1:1:¡Vamos a darlo todo, Tear!<KEY><C><W>
++msg:1:1:¡Vamos a darlo<BR>todo, Tear!<KEY><C><W>
 =110 2
 +msg:0:2:...Si lo dices en serio,<KEY>
 +msg:0:2:ve a lavarte la cara<BR>y baja enseguida a la<BR>tienda, por favor.<KEY><C><W>

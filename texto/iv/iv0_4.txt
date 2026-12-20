@@ -1,6 +1,6 @@
 @iv/iv0_4.ivt
 =1 15
-+msg:3:2:Muy bien. Esta es la cuota<BR>de la semana.<KEY><W><C>
++msg:3:2:Muy bien. Esta es la<BR>cuota de la semana.<KEY><W><C>
 =17 3
 +msg:3:2:¡Felicidades!<KEY>
 =21 1

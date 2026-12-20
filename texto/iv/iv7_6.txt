@@ -7,5 +7,5 @@
 =27 17
 +msg:0:2:¡¿Eh?!<KEY><W><C>
 =45 2
-+msg:1:1:¡Ay! ¿Qué pasa? ¿Qué pasa?<KEY><W><C>
++msg:1:1:¡Ay! ¿Qué pasa?<BR>¿Qué pasa?<KEY><W><C>
 =48 6

@@ -1,7 +1,7 @@
 @iv/iv0_5.ivt
 =1 16
-+msg:3:2:Lo siento, pero el dinero<BR>no alcanza.<KEY>
++msg:3:2:Lo siento, pero el<BR>dinero no alcanza.<KEY>
 +msg:3:2:Me temo que no queda<BR>otra opción que pedirte<BR>que dejes la tienda...<KEY><W><C>
 =20 11
-+msg:1:1:¡¿Quééé?! ¡¡No puede ser!!<KEY><W><C>
++msg:1:1:¡¿Quééé?!<BR>¡¡No puede ser!!<KEY><W><C>
 =32 6

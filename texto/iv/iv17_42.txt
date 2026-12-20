@@ -28,15 +28,15 @@
 +msg:2:6:¡Ah, sí! A mi querida<BR>hermanita Tielle.<KEY><W><C>
 =66 10
 +msg:2:6:"A mi querida hermanita<BR>Tielle. ¿Cómo estás?<KEY><W><C>
-+msg:2:6:Me dicen que, tras<BR>perderte en el Jardín<BR>de Ámbar, eres aventurera.<KEY><W><C>
++msg:2:6:Me dicen que, tras<BR>perderte en el Jardín de<BR>Ámbar, eres aventurera.<KEY><W><C>
 +msg:2:6:Si estás leyendo esta<BR>carta, significa que te<BR>las arreglas bien.<KEY><W><C>
-+msg:2:6:Se acerca tu examen final.<BR>Entrena ahí y vuelve hecha<BR>una buena arquera.<KEY><W><C>
-+msg:2:6:No comas tantos dulces,<BR>lávate los dientes y<BR>practica el arco a diario.<KEY><W><C>
++msg:2:6:Tu examen se acerca.<BR>Entrena ahí y vuelve<BR>hecha una gran arquera.<KEY><W><C>
++msg:2:6:Menos dulces. Cepíllate<BR>los dientes y practica<BR>el arco a diario.<KEY><W><C>
 +msg:2:6:Yo volví a la aldea hace<BR>mucho. No te preocupes.<BR>Tu hermana".<KEY><W><C>
 =82 26
 +msg:2:6:...¿Qué es estooo?<KEY><W><C>
 =109 2
-+msg:3:1:Tu hermana es más estricta<BR>de lo que me imaginaba.<KEY><W><C>
++msg:3:1:Tu hermana<BR>es más estricta<BR>de lo que me imaginaba.<KEY><W><C>
 +msg:1:2:Así que ya había vuelto<BR>hace tiempo.<KEY><W><C>
 =3 1
 +msg:2:6:...<KEY>
@@ -46,7 +46,7 @@
 +msg:3:1:Tielle...<KEY><W><C>
 =46 2
 +msg:2:6:¡Es que todavía hay<BR>un montón de dulces<BR>que no probé!<KEY>
-+msg:2:6:No puedo volver hasta<BR>que me los coma tooodos.<KEY><W><C>
++msg:2:6:No puedo volver hasta<BR>que me los coma<BR>tooodos.<KEY><W><C>
 =125 2
 +msg:3:1:Sí, tienes razón. ¡Ánimo!<KEY><W><C>
 =128 2

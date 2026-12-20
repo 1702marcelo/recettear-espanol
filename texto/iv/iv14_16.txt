@@ -18,7 +18,7 @@
 =77 25
 +msg:2:03:¡Eh! ¡Pero si son<BR>Recette y Tear!<KEY><W><C>
 =17 1
-+msg:0:2:¿Se puede saber qué hace<BR>dando vueltas por aquí?<KEY><W><C>
++msg:0:2:¿Se puede saber qué<BR>hace dando vueltas<BR>por aquí?<KEY><W><C>
 =105 2
 +msg:2:03:Ah, es que me entró<BR>hambre,<KEY>
 =101 1
@@ -30,7 +30,7 @@
 =131 3
 +msg:1:1:Louie, si come esa, le va<BR>a doler el estómago.<KEY>
 +msg:1:1:Aquella sí se come.<BR>En agua de ceniza se le<BR>quita lo amargo.<KEY>
-+msg:1:1:Y de esas de hojas tiernas<BR>hay muchas en la entrada<BR>este de la plaza.<KEY>
++msg:1:1:Y en la entrada<BR>este de la plaza hay<BR>muchas de hojas tiernas.<KEY>
 =73 1
 +msg:1:1:¡De las de por aquí,<BR>esa es la que más le<BR>recomiendo!<KEY><W><C>
 =139 14

@@ -2,7 +2,7 @@
 =1 21
 +msg:1:1:¡Me encanta la plaza!<BR>Es tan relajante...<KEY><C><W>
 =23 1
-+msg:0:2:A mí me da la impresión<BR>de que tú estás relajada<BR>en todas partes.<KEY><C><W>
++msg:0:2:A mí me parece<BR>que tú te relajas<BR>en todas partes.<KEY><C><W>
 =25 16
 +msg:1:1:Je, je... Puede ser.<KEY><C><W>
 =42 6

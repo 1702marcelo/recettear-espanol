@@ -24,5 +24,5 @@
 +msg:0:11:¡Oh, ya veo! ¡Voy<BR>a probarlo ahora mismo!<KEY><W><C>
 =74 5
 +msg:2:4:...<KEY>
-+msg:2:4:Últimamente no hago otra<BR>cosa. ¿Qué estará pasando?<KEY><W><C>
++msg:2:4:Últimamente no<BR>hago otra cosa.<BR>¿Qué estará pasando?<KEY><W><C>
 =81 5

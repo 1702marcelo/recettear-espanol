@@ -3,14 +3,14 @@
 +msg:2:8:...En resumen, ¿quiere<BR>conocer las reglas no<BR>escritas de la sociedad?<KEY><W><C>
 =26 2
 +msg:3:10:Sí... Conozco las reglas<BR>formales.<KEY>
-+msg:3:10:También oí que hay muchas<BR>reglas que nadie expresa<BR>con palabras.<KEY><W><C>
++msg:3:10:También oí que hay<BR>muchas reglas que nadie<BR>expresa con palabras.<KEY><W><C>
 =31 2
 +msg:2:8:Es cierto. Ignorarlas<BR>puede causarle más<BR>de un problema.<KEY>
 +msg:2:8:Son lo que llamamos<BR>"acuerdos tácitos".<KEY><W><C>
 =26 1
-+msg:3:10:Quiero que me enseñe esos<BR>"acuerdos tácitos"...<KEY><W><C>
++msg:3:10:Quiero que me enseñe<BR>esos "acuerdos<BR>tácitos"...<KEY><W><C>
 =38 3
-+msg:2:8:Sí, con gusto. Le enseñaré<BR>lo que pueda.<KEY><W><C>
++msg:2:8:Sí, con gusto. Le<BR>enseñaré lo que pueda.<KEY><W><C>
 =26 1
 +msg:3:10:...Se lo agradezco.<KEY><W><C>
 =44 2
@@ -18,18 +18,18 @@
 =26 1
 +msg:3:10:...<KEY><W><C>
 =4 1
-+msg:2:8:Si en casa ajena le<BR>ofrecen un tazón de arroz<BR>con té...<KEY>
++msg:2:8:Si en casa ajena<BR>le ofrecen un tazón<BR>de arroz con té...<KEY>
 +msg:2:8:debe irse de inmediato.<KEY><W><C>
 =53 15
 +msg:3:10:...Incomprensible.<KEY><W><C>
 =4 1
-+msg:2:8:Si se queda a esperar<BR>a que le sirvan el arroz,<KEY>
++msg:2:8:Si se queda a esperar a<BR>que le sirvan el arroz,<KEY>
 +msg:2:8:se reirán de su familia<BR>por tres generaciones.<KEY><W><C>
 =72 3
 +msg:3:10:...No me convence.<KEY><W><C>
 =4 1
 +msg:2:8:Eso es lo que llamamos<BR>un acuerdo tácito.<KEY>
-+msg:2:8:¡Mucho cuidado si le dicen<BR>"¿No se sirve un poquito<BR>de bubuzuke?"!<KEY><W><C>
++msg:2:8:¡Mucho cuidado si le<BR>dicen "¿No se sirve un<BR>poquito de bubuzuke?"!<KEY><W><C>
 =80 2
 +msg:3:10:Bubuzuke...<KEY><W><C>
 =83 24

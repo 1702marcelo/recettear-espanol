@@ -15,7 +15,7 @@
 =66 2
 +msg:1:1:¡Ah, sí que está herida!<KEY>
 =69 1
-+msg:1:1:Tome, use este ungüento.<KEY><W><C>
++msg:1:1:Tome, use<BR>este ungüento.<KEY><W><C>
 =71 12
 +msg:0:2:¿Eh? ¿Tenías eso<BR>escondido?<KEY><W><C>
 =84 2

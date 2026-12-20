@@ -14,11 +14,11 @@
 +msg:2:11:Quiero que lleven este<BR>paquete al orfanato<BR>cerca de la plaza.<KEY>
 +msg:2:11:Ahora mismo no me puedo<BR>mover de aquí.<KEY><W><C>
 =46 2
-+msg:1:1:Ah, ¿era eso? ¡Pan comido!<KEY><W><C>
++msg:1:1:Ah, ¿era eso?<BR>¡Pan comido!<KEY><W><C>
 =30 2
 +msg:2:11:Menos mal. Me sacan<BR>de un apuro.<KEY><W><C>
 =52 2
-+msg:1:1:¿Vamos de una vez, Tear?<KEY><W><C>
++msg:1:1:¿Vamos de una vez,<BR>Tear?<KEY><W><C>
 =55 3
 +msg:0:2:De acuerdo.<KEY>
 +msg:0:2:El Gremio de Mercaderes<BR>siempre nos ha ayudado<BR>mucho.<KEY>

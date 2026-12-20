@@ -4,7 +4,7 @@
 +msg:1:1:Estoy atendiendo la<BR>tienda, pero...<KEY><W><C>
 =17 2
 +msg:1:1:¡Tachán! ¡Bo-li-tas<BR>de a-rroz!<KEY>
-+msg:1:1:Menos mal que las preparé<BR>por si pasaba algo así.<KEY>
++msg:1:1:Menos mal<BR>que las preparé<BR>por si pasaba algo así.<KEY>
 =21 9
 +msg:1:1:Je, je... Ahora que Tear<BR>no me ve...<KEY>
 +msg:1:1:...<KEY><W><C>
@@ -15,10 +15,10 @@
 =38 2
 +msg:4:19:...¿Qué es eso?<KEY><W><C>
 =41 2
-+msg:1:1:Este... Ya sé que estoy<BR>atendiendo, pero de pronto<BR>me dio hambre.<KEY>
-+msg:1:1:Yo nunca hago estas cosas,<BR>es solo que hoy...<KEY><W><C>
++msg:1:1:Este... Ya sé que estoy<BR>atendiendo, pero de<BR>pronto me dio hambre.<KEY>
++msg:1:1:Yo nunca hago estas<BR>cosas, es solo que hoy...<KEY><W><C>
 =38 1
-+msg:4:19:No te he preguntado eso.<KEY>
++msg:4:19:No te he<BR>preguntado eso.<KEY>
 +msg:4:19:¡Te he preguntado qué<BR>es ese objeto blanco<BR>que tienes en la mano!<KEY><W><C>
 =48 2
 +msg:1:1:¿Eh? Es una bolita<BR>de arroz.<KEY><W><C>
@@ -29,7 +29,7 @@
 +msg:4:19:Un viajero se disponía<BR>a descansar en un tocón<BR>cuando se le cayó una,<KEY>
 +msg:4:19:la bolita rodó y él, al<BR>perseguirla, luchó contra<BR>enemigos en la selva<KEY>
 +msg:4:19:y en una cueva se batió<BR>a muerte con una rata<BR>gigante...<KEY>
-+msg:4:19:Es un cuento de hadas<BR>famosísimo que nos cuentan<BR>de niños a todos.<KEY><W><C>
++msg:4:19:Es un cuento<BR>de hadas que todos<BR>oímos de niños.<KEY><W><C>
 =61 14
 +msg:1:1:...Este... ¿Así era<BR>el cuento?<KEY><W><C>
 =38 1
@@ -39,7 +39,7 @@
 =81 3
 +msg:4:19:¡¿Qué has dicho?!<KEY><W><C>
 =85 2
-+msg:1:1:Tengo dos. Podemos comer<BR>una cada una.<KEY><W><C>
++msg:1:1:Tengo dos. Podemos<BR>comer una cada una.<KEY><W><C>
 =88 2
 +msg:4:19:B-bueno, Recette, si<BR>tanto insistes,<KEY>
 +msg:4:19:tal vez podría hacerte<BR>el favor de probarla.<KEY><W><C>
@@ -47,12 +47,12 @@
 +msg:1:1:Toma, aquí tienes...<KEY><W><C>
 =94 23
 +msg:4:19:¡¿Eh?! ¡¿A-así sin más?!<BR>¡¿En la mano?!<KEY>
-+msg:4:19:¿Y el cuchillo y el<BR>tenedor? ¡Más importante<BR>aún! ¡¿Y el plato?!<KEY><W><C>
++msg:4:19:¿Y el cuchillo<BR>y el tenedor? ¡Antes<BR>que nada, el plato!<KEY><W><C>
 =78 2
 +msg:1:1:La agarras con la mano<BR>y le das un mordisco.<KEY>
 +msg:1:1:Así...<KEY><W><C>
 =123 3
-+msg:4:19:¿Seré capaz de dominar<BR>una técnica tan avanzada?<KEY>
++msg:4:19:¿Seré capaz<BR>de dominar una técnica<BR>tan avanzada?<KEY>
 +msg:4:19:...Pero si hasta Recette<BR>lo hace,<KEY>
 =39 1
 +msg:4:19:¡es imposible que yo<BR>no pueda!<KEY><W><C>
@@ -63,7 +63,7 @@
 =135 2
 +msg:4:19:Qué delicia...<KEY><W><C>
 =138 3
-+msg:1:1:Creo que saben más ricas<BR>si nos las comemos juntas.<KEY>
++msg:1:1:Creo que saben<BR>más ricas si nos las<BR>comemos juntas.<KEY>
 +msg:1:1:¡Otro día volvamos<BR>a comer juntas!<KEY><W><C>
 =143 3
 +msg:4:19:...<KEY><W><C>

@@ -14,7 +14,7 @@
 =84 15
 +msg:1:1:...Ja, ja.<KEY><W><C>
 =100 1
-+msg:0:2:¡A estas alturas ya nada<BR>me sorprende!<KEY><W><C>
++msg:0:2:¡A estas alturas ya<BR>nada me sorprende!<KEY><W><C>
 =55 2
 +msg:4:0:Las veo muy a menudo<BR>por estos lados.<KEY>
 +msg:4:0:¿Viven aquí?<KEY><W><C>
@@ -22,13 +22,13 @@
 +msg:0:2:¡No vivimos aquí!<KEY><W><C>
 =110 2
 +msg:1:1:Nosotras tenemos una<BR>tienda de objetos.<KEY>
-+msg:1:1:Entramos en las mazmorras<BR>con algún aventurero...<KEY>
-+msg:1:1:y vendemos en la tienda<BR>las cosas que encontramos.<KEY><W><C>
++msg:1:1:Entramos<BR>en las mazmorras<BR>con algún aventurero...<KEY>
++msg:1:1:y vendemos<BR>en la tienda las cosas<BR>que encontramos.<KEY><W><C>
 =115 2
 +msg:4:0:¡Ay, qué divertido suena!<KEY>
 +msg:4:0:Me encantaría visitar<BR>su tienda.<KEY><W><C>
 =119 3
-+msg:1:1:¡Venga cuando quiera! Es<BR>una tiendita en la colina.<KEY><W><C>
++msg:1:1:¡Venga cuando quiera!<BR>Es una tiendita<BR>en la colina.<KEY><W><C>
 =123 15
 +msg:4:0:...¿Colina? ¿Había alguna<BR>colina por aquí?<KEY><W><C>
 =110 2
@@ -45,24 +45,24 @@
 =163 15
 +msg:1:1:¡Teeeear! ¡No creo<BR>que pueda explicarle<BR>cómo llegaaaar!<KEY><W><C>
 =3 1
-+msg:0:2:No te me pongas a llorar,<BR>por favor.<KEY><W><C>
++msg:0:2:No te me pongas<BR>a llorar, por favor.<KEY><W><C>
 =115 2
-+msg:4:0:Ay, tranquila. Aunque no<BR>lo parezca, sé orientarme<BR>de maravilla.<KEY><W><C>
++msg:4:0:Ay, tranquila. Aunque<BR>no lo parezca, sé<BR>orientarme de maravilla.<KEY><W><C>
 =185 3
 =189 25
 +msg:1:1:¡¿Quééé?!<KEY><W><C>
 =100 1
-+msg:0:2:...Hay cosas de las que<BR>uno mismo no se da cuenta.<KEY><W><C>
++msg:0:2:...Hay cosas<BR>de las que uno mismo<BR>no se da cuenta.<KEY><W><C>
 =55 2
 +msg:4:0:Ahora que lo pienso...<KEY>
-+msg:4:0:Aún no les he preguntado<BR>sus nombres, ¿verdad?<KEY><W><C>
++msg:4:0:Aún no les he<BR>preguntado<BR>sus nombres, ¿verdad?<KEY><W><C>
 =221 3
 +msg:1:1:Ah, yo soy Recette<BR>y ella es Tear...<KEY><W><C>
 =55 1
-+msg:4:8:Ya veo. Mi nombre es Nagi.<KEY>
++msg:4:8:Ya veo. Mi nombre<BR>es Nagi.<KEY>
 =116 1
 +msg:4:8:Un poco tarde para<BR>presentarme, pero es<BR>un placer conocerlas...<KEY>
 +msg:4:8:señorita Recette,<BR>señorita Tear.<KEY><W><C>
 =84 2
-+msg:1:1:¡Sí! ¡El gusto es nuestro!<KEY><W><C>
++msg:1:1:¡Sí! ¡El gusto<BR>es nuestro!<KEY><W><C>
 =233 11

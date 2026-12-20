@@ -3,7 +3,7 @@
 +msg:1:1:¡Ah, Nagi! ¡Hola!<KEY><W><C>
 =32 26
 +msg:4:8:Ay, hola.<KEY>
-+msg:4:8:Justo ahora iba de camino<BR>a su tienda.<KEY>
++msg:4:8:Justo ahora iba<BR>de camino a su tienda.<KEY>
 +msg:4:8:Creo que ya me falta<BR>poquito para llegar...<KEY><W><C>
 =61 15
 +msg:1:1:...¿Poquito?<KEY><W><C>

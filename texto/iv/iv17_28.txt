@@ -8,5 +8,5 @@
 =30 2
 +msg:1:1:¡Que tampoco ando<BR>por ahí todo el día!<BR>¡Ni que fuera Louie!<KEY><W><C>
 =33 2
-+msg:4:5:...Dices cosas bastante<BR>crueles como si nada, ¿eh?<KEY><W><C>
++msg:4:5:...Dices cosas<BR>bastante crueles<BR>como si nada, ¿eh?<KEY><W><C>
 =36 8

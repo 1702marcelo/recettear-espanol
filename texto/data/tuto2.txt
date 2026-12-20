@@ -9,13 +9,13 @@
 +0,CHR0,0,no será tan difícil,<BR>¿verdad?
 +0,CHR1,0,La gran diferencia con<BR>las compras en el gremio<BR>o en el mercado
 +0,CHR1,0,es que el precio de<BR>compra no está fijado.<BR>Es decir...
-+0,CHR1,0,Tendrás que negociar<BR>el precio igual que cuando<BR>vendes algo.
++0,CHR1,0,Tendrás que negociar<BR>el precio igual<BR>que cuando vendes algo.
 +0,CHR0,3,Ah, ya veo. Qué difícil<BR>parece...
 +0,CHR1,0,En esencia, vender un<BR>artículo y comprarlo son<BR>procesos muy similares.
 +0,CHR1,0,El cliente traerá<BR>el objeto que quiera<BR>venderte,
 +0,CHR1,0,y tú le propondrás<BR>un precio de compra<BR>para negociar.
 +0,CHR1,0,Lo ideal es comprar por<BR>debajo del precio base.
-+0,CHR0,0,Ya entendí. Vender caro...<BR>y comprar barato, ¿verdad?
++0,CHR0,0,Ya entendí. Vender<BR>caro... y comprar<BR>barato, ¿verdad?
 +0,CHR1,1,Sí. Es el principio<BR>básico del comercio.
 +0,CHR1,0,Bueno, practiquemos.<BR>Yo haré de clienta.
 +0,CHR1,0,El procedimiento es<BR>el mismo que al vender,<BR>así que es sencillo.
@@ -24,37 +24,37 @@
 +0,CHR0,4,¡Bienvenida!
 =27 1
 +0,CHR1,0,Me gustaría que me<BR>comprara esto.
-+0,CHR0,0,A ver, tengo que ofrecer<BR>menos que el precio<BR>base, ¿verdad?
++0,CHR0,0,A ver, tengo<BR>que ofrecer menos que<BR>el precio base, ¿verdad?
 +0,CHR0,0,¿Cuánto le ofrezco?
 =32 2
 +10,CHR1,3,Si ofreces tan poco,<BR>el cliente se marchará.
 =35 1
 +11,CHR1,1,Muy bien. Me parece<BR>un precio justo.
 =37 1
-+12,CHR1,0,Esa cifra es aceptable,<BR>pero ¿por qué no pruebas<BR>a bajarla más?
++12,CHR1,0,Esa cifra es aceptable,<BR>pero ¿por qué no<BR>pruebas a bajarla más?
 +0,CHR1,0,Intentemos ofrecer<BR>un poquito menos.
 =35 1
 +13,CHR1,0,Así apenas tendremos<BR>ganancias.
 +0,CHR1,0,Probemos con un precio<BR>algo menor.
 =35 1
 +14,CHR1,0,Si lo quisieras<BR>conseguir a toda costa,<BR>lo entendería.
-+0,CHR1,0,Pero estamos practicando,<BR>así que ofrece menos<BR>que el precio base.
++0,CHR1,0,Como es una práctica,<BR>ofrece menos<BR>del precio base.
 =35 1
 +15,CHR1,1,El cliente te lo<BR>agradecerá mucho, pero<BR>no ganaremos nada.
-+0,CHR1,0,Pero estamos practicando,<BR>así que ofrece menos<BR>que el precio base.
++0,CHR1,0,Como es una práctica,<BR>ofrece menos<BR>del precio base.
 =35 1
 +16,CHR1,2,...¡¿A ese precio?!<BR>¡¿Estás intentando<BR>arruinar la tienda?!
 =35 1
 +17,CHR1,0,Pasemos a la negociación<BR>del precio.
 =54 1
 +0,CHR1,0,En esencia, el proceso<BR>es igual que cuando<BR>vendemos algo.
-+0,CHR1,0,Propón un precio razonable<BR>y ajústalo según la<BR>reacción del cliente.
++0,CHR1,0,Ofrece un precio<BR>justo y ajústalo según<BR>reaccione el cliente.
 +0,CHR0,4,¡Sííí!
 +0,CHR1,0,Empecemos.
 +0,CHR1,3,...¿No podría pagarme<BR>un poquito más?
-+0,CHR0,0,A ver, ahora le ofrezco<BR>un poquito más que antes,<BR>¿verdad?
++0,CHR0,0,A ver, ahora<BR>le ofrezco un poquito<BR>más que antes, ¿verdad?
 =62 2
-+20,CHR1,3,El cliente está negociando<BR>porque quiere que le<BR>pagues más.
++20,CHR1,3,El cliente está<BR>negociando porque quiere<BR>que le pagues más.
 +0,CHR1,3,¿Qué pretendes<BR>ofreciéndole aún menos?
 =66 1
 +21,CHR1,1,Creo que deberías subir<BR>un poco la oferta.
@@ -65,7 +65,7 @@
 +23,CHR1,0,Vas bien. Busca el límite<BR>sin subir demasiado.
 =72 1
 +24,CHR1,0,Eso ya es un poco caro.
-+0,CHR1,0,Aunque lo entendería<BR>si fuera un objeto raro<BR>que deseas a toda costa.
++0,CHR1,0,Lo entendería si fuera<BR>un objeto raro<BR>que ansías tener.
 =79 2
 +0,CHR1,0,...Y con eso creo que te<BR>habrás hecho una idea.
 +0,CHR1,0,Ahora haremos todo<BR>el proceso de compra<BR>de principio a fin.

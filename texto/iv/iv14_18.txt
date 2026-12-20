@@ -6,7 +6,7 @@
 +msg:2:13:Con tanta variedad<BR>de ingredientes, una no<BR>sabe qué elegir.<KEY><W><C>
 =27 2
 +msg:1:1:Con muchos ingredientes<BR>distintos se puede hacer<BR>un solo plato,<KEY>
-+msg:1:1:y con un solo ingrediente<BR>se pueden hacer un montón<BR>de platos...<KEY>
++msg:1:1:y con una sola cosa<BR>se pueden hacer<BR>un montón de platos...<KEY>
 =9 1
 +msg:1:1:¿No le parece cosa<BR>de magia?<KEY><W><C>
 =34 2
@@ -17,7 +17,7 @@
 +msg:1:1:¿Del cocinero legendario?<KEY><W><C>
 =24 1
 +msg:2:13:Sí. Dicen que con<BR>ingredientes que dan<BR>asco de solo verlos<KEY>
-+msg:2:13:prepara unos platos para<BR>chuparse los dedos.<KEY>
++msg:2:13:prepara unos platos<BR>para chuparse los dedos.<KEY>
 +msg:2:13:Por ejemplo...<KEY>
 +msg:2:13:Ensalada de hígado<BR>de limo,<KEY>
 +msg:2:13:cartílago de esqueleto<BR>frito,<KEY>

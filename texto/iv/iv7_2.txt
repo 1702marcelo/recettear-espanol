@@ -34,7 +34,7 @@
 +msg:4:0:No están en posición<BR>de criticar, ¿verdad?<BR>Y menos tú, hada...<KEY><W><C>
 =87 3
 +msg:1:1:¡O-oiga, señor demonio!<KEY>
-+msg:1:1:No sé qué le pasa,<BR>pero no se meta con Tear,<BR>por favor.<KEY><W><C>
++msg:1:1:No sé qué le pasa,<BR>pero no se meta<BR>con Tear, por favor.<KEY><W><C>
 =92 3
 +msg:4:0:Qué humana tan ruidosa.<BR>Por tu propio bien,<BR>cierra la boca.<KEY><W><C>
 =4 1
@@ -46,7 +46,7 @@
 =10 1
 +msg:1:1:¿Tear?<KEY><W><C>
 =107 3
-+msg:4:0:Je... Los humanos se creen<BR>amigos de las hadas.<KEY>
++msg:4:0:Je... Los humanos<BR>se creen amigos<BR>de las hadas.<KEY>
 +msg:4:0:Pero eso no significa<BR>que las hadas piensen<BR>igual. Eso es todo.<KEY><W><C>
 =113 6
 +msg:1:1:Ah... Se fue.<KEY><W><C>

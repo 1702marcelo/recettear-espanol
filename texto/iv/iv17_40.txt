@@ -4,7 +4,7 @@
 =24 2
 +msg:1:1:Alouette, ¿otra vez vas<BR>a salir a comer algo?<KEY><W><C>
 =27 2
-+msg:4:19:Sí. Esta vez voy a comer<BR>trufas con padre.<KEY><W><C>
++msg:4:19:Sí. Esta vez voy a<BR>comer trufas con padre.<KEY><W><C>
 =30 15
 +msg:1:1:¿Qué son las "trufas"?<KEY><W><C>
 =46 2
@@ -12,7 +12,7 @@
 =49 2
 +msg:4:19:Se nota que eres pobre<BR>de nacimiento. Eres<BR>un caso difícil.<KEY>
 =28 1
-+msg:4:19:Pues esta vez me dignaré<BR>a explicártelo yo misma.<KEY><W><C>
++msg:4:19:Pues esta vez me<BR>dignaré a explicártelo<BR>yo misma.<KEY><W><C>
 =54 3
 +msg:1:1:¡Sí, gracias, Alouette!<KEY><W><C>
 =58 3
@@ -35,5 +35,5 @@
 +msg:1:1:...<KEY>
 =31 1
 +msg:1:1:Siento que... faltó algo.<KEY>
-+msg:1:1:¿Será que ya me acostumbré<BR>a las largas explicaciones<BR>de Tear?<KEY><W><C>
++msg:1:1:¿Será que ya me<BR>acostumbré a las largas<BR>explicaciones de Tear?<KEY><W><C>
 =92 4

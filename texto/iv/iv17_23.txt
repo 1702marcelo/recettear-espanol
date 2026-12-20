@@ -5,7 +5,7 @@
 +msg:1:1:Tielle...<KEY><W><C>
 =4 1
 +msg:2:6:Las fuerzas rivales son<BR>poderosas y puede que<BR>flaquee mil veces...<KEY>
-+msg:2:6:¡pero no voy a traicionar<BR>mis convicciones!<KEY><W><C>
++msg:2:6:¡pero no voy<BR>a traicionar<BR>mis convicciones!<KEY><W><C>
 =32 2
 +msg:1:1:Tielle, no sabía que<BR>estabas tan decidida...<KEY><W><C>
 =35 2
@@ -13,7 +13,7 @@
 =38 2
 +msg:2:6:Gracias, Recette.<KEY><W><C>
 =41 2
-+msg:2:6:¡Haré ocho horas de fila<BR>por la tarta de fresa<BR>de Morita, en la zona sur!<KEY><W><C>
++msg:2:6:¡Ocho horas de fila<BR>por la tarta de fresa<BR>de Morita, al sur!<KEY><W><C>
 =45 2
 +msg:1:1:¡Ánimo, Tielle!<KEY><W><C>
 =4 1

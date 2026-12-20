@@ -11,14 +11,14 @@
 +msg:3:2:Sí. Dividiremos el día<BR>en mañana, mediodía,<BR>tarde y noche.<KEY>
 +msg:3:2:En cada período habrá<BR>ciertos límites a lo<BR>que puedes hacer.<KEY><W><C>
 =22 1
-+msg:1:1:¡Ah, por eso el reloj está<BR>dividido en cuatro partes!<KEY><W><C>
++msg:1:1:¡Ah, por eso el reloj<BR>está dividido<BR>en cuatro partes!<KEY><W><C>
 =24 1
-+msg:3:2:A cada una de esas cuatro<BR>partes la llamaremos<BR>"turno".<KEY><W><C>
++msg:3:2:A cada una de esas<BR>cuatro partes<BR>la llamaremos "turno".<KEY><W><C>
 =22 1
 +msg:1:1:Un turno... ¿Como en un<BR>juego de mesa?<KEY><W><C>
 =49 2
 +msg:3:2:Exactamente.<KEY>
-+msg:3:2:Me pareció que sería más<BR>fácil de entender si lo<BR>ves como un juego.<KEY><W><C>
++msg:3:2:Me pareció que sería<BR>más fácil de entender<BR>si lo ves como un juego.<KEY><W><C>
 =22 1
 +msg:1:1:Un turno por la mañana,<BR>otro al mediodía... ¿Así?<KEY><W><C>
 =24 1
@@ -31,16 +31,16 @@
 =66 3
 +msg:1:1:Sí, entendido.<KEY><W><C>
 =24 1
-+msg:3:2:Bien. Lo que puedes hacer<BR>en un turno es<KEY>
++msg:3:2:Bien. Lo que puedes<BR>hacer en un turno es<KEY>
 +msg:3:2:abrir la tienda o salir<BR>a la ciudad.<KEY>
 +msg:3:2:Esas dos actividades<BR>no se pueden hacer<BR>en el mismo turno.<KEY>
-+msg:3:2:En concreto, si abres<BR>la tienda, pasa un turno.<KEY>
++msg:3:2:En concreto, si abres la<BR>tienda, pasa un turno.<KEY>
 +msg:3:2:Y si sales a la ciudad,<BR>al volver a la tienda<BR>también pasa un turno.<KEY><W><C>
 =77 2
 +msg:1:1:A ver... ¿Y si voy de la<BR>plaza a la iglesia?<KEY><W><C>
 =80 9
 +msg:3:2:Mientras te limites<BR>a ir de un sitio a otro<BR>en la ciudad,<KEY>
-+msg:3:2:no importa cuántos<BR>lugares visites ni cuántas<BR>veces lo hagas.<KEY>
++msg:3:2:no importa cuántos<BR>lugares visites ni<BR>cuántas veces lo hagas.<KEY>
 +msg:3:2:Si sales, el turno solo<BR>pasa cuando regresas<BR>a la tienda.<KEY><W><C>
 =91 2
 +msg:1:1:Entonces, ¡cuantos más<BR>rodeos dé, mejor!<KEY><W><C>
@@ -50,7 +50,7 @@
 =57 4
 =101 2
 +msg:3:2:Y atención, que esto<BR>es importante.<KEY>
-+msg:3:2:Ir a una mazmorra consume<BR>dos turnos de golpe.<KEY><W><C>
++msg:3:2:Ir a una mazmorra<BR>consume dos turnos<BR>de golpe.<KEY><W><C>
 =105 3
 +msg:1:1:¿Ah, sí? ...Entonces...<KEY>
 +msg:1:1:Si voy a la mazmorra<BR>por la mañana, ¿vuelvo<BR>por la tarde?<KEY><W><C>
@@ -65,12 +65,12 @@
 =120 3
 +msg:1:1:Mmm... Cuántas cosas.<BR>Es un poco complicado.<KEY><W><C>
 =124 2
-+msg:3:2:Puedes ir acostumbrándote<BR>poco a poco.<KEY>
++msg:3:2:Puedes ir<BR>acostumbrándote<BR>poco a poco.<KEY>
 +msg:3:2:Pronto lo harás casi<BR>sin darte cuenta.<KEY><W><C>
 =128 2
 +msg:1:1:¿Tú crees?<KEY><W><C>
 =131 9
-+msg:3:2:Además, antes de elegir<BR>una actividad que consuma<BR>tiempo,<KEY>
++msg:3:2:Además, antes<BR>de elegir una actividad<BR>que consuma tiempo,<KEY>
 +msg:3:2:el reloj te indicará<BR>cuántos turnos van<BR>a pasar. Descuida.<KEY><W><C>
 =142 4
 +msg:3:2:...Eso es todo. Si se<BR>te olvida algo,<KEY>

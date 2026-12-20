@@ -5,11 +5,11 @@
 =16 17
 +msg:0:2:Me resisto a creer<BR>que esa sea la meta<BR>de la humanidad.<KEY><W><C>
 =35 2
-+msg:0:2:Además, si sigue bebiendo<BR>tanta cerveza,<KEY>
-+msg:0:2:le va a salir una barriga<BR>cervecera que le llegará<BR>al suelo.<KEY><W><C>
++msg:0:2:Además, si sigue<BR>bebiendo tanta cerveza,<KEY>
++msg:0:2:le va a salir<BR>una barriga cervecera<BR>que le llegará al suelo.<KEY><W><C>
 =4 1
 +msg:2:4:Ay, a mí no me pasan<BR>esas cosas.<KEY>
-+msg:2:4:¡Quien nace bonita se<BR>queda bonita para siempre!<KEY>
++msg:2:4:¡Quien nace bonita<BR>se queda bonita<BR>para siempre!<KEY>
 =42 1
 +msg:2:4:Soy bonita hasta<BR>en los genes.<KEY><W><C>
 =44 2

@@ -4,12 +4,12 @@
 =23 3
 +msg:1:1:Je, je. ¿Tú crees?<KEY><W><C>
 =1 2
-+msg:0:2:Todavía nos queda tiempo.<BR>¿Probamos a abrir un rato<BR>la tienda?<KEY>
++msg:0:2:Todavía nos queda<BR>tiempo. ¿Probamos a<BR>abrir un rato la tienda?<KEY>
 +msg:0:2:Cuando llegue un cliente,<BR>atiéndelo como acabas<BR>de hacer.<KEY><W><C>
 =32 2
 +msg:1:1:¿Eh? ¿En serio puedo?<KEY><W><C>
 =2 1
-+msg:0:2:Claro. Como dicen, la<BR>práctica hace al maestro.<KEY>
++msg:0:2:Claro. Como dicen,<BR>la práctica hace<BR>al maestro.<KEY>
 =38 1
 +msg:0:2:Voy a abrir la tienda.<BR>Ponte detrás del<BR>mostrador, por favor.<KEY><W><C>
 =40 3

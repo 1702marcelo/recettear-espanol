@@ -6,7 +6,7 @@
 =3 1
 +msg:0:2:...<KEY><W><C>
 =43 3
-+msg:2:4:¿Te parece que esa es cara<BR>de recibir a una clienta?<KEY>
++msg:2:4:¿Te parece que esa<BR>es cara de recibir<BR>a una clienta?<KEY>
 =35 1
 +msg:2:4:Lo primero es poner<BR>una sonrisa, ¿no?<KEY><W><C>
 =50 2
@@ -24,7 +24,7 @@
 =78 2
 +msg:2:4:Me quedé con la<BR>curiosidad. Está muy<BR>linda la tienda.<KEY><W><C>
 =3 1
-+msg:1:1:¡Muchas gracias! Tómese<BR>todo el tiempo que quiera.<KEY><W><C>
++msg:1:1:¡Muchas gracias!<BR>Tómese todo el tiempo<BR>que quiera.<KEY><W><C>
 =84 6
 +msg:0:2:...<KEY><W><C>
 =91 2

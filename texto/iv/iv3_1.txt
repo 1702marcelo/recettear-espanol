@@ -5,7 +5,7 @@
 +msg:0:2:Estrictamente hablando,<BR>no.<KEY>
 +msg:0:2:Por ahora no podemos<BR>avanzar más,<KEY>
 =27 1
-+msg:0:2:pero creo que la próxima<BR>vez podremos bajar<BR>aún más.<KEY><W><C>
++msg:0:2:pero creo que la<BR>próxima vez podremos<BR>bajar aún más.<KEY><W><C>
 =29 16
 +msg:1:1:¿Y cómo es eso?<KEY><W><C>
 =24 1

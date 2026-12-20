@@ -14,7 +14,7 @@
 +msg:1:1:¡Aunque no lo parezca,<BR>Tear es experta en<BR>encontrar cosas!<KEY><W><C>
 =47 2
 +msg:0:2:¡¿Qué?!<KEY><W><C>
-+msg:1:1:Puede meterse en cualquier<BR>rendijita para buscarlo.<KEY><W><C>
++msg:1:1:Puede meterse<BR>en cualquier rendijita<BR>para buscarlo.<KEY><W><C>
 =51 1
 +msg:0:2:...Así que era eso.<KEY><W><C>
 =53 3
@@ -22,7 +22,7 @@
 =57 8
 +msg:1:1:Qué bueno que apareció,<BR>¿verdad?<KEY><W><C>
 =14 1
-+msg:4:17:¡Muchas gracias a las dos!<KEY><W><C>
++msg:4:17:¡Muchas gracias<BR>a las dos!<KEY><W><C>
 =68 4
 +msg:0:2:...<KEY><W><C>
 =29 1

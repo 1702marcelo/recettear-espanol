@@ -1,15 +1,15 @@
 @iv/iv17_47.ivt
 =1 22
-+msg:1:1:Qué lindo cenar en la<BR>taberna de vez en cuando.<KEY><W><C>
++msg:1:1:Qué lindo cenar<BR>en la taberna de vez<BR>en cuando.<KEY><W><C>
 =24 1
-+msg:0:2:Es un poco caro, pero<BR>un lujo de vez en cuando<BR>no está mal.<KEY><W><C>
-+msg:1:1:¡Cuánto comiste, Tear! Con<BR>lo chiquita que eres...<KEY><W><C>
++msg:0:2:Es un poco caro,<BR>pero un lujo de vez<BR>en cuando no está mal.<KEY><W><C>
++msg:1:1:¡Cuánto comiste, Tear!<BR>Con lo chiquita<BR>que eres...<KEY><W><C>
 =28 2
 +msg:0:2:N-no fue para tanto.<KEY><W><C>
 =31 21
 +msg:2:4:¡Aaaah, qué manera<BR>de comer!<KEY><W><C>
 =21 1
-+msg:3:8:Charme, en su caso diría<BR>que se dedicó más a beber<BR>que a comer.<KEY><W><C>
++msg:3:8:Charme, en su caso<BR>diría que se dedicó más<BR>a beber que a comer.<KEY><W><C>
 =4 1
 +msg:2:4:¡La cerveza es cebada!<BR>¡Es como si comiera pan!<BR>¡Es lo mismo!<KEY><W><C>
 =21 1
@@ -17,12 +17,12 @@
 =60 3
 +msg:3:8:Por cierto...<KEY>
 =64 1
-+msg:3:8:Me fijé en que tiene unos<BR>modales muy refinados<BR>al comer, Charme.<KEY>
++msg:3:8:Charme, veo que sus<BR>modales en la mesa<BR>son muy finos.<KEY>
 +msg:3:8:¿Los estudió en alguna<BR>parte?<KEY><W><C>
 =67 16
 +msg:2:4:¿Eh?<KEY><W><C>
 =84 2
-+msg:2:4:N-n-no, qué va. Lo normal,<BR>lo normaaal.<KEY><W><C>
++msg:2:4:N-n-no, qué va.<BR>Lo normal, lo normaaal.<KEY><W><C>
 =21 1
 +msg:3:8:Ah, ya veo...<KEY>
 +msg:3:8:Es que a mí eso de usar<BR>el cuchillo y el tenedor<BR>me cuesta un poco.<KEY>

@@ -19,7 +19,7 @@
 +msg:0:2:...¡No puede ser!<KEY><W><C>
 =39 2
 +msg:4:0:Cuánto tiempo, Tear.<KEY>
-+msg:4:0:Y encantado de conocerte,<BR>pequeña Recette.<KEY><W><C>
++msg:4:0:Y encantado<BR>de conocerte,<BR>pequeña Recette.<KEY><W><C>
 =100 1
 +msg:4:27:Soy Avare, presidente<BR>de la Financiera Terme.<KEY><W><C>
 =108 2
@@ -37,7 +37,7 @@
 +msg:0:2:¡¿Desde el principio<BR>iba usted tras el poder<BR>de Arma?!<KEY><W><C>
 =22 1
 +msg:4:27:Sí, así es. Y si te<BR>envié a esta ciudad<KEY>
-+msg:4:27:fue precisamente para que<BR>reunieras información.<KEY>
++msg:4:27:fue precisamente<BR>para que reunieras<BR>información.<KEY>
 +msg:4:27:¿No te lo había dicho?<KEY><W><C>
 =20 1
 +msg:0:2:...<KEY>
@@ -54,10 +54,10 @@
 +msg:4:27:En fin... No he venido<BR>a discutir contigo.<KEY>
 +msg:4:27:Conseguí la información<BR>sin necesidad de tus<BR>informes.<KEY>
 =75 1
-+msg:4:27:Aunque me salió algo cara.<KEY><W><C>
++msg:4:27:Aunque me salió<BR>algo cara.<KEY><W><C>
 =20 1
 +msg:0:2:¿Quién habría hecho<BR>semejante trato...?<KEY>
-+msg:0:2:Muy pocos saben del poder<BR>de Arma.<KEY><W><C>
++msg:0:2:Muy pocos saben<BR>del poder de Arma.<KEY><W><C>
 =39 2
 +msg:4:27:...Uy, hasta ahí puedo<BR>contar.<KEY>
 +msg:4:27:Cuando tienes a alguien<BR>en tus manos, hay que<BR>saber aprovecharlo.<KEY><W><C>
@@ -65,7 +65,7 @@
 +msg:0:2:¿En sus manos...?<KEY><W><C>
 =22 1
 +msg:4:27:En fin... Lamento<BR>que hayan venido hasta<BR>aquí para nada,<KEY>
-+msg:4:27:pero me temo que tendrán<BR>que volver por las buenas.<KEY>
++msg:4:27:pero me temo<BR>que tendrán que volver<BR>por las buenas.<KEY>
 =75 1
-+msg:4:27:Y si oponen resistencia...<KEY><W><C>
++msg:4:27:Y si oponen<BR>resistencia...<KEY><W><C>
 =181 8

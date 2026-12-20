@@ -6,7 +6,7 @@
 =36 2
 +msg:4:13:Últimamente me canso<BR>por cualquier cosa.<BR>¿Será la edad?<KEY><W><C>
 =40 2
-+msg:0:2:Cuando esté cansada,<BR>pruebe a comer algo dulce.<KEY>
++msg:0:2:Cuando esté cansada,<BR>pruebe a comer<BR>algo dulce.<KEY>
 +msg:0:2:El azúcar estimula<BR>el sistema parasimpático<BR>y ayuda a relajarse.<KEY><W><C>
 =44 2
 +msg:4:13:Ay, qué complicado<BR>suena eso.<KEY><W><C>

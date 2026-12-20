@@ -4,9 +4,9 @@
 =14 10
 +msg:1:1:¿Qué pasa?<KEY><W><C>
 =2 1
-+msg:0:2:Es hora de explicarte cómo<BR>funcionan las máquinas<BR>expendedoras.<KEY><W><C>
++msg:0:2:Es hora de explicarte<BR>cómo funcionan las<BR>máquinas expendedoras.<KEY><W><C>
 =23 1
-+msg:1:1:...¿Máquinas expendedoras?<KEY><W><C>
++msg:1:1:...¿Máquinas<BR>expendedoras?<KEY><W><C>
 =2 1
 +msg:0:2:Si instalas una, podrás<BR>vender más artículos<BR>en menos tiempo<KEY>
 +msg:0:2:que si atendieras a cada<BR>cliente en persona.<KEY><W><C>
@@ -24,17 +24,17 @@
 =46 3
 +msg:1:1:¡Sí!<KEY><W><C>
 =2 1
-+msg:0:2:...Ah, una cosa más.<BR>En las máquinas no puedes<BR>fijar precios.<KEY>
-+msg:0:2:Los objetos se venden<BR>siempre a su precio base.<BR>Tenlo presente.<KEY><W><C>
++msg:0:2:...Ah, una cosa más.<BR>En las máquinas no<BR>puedes fijar precios.<KEY>
++msg:0:2:Los objetos se venden<BR>siempre a su precio<BR>base. Tenlo presente.<KEY><W><C>
 =55 3
-+msg:1:1:Me va a dar pena no poder<BR>regatear con los clientes.<KEY><W><C>
++msg:1:1:Me va a dar pena<BR>no poder regatear<BR>con los clientes.<KEY><W><C>
 =59 3
 +msg:0:2:Sí, pero a cambio puedes<BR>vender muchos objetos.<KEY>
 +msg:0:2:Son muy prácticas,<BR>así que me gustaría que<BR>pusiéramos al menos una.<KEY><W><C>
 =64 2
 +msg:1:1:Ah, ya veo...<KEY><W><C>
 =67 2
-+msg:0:2:Y recuerda que la máquina<BR>en sí no se puede vender.<KEY><W><C>
++msg:0:2:Y recuerda<BR>que la máquina en sí<BR>no se puede vender.<KEY><W><C>
 =73 3
 +msg:1:1:¡Sí, entendido!<KEY><W><C>
 =77 6

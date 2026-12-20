@@ -14,23 +14,23 @@
 =39 2
 +msg:4:9:...<KEY><W><C>
 =42 15
-+msg:4:9:Sigo odiando a los humanos<BR>y a las hadas.<KEY>
++msg:4:9:Sigo odiando a los<BR>humanos y a las hadas.<KEY>
 +msg:4:9:...Los odio, pero...<KEY><W><C>
 =59 2
 +msg:1:1:...¿Sí?<KEY><W><C>
 =39 2
-+msg:4:9:Gasté más energía mágica<BR>de la cuenta para sellar<BR>al dios.<KEY>
-+msg:4:9:En este estado ni siquiera<BR>puedo volver al mundo<BR>de los demonios.<KEY>
++msg:4:9:Gasté más energía<BR>mágica de la cuenta<BR>para sellar al dios.<KEY>
++msg:4:9:En este estado ni<BR>siquiera puedo volver al<BR>mundo de los demonios.<KEY>
 +msg:4:9:¡Es el único motivo<BR>por el que me quedaré<BR>en esta ciudad!<KEY><W><C>
 =68 2
 +msg:1:1:Ya veo...<KEY>
 +msg:1:1:Pues entonces acabará<BR>por tomarnos cariño.<KEY>
-+msg:1:1:A los humanos, a las hadas<BR>y a esta ciudad también...<KEY>
++msg:1:1:A los humanos,<BR>a las hadas y a esta<BR>ciudad también...<KEY>
 +msg:1:1:¡Se lo garantizo!<KEY><W><C>
 =74 3
 +msg:4:9:Je... Qué garantía tan<BR>poco convincente.<KEY><W><C>
 =78 2
 +msg:1:1:¡Nada de eso! ¡Ayyy,<BR>qué malo es!<KEY><W><C>
 =25 1
-+msg:4:9:...Al menos parece que no<BR>me voy a aburrir.<KEY><W><C>
++msg:4:9:...Al menos parece que<BR>no me voy a aburrir.<KEY><W><C>
 =83 8

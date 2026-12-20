@@ -21,7 +21,7 @@
 =83 1
 +msg:3:10:Un poco seco...<KEY><W><C>
 =85 3
-+msg:3:10:¡Increíble! ¡Acertó todas!<BR>¿Quién es esa muchacha?<KEY><W><C>
++msg:3:10:¡Increíble!<BR>¡Acertó todas! ¿Quién<BR>es esa muchacha?<KEY><W><C>
 =89 16
 +msg:0:2:...<KEY><W><C>
 +msg:1:1:¿Eso se vale?<KEY><W><C>

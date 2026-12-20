@@ -18,7 +18,7 @@
 =82 2
 +msg:1:1:Pero... si son de los<BR>que crecen por aquí,<BR>creo que no pasa nada.<KEY><W><C>
 =85 2
-+msg:0:2:¿Acaso tú ya hiciste... la<BR>investigación pertinente?<KEY><W><C>
++msg:0:2:¿Acaso tú ya hiciste...<BR>la investigación<BR>pertinente?<KEY><W><C>
 =88 2
 +msg:1:1:Je, je.<KEY><W><C>
 =91 8

@@ -2,13 +2,13 @@
 =1 11
 +msg:4:5:...<KEY><W><C>
 =13 19
-+msg:1:1:¡Ah, Caillou! ¿Hoy también<BR>estás frente al orfanato?<KEY><W><C>
++msg:1:1:¡Ah, Caillou!<BR>¿Hoy también estás<BR>frente al orfanato?<KEY><W><C>
 =33 29
 +msg:4:5:¡Agh! ¡¿Tú otra vez?!<KEY><W><C>
 =63 15
 +msg:4:5:...Cuánto tiempo libre<BR>tienes.<KEY><W><C>
 =79 2
-+msg:1:1:¡N-no tengo tiempo libre!<BR>¡Estoy ocupadísima!<KEY><W><C>
++msg:1:1:¡N-no tengo<BR>tiempo libre!<BR>¡Estoy ocupadísima!<KEY><W><C>
 =85 3
 +msg:4:5:¡Pues deja de pararte<BR>a hablarme cada dos<BR>por tres!<KEY><W><C>
 =89 6

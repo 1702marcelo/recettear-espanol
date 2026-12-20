@@ -11,7 +11,7 @@
 =34 19
 +msg:1:1:¡¡Pedirle indicaciones<BR>a Nagi!! ¡Qué temeridad!<KEY><W><C>
 =54 20
-+msg:1:1:...Ya sabía yo que le iba<BR>a indicar un camino que no<BR>tiene nada que ver.<KEY><W><C>
++msg:1:1:...Ya sabía yo que le iba<BR>a indicar un camino que<BR>no tiene nada que ver.<KEY><W><C>
 =75 14
 +msg:0:2:Si ya lo sabías, vamos<BR>a ayudarlo de una vez.<KEY><W><C>
 =90 8

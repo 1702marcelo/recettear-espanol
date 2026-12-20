@@ -3,7 +3,7 @@
 +msg:2:0:...Así que es aquí.<KEY><W><C>
 +msg:2:0:Así que esta es la<BR>insolente tienducha de la<BR>que tanto hablan...<KEY><W><C>
 =41 1
-+msg:2:0:¡Qué poca cosa! ¿Por<BR>qué vendrá tanta gente?<BR>No hay quien lo entienda.<KEY><W><C>
++msg:2:0:¡Qué tienducha!<BR>¿Por qué vendrá tanta<BR>gente? No lo entiendo.<KEY><W><C>
 =43 8
 +msg:2:0:...En fin, da igual.<KEY><W><C>
 +msg:2:0:¡Mi elegante tienda<BR>les enseñará lo que es<BR>tener categoría!<KEY><W><C>
@@ -14,5 +14,5 @@
 =90 1
 +msg:2:0:"Recettear"... Disfruten<BR>mientras puedan de esos<BR>aires de grandeza.<KEY><W><C>
 =93 62
-+msg:2:0:¡Y te tengo dicho que me<BR>llames "señorita"!<BR>¿Entendido?<KEY><W><C>
++msg:2:0:¡Y te tengo dicho<BR>que me llames<BR>"señorita"! ¿Entendido?<KEY><W><C>
 =156 2

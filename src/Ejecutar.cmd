@@ -13,11 +13,18 @@ if not exist "Compilado\" (
   goto fin
 )
 echo Preparando el instalador local de Recettear...
-"%NET%\csc.exe" /noconfig /nologo /target:exe /platform:x64 /optimize+ /codepage:65001 /out:"Compilado\RecettearES.exe" /r:"%NET%\System.dll" /r:"%NET%\System.Core.dll" /r:"%NET%\System.Drawing.dll" src\Programa.cs src\Steam.cs src\Instalacion.cs src\Huellas.cs src\Interfaz.cs src\Etiquetas.cs src\Barra.cs src\Edicion.cs src\Recursos.cs src\Fuente.cs src\Textos.cs src\Atlas.cs src\Rotulos.cs src\Multimedia.cs src\Pelicula.cs src\Manual.cs src\Lectura.cs
-if errorlevel 1 (
-  echo No se pudo compilar. Comprueba el contenido de la carpeta y los permisos de escritura.
-  goto fin
-)
+set FUENTES=/r:"%NET%\System.Windows.Forms.dll" /r:"%NET%\System.dll" /r:"%NET%\System.Core.dll" /r:"%NET%\System.Drawing.dll" src\Programa.cs src\InicioSteam.cs src\Steam.cs src\Instalacion.cs src\Huellas.cs src\Interfaz.cs src\Etiquetas.cs src\Barra.cs src\Edicion.cs src\Recursos.cs src\Fuente.cs src\Textos.cs src\Atlas.cs src\Rotulos.cs src\Multimedia.cs src\Pelicula.cs src\Manual.cs src\Lectura.cs
+"%NET%\csc.exe" /noconfig /nologo /target:exe /platform:x64 /optimize+ /codepage:65001 /main:RecettearES.Programa /out:"Compilado\RecettearES.exe" %FUENTES%
+if errorlevel 1 goto errorcompilar
+if /i "%~1"=="steam" goto compilarlanzador
+if /i not "%~1"=="instalar" goto ejecutar
+:compilarlanzador
+"%NET%\csc.exe" /noconfig /nologo /target:winexe /platform:x64 /optimize+ /codepage:65001 /main:RecettearES.InicioSteam /out:"Compilado\RecettearSteam.exe" %FUENTES%
+if not errorlevel 1 goto ejecutar
+:errorcompilar
+echo No se pudo compilar. Comprueba el contenido de la carpeta y los permisos de escritura.
+goto fin
+:ejecutar
 "Compilado\RecettearES.exe" %*
 set "RESULTADO=%errorlevel%"
 :fin

@@ -7,7 +7,7 @@
 +msg:1:1:Qué contenta te veo.<BR>¿Te pasó algo bueno?<KEY>
 +msg:1:1:...<KEY><W><C>
 =34 14
-+msg:1:1:¡Un momento! ¡¿Ese olor?!<KEY>
++msg:1:1:¡Un momento!<BR>¡¿Ese olor?!<KEY>
 +msg:1:1:¡Es el flan de almendras<BR>de Komen, el del ramen<BR>de la calle Este!<KEY><W><C>
 =50 2
 +msg:2:6:¡Qué increíble, Recette!<BR>¡Adivinaste solo<BR>por el olor!<KEY><W><C>

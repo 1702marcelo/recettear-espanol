@@ -8,14 +8,14 @@
 =32 2
 +msg:1:1:Perdona, pero ya no<BR>estoy en edad de andar<BR>en esas cosas.<KEY><W><C>
 =36 2
-+msg:4:5:Ah, ¿sí...? Ahora que me<BR>acuerdo, ayer repartieron<KEY>
-+msg:4:5:pastel de lodo del<BR>Misisipi. El especial de<BR>Knulp, del mercado oeste.<KEY>
++msg:4:5:Ah, ¿sí...? Ahora<BR>que me acuerdo,<BR>ayer repartieron<KEY>
++msg:4:5:pastel de lodo<BR>del Misisipi, de Knulp,<BR>en el mercado oeste.<KEY>
 =40 1
 +msg:4:5:Qué delicia.<KEY><W><C>
 =42 15
 +msg:1:1:¡¿Cómo?!<KEY>
 =32 1
-+msg:1:1:¡¿Por qué no me avisaste<BR>a mí también?!<KEY>
++msg:1:1:¡¿Por qué no me<BR>avisaste a mí también?!<KEY>
 =60 1
 +msg:1:1:¡Yo quería probaaar!<KEY><W><C>
 =62 3

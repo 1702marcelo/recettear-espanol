@@ -17,7 +17,7 @@ namespace RecettearES
         {
             public int posicion, longitud;
         }
-        internal Edicion(string juego)
+        internal Edicion(string juego,string paqueteOriginal)
         {
             byte[] indice=File.ReadAllBytes(Path.Combine(juego,"lnkdatas.bin"));
             int n=Recursos.Entero(indice,0);
@@ -37,7 +37,7 @@ namespace RecettearES
                 directorio.Add(nombre,new Entrada{posicion=Recursos.Entero(indice,p+132),longitud=Recursos.Entero(indice,p+128)});
             }
             // Las correcciones oficiales tienen prioridad sobre el bloque base.
-            var actual=File.ReadAllBytes(Path.Combine(juego,"bmpdata.bin"));
+            var actual=File.ReadAllBytes(paqueteOriginal);
             Recorrer(actual,22,delegate(string archivo,byte[] datos){cambios.Add(archivo,datos);});
         }
         static string Nombre(byte[] b,int inicio,int limite)

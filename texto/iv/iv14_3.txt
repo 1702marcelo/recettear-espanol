@@ -4,14 +4,14 @@
 =25 2
 +msg:0:2:¿Sí?<KEY><C><W>
 =4 1
-+msg:1:1:¿Por qué se ven tantos<BR>aventureros en la taberna?<KEY>
-+msg:1:1:¿A todos les gusta beber?<KEY><C><W>
++msg:1:1:¿Por qué se ven<BR>tantos aventureros<BR>en la taberna?<KEY>
++msg:1:1:¿A todos<BR>les gusta beber?<KEY><C><W>
 =25 1
 +msg:0:2:Es cierto que a muchos<BR>aventureros les gusta<BR>el alcohol,<KEY>
-+msg:0:2:pero en la taberna también<BR>se ofrecen misiones.<KEY>
++msg:0:2:pero en la taberna<BR>también se ofrecen<BR>misiones.<KEY>
 +msg:0:2:Muchos vienen en busca<BR>de trabajo.<KEY><C><W>
 =4 1
-+msg:1:1:¿Eso no lo hacía solo<BR>el Gremio de Aventureros?<KEY><C><W>
++msg:1:1:¿Eso no lo hacía solo el<BR>Gremio de Aventureros?<KEY><C><W>
 =25 1
 +msg:0:2:En efecto, el gremio<BR>también acepta misiones.<KEY>
 +msg:0:2:Pero para pedir una allí<BR>debes tener la tarjeta<BR>de un aventurero.<KEY>
@@ -26,24 +26,24 @@
 +msg:0:2:Veamos qué se ofrece.<KEY><C><W>
 =53 3
 +msg:1:1:A ver, a ver...<KEY>
-+msg:1:1:"Busco un gatito perdido".<KEY>
-+msg:1:1:"Quiero comprar entradas.<BR>¿Alguien haría fila<BR>por mí?".<KEY>
-+msg:1:1:"Por favor, espanten a los<BR>cuervos del basurero".<KEY>
++msg:1:1:"Busco un gatito<BR>perdido".<KEY>
++msg:1:1:"Quiero comprar<BR>entradas. ¿Alguien<BR>haría fila por mí?".<KEY>
++msg:1:1:"Por favor, espanten<BR>a los cuervos<BR>del basurero".<KEY>
 +msg:1:1:"¡Busco novio!".<KEY><C><W>
 =61 14
 +msg:1:1:Sí que hay de todo...<KEY><C><W>
 =76 2
 +msg:0:2:Tengo la impresión<BR>de que los usan para<BR>cualquier recado,<KEY>
-+msg:0:2:pero eso también muestra<BR>lo integrados que están<BR>en la ciudad.<KEY><C><W>
++msg:0:2:pero eso también<BR>muestra lo integrados<BR>que están en la ciudad.<KEY><C><W>
 =54 2
 +msg:1:1:Ah, ya veo.<KEY><C><W>
 =84 22
 +msg:1:1:Oye, oye, ¿nosotras<BR>también podemos aceptar<BR>estas misiones?<KEY>
-+msg:1:1:Lo de buscar al gatito<BR>perdido podríamos hacerlo<BR>hasta nosotras...<KEY><C><W>
++msg:1:1:Lo de buscar al gatito<BR>perdido podríamos<BR>hacerlo hasta nosotras...<KEY><C><W>
 =108 2
 +msg:0:2:Ah, no... Nosotras<BR>no podemos.<KEY>
-+msg:0:2:Cualquiera puede poner una<BR>solicitud en la taberna.<KEY>
-+msg:0:2:Pero solo pueden aceptarla<BR>los miembros del Gremio<BR>de Aventureros.<KEY>
++msg:0:2:Cualquiera puede<BR>poner una solicitud<BR>en la taberna.<KEY>
++msg:0:2:Solo la pueden<BR>aceptar los del Gremio<BR>de Aventureros.<KEY>
 +msg:0:2:Así que, por nuestra<BR>parte, aceptar una<BR>misión...<KEY><C><W>
 =114 3
 +msg:1:1:Ah, qué lástima...<KEY><C><W>

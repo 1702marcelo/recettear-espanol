@@ -14,7 +14,7 @@
 =fracaso Arial_Black bi 84fff3/2cb5ff/2773ff 90000000:2.4:1:2 602043:2.4
 =fin Georgia i ffffff 99000000:6:0:2 2c1526:2
 =carga Georgia b ffffff 60000000:1
-=objetivo Trebuchet_MS b ffd900/60ff2e/ffe500 932f00:2
+=objetivo Trebuchet_MS b fffbd3/ffd968 651f05:1.6
 =avg Segoe_UI b fffefe 95000000:1:1:1 181321:1.1
 
 =reposo Trebuchet_MS b ffffff/9badd0 800a0d17:2.2:1:2 201726:1.3
@@ -47,7 +47,7 @@
 =aviso Segoe_UI b ffffff 151515:0.8
 =barrita Trebuchet_MS b ffff5c 5c3604:0.8
 =letra Segoe_UI b ffffff 3d2623:1.1
-=abrev Segoe_UI b ffffff
+=abrev Georgia bi ffffff
 =piso Trebuchet_MS bi d4ff00/7fce31 000000:1.5
 =cargando Trebuchet_MS bi e0f590 523b0a:0.8
 =guardando Trebuchet_MS b a0d5ff/103fc4 ffffff:1.6

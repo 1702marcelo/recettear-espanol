@@ -8,7 +8,7 @@
 =36 2
 +msg:2:20:...Oye, alumna modelo.<KEY><W><C>
 =39 2
-+msg:0:2:¿Me habla a mí, verdad?<BR>No creo merecer semejante<BR>título.<KEY><W><C>
++msg:0:2:¿Me habla a mí, verdad?<BR>No creo merecer<BR>semejante título.<KEY><W><C>
 =42 2
 +msg:2:20:Para mí, todas las que<BR>tienen el visto bueno<BR>del pueblo de las hadas<KEY>
 +msg:2:20:son alumnas modelo.<BR>Tooodas.<KEY><W><C>
@@ -16,7 +16,7 @@
 +msg:0:2:...¿Y usted?<KEY><W><C>
 =50 2
 +msg:2:20:Yo soy un caso especial.<KEY>
-+msg:2:20:Como hada fui un desastre.<BR>Huí al mundo de los<BR>humanos y me desplomé.<KEY>
++msg:2:20:Como hada fracasé.<BR>Huí al mundo humano<BR>y allí caí rendida.<KEY>
 +msg:2:20:Y ahí me encontró<BR>y me salvó el padre<BR>de la señorita.<KEY>
 +msg:2:20:Buscaba a alguien<BR>que aguantara el genio<BR>de su hijita, parece.<KEY>
 +msg:2:20:La señorita tendría<BR>unos cuatro años en ese<BR>entonces.<KEY><W><C>
@@ -32,9 +32,9 @@
 =47 2
 +msg:0:2:¿A qué se refiere...?<KEY><W><C>
 =74 2
-+msg:2:20:Uy, si tardo mucho se va<BR>a preocupar la señorita.<KEY>
++msg:2:20:Uy, si tardo mucho<BR>se va a preocupar<BR>la señorita.<KEY>
 =24 1
-+msg:2:20:¡Hasta otra! Sigan siendo<BR>buenas amigas suyas, ¿eh?<KEY><W><C>
++msg:2:20:¡Hasta otra!<BR>Sigan siendo buenas<BR>amigas suyas, ¿eh?<KEY><W><C>
 =79 5
 +msg:0:2:...<KEY>
 +msg:0:2:Un hada libre... ¿eh?<KEY>

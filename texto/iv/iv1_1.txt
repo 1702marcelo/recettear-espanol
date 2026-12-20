@@ -16,7 +16,7 @@
 =97 24
 +msg:1:1:Ah... Tear. Buenos<BR>díaaas...<KEY><C><W>
 =10 1
-+msg:0:2:¡Nada de "buenos díaaas"!<KEY>
++msg:0:2:¡Nada de "buenos<BR>díaaas"!<KEY>
 +msg:0:2:¿Hasta cuándo piensas<BR>dormir? ¡Hoy abrimos<BR>la tienda!<KEY><C><W>
 =126 2
 +msg:1:1:Ah, es verdad.<KEY><C><W>

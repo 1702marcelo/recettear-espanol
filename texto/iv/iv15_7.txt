@@ -7,7 +7,7 @@
 +msg:1:2:¡¿Monedas?! ¿Qué<BR>hacen ahí?<KEY><W><C>
 =42 1
 +msg:2:1:Tear, cuando ves<BR>una fuente,<KEY>
-+msg:2:1:¿no te entran unas ganas<BR>locas de tirar una moneda?<KEY><W><C>
++msg:2:1:¿no te entran<BR>unas ganas locas<BR>de tirar una moneda?<KEY><W><C>
 =51 2
 +msg:1:2:...<KEY>
 +msg:1:2:...No me digas que tú<BR>lo has hecho.<KEY><W><C>

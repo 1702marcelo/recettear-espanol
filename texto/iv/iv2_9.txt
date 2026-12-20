@@ -18,7 +18,7 @@
 +msg:0:2:Lo dices como si fuera<BR>la codicia en persona...<KEY><W><C>
 =11 1
 +msg:2:3:Vamos, vamos.<KEY>
-+msg:2:3:¡A mí también me encantan<BR>los cofres!<KEY><W><C>
++msg:2:3:¡A mí también<BR>me encantan los cofres!<KEY><W><C>
 =63 3
 +msg:0:2:Pero si acabo de decir<BR>que no...<KEY><W><C>
 =67 11

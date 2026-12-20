@@ -14,7 +14,7 @@
 =63 2
 +msg:2:0:¡No te acerques, humana!<KEY><W><C>
 =66 15
-+msg:1:1:Este... ¿Y ahora qué hago?<KEY><W><C>
++msg:1:1:Este... ¿Y ahora<BR>qué hago?<KEY><W><C>
 =57 1
 +msg:2:2:¡En guardia!<KEY><W><C>
 =84 8
@@ -26,7 +26,7 @@
 +msg:0:2:Sí... Aunque debo admitir<BR>que me sorprende.<KEY>
 +msg:0:2:Es rarísimo ver a una<BR>elfa tan joven.<KEY><W><C>
 =110 1
-+msg:1:1:¡No es momento de ponerse<BR>a admirarlaaa!<KEY><W><C>
++msg:1:1:¡No es momento de<BR>ponerse a admirarlaaa!<KEY><W><C>
 =112 5
 +msg:1:1:¡Ay, que viene!<KEY><W><C>
 =118 10

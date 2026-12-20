@@ -17,7 +17,7 @@
 =48 1
 +msg:4:0:...<KEY><W><C>
 =64 14
-+msg:1:1:Este... ¿Y ahora qué hago?<KEY><W><C>
++msg:1:1:Este... ¿Y ahora<BR>qué hago?<KEY><W><C>
 =79 12
 +msg:0:2:...¿Se puede saber qué<BR>estás haciendo?<KEY><W><C>
 =93 6
@@ -34,5 +34,5 @@
 =133 15
 +msg:1:1:Este... Tear, ¿sabes<BR>que das miedo hasta<BR>cuando sonríes?<KEY><W><C>
 =149 3
-+msg:1:1:¡Aaaah, que era bromaaaa!<KEY><W><C>
++msg:1:1:¡Aaaah,<BR>que era bromaaaa!<KEY><W><C>
 =153 8

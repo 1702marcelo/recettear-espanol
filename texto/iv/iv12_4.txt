@@ -18,7 +18,7 @@
 +msg:1:1:¿Sí?<KEY><W><C>
 =63 2
 +msg:4:19:...Na...<KEY>
-+msg:4:19:¡Nada, absolutamente nada!<KEY>
++msg:4:19:¡Nada, absolutamente<BR>nada!<KEY>
 +msg:4:19:¡Hazlo lo mejor<BR>que puedas!<KEY>
 =91 2
 +msg:4:19:¡Con tu permisooo!<KEY><W><C>

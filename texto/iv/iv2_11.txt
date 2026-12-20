@@ -7,7 +7,7 @@
 =28 14
 +msg:0:2:Perdón... Se llama<BR>"portal de regreso".<KEY>
 =21 1
-+msg:0:2:Si lo cruzas, volverás a<BR>la ciudad en un instante.<KEY>
++msg:0:2:Si lo cruzas,<BR>volverás a la ciudad<BR>en un instante.<KEY>
 +msg:0:2:Esta vez apareció al<BR>completar la mazmorra,<KEY>
 +msg:0:2:pero lo habitual es<BR>encontrarlos por el<BR>camino.<KEY>
 +msg:0:2:Según tengo entendido,<BR>aparecen en pisos<BR>múltiplos de cinco.<KEY><W><C>
@@ -19,14 +19,14 @@
 +msg:0:2:En ese caso, podrás<BR>reanudar la exploración<BR>en ese mismo piso.<KEY>
 +msg:0:2:En cambio, si no<BR>vuelves por el portal,<BR>empezarás de cero.<KEY><W><C>
 =13 1
-+msg:1:1:Entonces, ¿conviene volver<BR>a la ciudad en cuanto<BR>vea una puerta?<KEY><W><C>
++msg:1:1:Entonces, ¿conviene<BR>volver a la ciudad en<BR>cuanto vea una puerta?<KEY><W><C>
 =58 3
 +msg:0:2:Sí, si quieres ir<BR>a lo seguro, es lo más<BR>aconsejable.<KEY>
 =21 1
 +msg:0:2:Eso sí, cada vez<BR>que vuelves a la ciudad<BR>pasa el tiempo.<KEY>
-+msg:0:2:Además, se acaba el<BR>contrato con el aventurero<BR>y debes renovarlo.<KEY>
++msg:0:2:Y el contrato termina.<BR>Tendrás que volver a<BR>contratar al aventurero.<KEY>
 +msg:0:2:Si tienes prisa,<BR>quizá te convenga pasar<BR>de largo y seguir.<KEY>
-+msg:0:2:Puedes volver a reponer<BR>fuerzas o seguir adelante.<BR>Tú decides.<KEY><W><C>
++msg:0:2:Puedes volver a reponer<BR>fuerzas o seguir<BR>adelante. Tú decides.<KEY><W><C>
 =13 1
 +msg:1:1:Ya veo. Bueno, por ahora<BR>solo nos queda volver<BR>por la puerta.<KEY><W><C>
 =3 1

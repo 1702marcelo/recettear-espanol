@@ -4,7 +4,7 @@
 =25 2
 +msg:3:9:No, no hace falta,<BR>estoy bien así...<KEY><W><C>
 =28 2
-+msg:2:4:¡Que te sientes! ¿No<BR>querías preguntarme algo?<KEY><W><C>
++msg:2:4:¡Que te sientes!<BR>¿No querías<BR>preguntarme algo?<KEY><W><C>
 =31 2
 +msg:3:9:S-sí...<KEY><W><C>
 =34 5
@@ -19,7 +19,7 @@
 +msg:3:9:¿De qué hablas?<KEY><W><C>
 =44 2
 +msg:2:4:...Bueno, en fin.<KEY>
-+msg:2:4:La gran Charme, la mujer<BR>más bella de la ciudad,<BR>te lo contará todo.<KEY>
++msg:2:4:La gran Charme, la<BR>más bella de la ciudad,<BR>te lo contará todo.<KEY>
 =41 1
 +msg:2:4:¡Y ojo, lo de "Charme,<BR>la mujer más bella" es<BR>lo más importante!<KEY>
 +msg:2:4:Anótalo bien, ¿eh?<KEY><W><C>

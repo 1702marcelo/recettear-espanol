@@ -2,7 +2,7 @@
 =1 6
 +msg:2:11:Tu nivel mercantil mide<BR>lo buena que eres como<BR>comerciante.<KEY>
 +msg:2:11:Al subir de nivel podrás<BR>redecorar y ampliar<BR>la tienda.<KEY>
-+msg:2:11:¡Ah! A veces también habrá<BR>más productos a la venta<BR>en el gremio.<KEY>
-+msg:2:11:¿Que cómo subes de nivel?<BR>Compra y vende sin parar<BR>en tu tienda.<KEY>
++msg:2:11:¡Ah! A veces también<BR>habrá más productos<BR>a la venta en el gremio.<KEY>
++msg:2:11:¿Que cómo subes de<BR>nivel? Compra y vende<BR>sin parar en tu tienda.<KEY>
 +msg:2:11:Así vas ganando<BR>experiencia y, sin darte<BR>cuenta, subes de nivel.<KEY><W><C>
 =14 1

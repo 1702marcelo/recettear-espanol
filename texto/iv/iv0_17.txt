@@ -4,7 +4,7 @@
 =25 1
 +msg:1:1:¿Qué pasa? ¿A qué viene<BR>eso de repente?<KEY><W><C>
 =27 2
-+msg:3:2:Verás, hace un instante...<KEY><W><C>
++msg:3:2:Verás, hace<BR>un instante...<KEY><W><C>
 =30 10
 +msg:3:2:¡Completaste la<BR>enciclopedia de objetos!<KEY><W><C>
 =41 3
@@ -21,7 +21,7 @@
 +msg:1:1:Ejem...<KEY><C><W>
 =74 9
 +msg:3:2:¿De qué estás hablando?<KEY>
-+msg:3:2:Tú todavía eres una simple<BR>aprendiz de comerciante.<KEY><W><C>
++msg:3:2:Tú todavía eres<BR>una simple aprendiz<BR>de comerciante.<KEY><W><C>
 =85 3
 +msg:1:1:Ya me parecía... que ibas<BR>a decir eso.<KEY><W><C>
 =89 6

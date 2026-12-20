@@ -9,13 +9,13 @@
 =24 1
 +msg:4:5:Ya estás mintiendo<BR>otra vez...<KEY><W><C>
 =33 3
-+msg:1:1:Por cierto, Caillou,<BR>vienes mucho a la iglesia.<BR>¿Eres tan devoto?<KEY><W><C>
++msg:1:1:Caillou, vienes<BR>mucho a la iglesia.<BR>¿Eres tan devoto?<KEY><W><C>
 =38 2
 +msg:4:5:No es por devoción<BR>que vengo aquí.<KEY><W><C>
 =41 2
 +msg:1:1:¡Ah, ya sé! ¡Vienes<BR>por los dulces que dan<BR>después de rezar!<KEY><W><C>
 =44 3
-+msg:4:5:No entiendes nada. No me<BR>compares contigo.<KEY><W><C>
++msg:4:5:No entiendes nada. No<BR>me compares contigo.<KEY><W><C>
 =33 2
 +msg:1:1:¿Entonces por qué?<KEY><W><C>
 =51 2
@@ -25,9 +25,9 @@
 =56 2
 +msg:1:1:...¿Ah, sí?<KEY><W><C>
 =24 1
-+msg:4:5:Sí. Aunque últimamente no<BR>llega nada de interés.<KEY>
-+msg:4:5:Cada vez hay más gente<BR>que piensa que la magia es<BR>un estorbo para la fe.<KEY>
-+msg:4:5:Un día de estos la iglesia<BR>va a declararla herejía.<KEY><W><C>
++msg:4:5:Sí. Aunque últimamente<BR>no llega nada<BR>de interés.<KEY>
++msg:4:5:Cada vez más gente<BR>cree que la magia<BR>estorba a la fe.<KEY>
++msg:4:5:Un día de estos<BR>la iglesia va<BR>a declararla herejía.<KEY><W><C>
 =11 1
 +msg:1:1:Mmm... Parece un asunto<BR>complicado.<KEY><W><C>
 =66 3

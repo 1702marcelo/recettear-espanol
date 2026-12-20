@@ -1,6 +1,6 @@
 @iv/iv14_1.ivt
 =1 22
-+msg:3:14:Dicen que últimamente anda<BR>un ladrón por ahí.<KEY><W><C>
++msg:3:14:Dicen que últimamente<BR>anda un ladrón por ahí.<KEY><W><C>
 =24 2
 +msg:2:22:Qué peligro, ¿eh?<KEY><W><C>
 =4 1
@@ -9,7 +9,7 @@
 +msg:2:22:Qué miedo, caray.<KEY><W><C>
 =31 2
 +msg:3:14:Bueno, si solo se mete<BR>con los aventureros,<KEY>
-+msg:3:14:supongo que nosotros no<BR>tenemos mucho que temer...<KEY><W><C>
++msg:3:14:supongo que nosotros<BR>no tenemos mucho<BR>que temer...<KEY><W><C>
 =25 1
 +msg:2:22:Más vale prevenir que<BR>lamentar, muchacho.<KEY><W><C>
 =37 25

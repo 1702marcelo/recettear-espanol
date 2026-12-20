@@ -4,12 +4,12 @@
 =3 1
 +msg:1:1:¿Qué le pasa?<KEY><W><C>
 =21 1
-+msg:2:13:Es que no sé qué preparar<BR>para la cena...<KEY>
++msg:2:13:Es que no sé qué<BR>preparar para la cena...<KEY>
 +msg:2:13:Por más que lo pienso,<BR>se me ocurre siempre<BR>lo mismo.<KEY><W><C>
 =3 1
 +msg:1:1:¿Y qué se le ocurre?<KEY><W><C>
 =30 3
-+msg:2:13:Calabaza gratinada, oveja<BR>bomba gratinada, tiburón<BR>flotante gratinado...<KEY><W><C>
++msg:2:13:Gratén de calabaza,<BR>de oveja bomba,<BR>de tiburón flotante...<KEY><W><C>
 =34 15
 +msg:1:1:Todo gratinado...<KEY><W><C>
 =50 14

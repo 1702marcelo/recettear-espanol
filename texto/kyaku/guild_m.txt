@@ -3,57 +3,57 @@
 +msg00:00:sno:¿Me comprarías esto,<BR>pequeña?
 +msg00:00:sno:Tengo algo que quisiera<BR>venderte.
 +msg00:04:sno:¡Vengo a venderte<BR>algo bueno!
-+msg00:01:sno:¿Qué tal si pones esto<BR>a la venta en tu tienda?
++msg00:01:sno:¿Qué tal si pones<BR>esto a la venta<BR>en tu tienda?
 +msg00:01:sno:Mira lo que encontré.
 +msg00:04:sno:¡Te traje algo de lo<BR>bueno!
 +msg00:01:sno:¿No querrás algo así?
-+msg00:01:sno:¿No te vendría bien tener<BR>esto a la venta?
++msg00:01:sno:¿No te vendría bien<BR>tener esto a la venta?
 +msg00:01:sno:¿Verdad que esto le va<BR>bien a tu tienda?
-+msg00:03:sno:A ver si me compras esto.<C>Es que si lo dejo<BR>en casa, mi mujer no<BR>me deja en paz.
++msg00:03:sno:A ver si me compras<BR>esto.<C>Es que si lo dejo<BR>en casa, mi mujer no<BR>me deja en paz.
 +msg01:01:sno:Eh, dame esto, anda.
-+msg01:01:sno:Creo que voy a comprarme<BR>esto.
++msg01:01:sno:Creo que voy<BR>a comprarme esto.
 +msg01:01:sno:¿Cómo va el negocio?<BR>Ah, me llevo esto.
 +msg02:01:sno:Sí, eso está bien.
 +msg02:01:sno:Ya veo. Buena elección.
 +msg02:01:sno:Sabes lo que haces, ¿eh?
 +msg02:04:sno:¡Vaya, qué buena<BR>recomendación!
-+msg03:00:sno:¿No te parece que podrías<BR>ofrecer un poco más?
++msg03:00:sno:¿No te parece<BR>que podrías ofrecer<BR>un poco más?
 +msg03:00:sno:Podrías pagar un poco<BR>más, digo yo.
-+msg03:00:sno:¿No crees que te quedaste<BR>corta con la oferta?
++msg03:00:sno:¿No crees<BR>que te quedaste corta<BR>con la oferta?
 +msg03:00:sno:¿No me darías algo más?
 +msg03:00:sno:¿No es muy poco eso?
 +msg03:00:sno:Podrías subir un poquito<BR>más, ¿no?
 +msg03:03:sno:¿No puedes hacer<BR>un esfuerzo más?
-+msg03:03:sno:Sé que está dura la cosa,<BR>pero es un poco bajo.
-+msg04:00:sno:¿No te parece que podrías<BR>rebajarlo un poco?
++msg03:03:sno:Sé que está<BR>dura la cosa,<BR>pero es un poco bajo.
++msg04:00:sno:¿No te parece<BR>que podrías rebajarlo<BR>un poco?
 +msg04:00:sno:Podrías pedir un poco<BR>menos, digo yo.
-+msg04:00:sno:¿No te habrás pasado<BR>un poquito con ese precio?
++msg04:00:sno:¿No te habrás pasado un<BR>poquito con ese precio?
 +msg04:00:sno:¿No me lo dejarías<BR>más barato?
 +msg04:00:sno:¿No es muy caro eso?
 +msg04:00:sno:Podrías bajar un poquito<BR>más, ¿no?
 +msg04:03:sno:¿No puedes hacer<BR>un esfuerzo más?
-+msg04:03:sno:Sé que está dura la cosa,<BR>pero es un poco caro.
-+msg05:00:sno:Bueno, algo así esperaba.
++msg04:03:sno:Sé que está<BR>dura la cosa,<BR>pero es un poco caro.
++msg05:00:sno:Bueno, algo<BR>así esperaba.
 +msg05:04:sno:Sí, creo que eso está<BR>bastante bien.
 +msg06:02:sno:¡¿A dónde vas con un<BR>precio tan alto?!
 +msg06:02:sno:Así se te van a escapar<BR>los clientes.
-+msg06:03:sno:Te pasas, pequeña. Ya me<BR>estoy preocupando.
++msg06:03:sno:Te pasas, pequeña. Ya<BR>me estoy preocupando.
 +msg07:00:sno:No te pases tanto<BR>de la raya, ¿eh?
 +msg07:02:sno:Así se te van a escapar<BR>los clientes.
-+msg07:03:sno:Te pasas, pequeña. Ya me<BR>estoy preocupando.
++msg07:03:sno:Te pasas, pequeña. Ya<BR>me estoy preocupando.
 +msg08:00:sno:Eso no es.
 +msg09:00:sno:Si no hay, qué se le<BR>va a hacer.
 +msg09:01:sno:Cuando puedas, consigue<BR>algo de eso.
 +msg09:00:sno:Tener la tienda bien<BR>surtida también es<BR>importante.
 +msg09:00:sno:Nunca se sabe qué va<BR>a pedir un cliente.<C>Por eso te conviene<BR>tener tanta variedad<BR>como puedas.
 +msg10:00:sno:Ya, ya. No vale la pena<BR>insistir.
-+msg10:00:sno:Alargas mucho el regateo.<BR>No tengo más tiempo,<BR>me voy.
++msg10:00:sno:Alargas mucho<BR>el regateo. No tengo<BR>más tiempo, me voy.
 +msg11:00:sno:Ya, ya. No vale la pena<BR>insistir.
-+msg11:00:sno:Alargas mucho el regateo.<BR>No tengo más tiempo,<BR>me voy.
++msg11:00:sno:Alargas mucho<BR>el regateo. No tengo<BR>más tiempo, me voy.
 +msg12:00:sno:Ando buscando<BR><S>.
 +msg12:00:sno:¿Tienes<BR><S>?
 +msg12:01:sno:Quisiera comprar<BR><S>.
-+msg13:00:sno:Bueno, algo así esperaba.
++msg13:00:sno:Bueno, algo<BR>así esperaba.
 +msg13:04:sno:Sí, creo que eso está<BR>bastante bien.
 +msg15:00:sno:¿Me preparas <D1><BR><S>?<BR><DA> paso.
 +msg16:01:sno:¿Ya está mi pedido de<BR><S>?

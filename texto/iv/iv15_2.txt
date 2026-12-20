@@ -8,7 +8,7 @@
 =26 3
 +msg:1:1:¿Verdad que sí?<KEY><W><C>
 =30 12
-+msg:0:2:¿Ampliamos la selección<BR>de artículos refrescantes<BR>en la tienda?<KEY><W><C>
++msg:0:2:¿Ponemos más artículos<BR>refrescantes<BR>a la venta?<KEY><W><C>
 =43 2
 +msg:1:1:¡Sí! Buena idea.<KEY><W><C>
 =46 11

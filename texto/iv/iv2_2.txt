@@ -31,7 +31,7 @@
 =107 2
 +msg:1:1:Ah... Sí, soy Recette.<KEY><W><C>
 =110 2
-+msg:0:2:Me llamo Tear. Vengo<BR>de parte de la Financiera<BR>Terme.<KEY><W><C>
++msg:0:2:Me llamo Tear.<BR>Vengo de parte<BR>de la Financiera Terme.<KEY><W><C>
 =113 14
 +msg:1:1:Ah... ¿Finan... qué?<KEY><W><C>
 =58 1
@@ -44,7 +44,7 @@
 =147 2
 +msg:0:2:En pocas palabras,<BR>vengo a pedir que nos<BR>devuelvan el dinero.<KEY>
 =105 1
-+msg:0:2:De lo contrario, tendremos<BR>que embargar esta casa<BR>y todo lo que hay en ella.<KEY><W><C>
++msg:0:2:Si no pagan, tendremos<BR>que embargar la casa<BR>con todo lo que hay.<KEY><W><C>
 =3 1
 +msg:1:1:¿Embargar...?<KEY><W><C>
 =155 24
@@ -56,7 +56,7 @@
 +msg:0:2:Por lo visto, no.<KEY><W><C>
 =189 8
 +msg:0:2:El señor Lemongrass<BR>combatía con monstruos<BR>junto al cráter<KEY>
-+msg:0:2:de un volcán cuando<BR>desapareció. Pensé que tal<BR>vez habría vuelto.<KEY><W><C>
++msg:0:2:de un volcán cuando<BR>desapareció. Pensé que<BR>tal vez habría vuelto.<KEY><W><C>
 =199 4
 +msg:0:2:En fin, también había<BR>previsto esa posibilidad.<KEY><W><C>
 =3 1
@@ -68,32 +68,32 @@
 =21 1
 +msg:1:1:Si apenas tengo para<BR>mantenerme yo solita...<KEY><C><W>
 =186 2
-+msg:0:2:Tampoco te estoy pidiendo<BR>que lo pagues todo<BR>ahora mismo.<KEY>
++msg:0:2:Tampoco te estoy<BR>pidiendo que lo pagues<BR>todo ahora mismo.<KEY>
 +msg:0:2:Aún falta un poco para<BR>que venza el plazo.<KEY>
 +msg:0:2:Por lo tanto...<KEY><W><C>
 =3 1
-+msg:1:1:¿Van a venderme a un país<BR>lejano para saldar<BR>la deuda?<KEY>
-+msg:1:1:Dicen que de los órganos<BR>que vienen de a dos se<BR>puede vender uno.<KEY>
++msg:1:1:¿Van a venderme<BR>a un país lejano<BR>para saldar la deuda?<KEY>
++msg:1:1:¿Es cierto que si tengo<BR>dos órganos iguales<BR>puedo perder uno?<KEY>
 +msg:1:1:Y si es sangre lo<BR>que quieren, con comer<BR>muchas espinacas...<KEY><C><W>
 =228 16
 +msg:0:2:¡Escúchame, por favor!<KEY>
 =105 1
 +msg:0:2:No sé de dónde habrás<BR>sacado esas ideas,<KEY>
-+msg:0:2:pero no haremos nada<BR>de eso. Todo lo contrario.<KEY>
++msg:0:2:pero no haremos nada de<BR>eso. Todo lo contrario.<KEY>
 =88 1
 +msg:0:2:Precisamente me han<BR>enviado hasta aquí<KEY>
-+msg:0:2:para que no tengas<BR>que pensar en semejantes<BR>disparates.<KEY><W><C>
++msg:0:2:para que no tengas<BR>que pensar en<BR>semejantes disparates.<KEY><W><C>
 =251 14
 +msg:1:1:¿Y eso qué quiere<BR>decir...?<KEY><C><W>
 =58 1
-+msg:0:2:Para que puedas trabajar<BR>y pagar la deuda tú misma,<KEY>
++msg:0:2:Para que puedas<BR>trabajar y pagar<BR>la deuda tú misma,<KEY>
 +msg:0:2:voy a brindarte todo<BR>el apoyo que necesites.<KEY><W><C>
 =269 24
 +msg:1:1:¡¿QUÉÉÉÉÉ?!<KEY><C><W>
 =294 3
 +msg:1:1:P-pero yo... ¡Yo nunca<BR>he trabajado!<KEY><C><W>
 =298 2
-+msg:0:2:En este caso, poco importa<BR>si tienes experiencia<BR>laboral.<KEY>
++msg:0:2:En este caso,<BR>poco importa si tienes<BR>experiencia laboral.<KEY>
 +msg:0:2:Solo dime si estás<BR>dispuesta a trabajar.<KEY><C><W>
 =302 2
 +msg:1:1:Ay, ay, ay...<KEY><C><W>
@@ -111,9 +111,9 @@
 =58 1
 +msg:0:2:De hecho, ya lo tengo<BR>pensado.<KEY>
 +msg:0:2:Sabes que por aquí hay<BR>muchos aventureros,<BR>¿verdad?<KEY>
-+msg:0:2:Y esta casa da a una calle<BR>muy transitada.<KEY>
++msg:0:2:Y esta casa da a una<BR>calle muy transitada.<KEY>
 +msg:0:2:...Así que...<KEY>
-+msg:0:2:Vas a abrir una tienda de<BR>objetos en tu propia casa.<KEY><C><W>
++msg:0:2:Vas a abrir<BR>una tienda de objetos<BR>en tu propia casa.<KEY><C><W>
 =3 1
 +msg:1:1:...<KEY><C><W>
 =342 24

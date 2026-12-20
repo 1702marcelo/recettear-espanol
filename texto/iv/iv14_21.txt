@@ -8,11 +8,11 @@
 =39 2
 +msg:0:2:¡Perdone la molestia!<KEY><W><C>
 =42 2
-+msg:2:4:Si estás tú, no puedo<BR>llevarme a Recette a casa.<KEY><W><C>
++msg:2:4:Si estás tú,<BR>no puedo llevarme<BR>a Recette a casa.<KEY><W><C>
 =45 5
 +msg:1:1:¿L-llevarme a casa?<KEY><W><C>
 =4 1
-+msg:0:2:¡N-no permitiré semejante<BR>cosa por nada del mundo!<KEY><W><C>
++msg:0:2:¡N-no permitiré<BR>semejante cosa<BR>por nada del mundo!<KEY><W><C>
 =53 2
 +msg:2:4:Bromeaba, bromeaba.<BR>Mira que tomártelo tan<BR>en serio...<KEY><W><C>
 =56 3

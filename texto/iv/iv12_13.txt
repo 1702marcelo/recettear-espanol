@@ -11,7 +11,7 @@
 =60 2
 +msg:5:19:¡Recette! ¡Sal de aquí<BR>de inmediato!<KEY><W><C>
 =20 1
-+msg:1:1:¡¿Eh?! ¿Qué está pasando?<KEY><W><C>
++msg:1:1:¡¿Eh?! ¿Qué<BR>está pasando?<KEY><W><C>
 =65 7
 +msg:4:27:Cuidadito con hablar<BR>de más, ¿eh?<KEY><W><C>
 =74 6
@@ -26,10 +26,10 @@
 +msg:1:1:Una cosa que aparece<BR>cuando derrotas<BR>a un monstruo<KEY>
 +msg:1:1:y que les da experiencia<BR>a los aventureros al<BR>recogerla... ¿no?<KEY><W><C>
 =60 1
-+msg:4:27:Bueno, hasta ahí llega el<BR>saber de la gente común.<KEY>
-+msg:4:27:Pero la piedra mágica es,<BR>en esencia, la vida<BR>misma cristalizada.<KEY>
++msg:4:27:Bueno, hasta ahí<BR>llega el saber<BR>de la gente común.<KEY>
++msg:4:27:Pero la piedra mágica<BR>es, en esencia, la vida<BR>misma cristalizada.<KEY>
 +msg:4:27:Brota del polvo<BR>de las hadas y crece<BR>absorbiendo magia.<KEY>
-+msg:4:27:Y para reunir poder mágico<BR>con más eficacia aún...<KEY><W><C>
++msg:4:27:Y para reunir<BR>poder mágico<BR>con más eficacia aún...<KEY><W><C>
 =98 2
 +msg:5:19:¡Huyan de inmediato!<BR>¡Recette, Tear!<KEY><W><C>
 =101 2

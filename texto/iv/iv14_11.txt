@@ -4,7 +4,7 @@
 =31 25
 +msg:2:03:¡Eh! Si son Recette<BR>y Tear.<KEY><W><C>
 =29 1
-+msg:0:2:Con lo poco que tiene,<BR>¿qué hace en una taberna?<KEY><W><C>
++msg:0:2:Con lo poco que tiene,<BR>¿qué hace<BR>en una taberna?<KEY><W><C>
 =54 1
 +msg:2:03:Vine a ver qué misiones<BR>hay.<KEY><W><C>
 =62 2
@@ -14,17 +14,17 @@
 =68 2
 +msg:0:2:¿Cuál piensa aceptar<BR>esta vez?<KEY><W><C>
 =54 1
-+msg:2:03:Estaba pensando en alguna<BR>de estas de aquí.<KEY><W><C>
++msg:2:03:Estaba pensando en<BR>alguna de estas de aquí.<KEY><W><C>
 =73 2
 +msg:1:1:A ver, a ver...<KEY>
 +msg:1:1:"Por favor, acabe con el<BR>rey de los dragones".<KEY>
-+msg:1:1:"Acabar con el sumo<BR>sacerdote y los herejes".<KEY>
++msg:1:1:"Acabar con el sumo<BR>sacerdote<BR>y los herejes".<KEY>
 +msg:1:1:"Someter al dios de la<BR>destrucción".<KEY>
 +msg:1:1:"Derrotar al gran Rey<BR>Demonio del otro mundo".<KEY><W><C>
 =80 28
 +msg:1:1:Parecen un poquito<BR>difíciles...<KEY><W><C>
 =29 1
-+msg:0:2:Lo que me asombra es que<BR>haya algo así en el tablón<BR>de la taberna...<KEY><W><C>
++msg:0:2:Lo que me asombra es<BR>que haya algo así en el<BR>tablón de la taberna...<KEY><W><C>
 =54 2
 +msg:2:03:¡Parece que nadie<BR>las acepta y pagan<BR>una barbaridad!<KEY><W><C>
 =29 1
@@ -36,8 +36,8 @@
 =54 1
 +msg:2:03:¡Hasta otra!<KEY><W><C>
 =127 4
-+msg:0:2:Me temo que antes de<BR>decirle adiós a la pobreza<KEY>
++msg:0:2:Me temo que antes<BR>de decirle adiós<BR>a la pobreza<KEY>
 +msg:0:2:va a decirle adiós<BR>a este mundo...<KEY><W><C>
 =133 15
-+msg:1:1:Hay algo en Louie que me<BR>recuerda a papá...<KEY><W><C>
++msg:1:1:Hay algo en Louie que<BR>me recuerda a papá...<KEY><W><C>
 =149 6

@@ -9,7 +9,7 @@
 =26 3
 +msg:0:2:¿Una niña? ¿En un lugar<BR>así?<KEY><C><W>
 =2 1
-+msg:1:1:Parece que está llorando.<KEY><C><W>
++msg:1:1:Parece que está<BR>llorando.<KEY><C><W>
 =32 2
 +msg:0:2:¿Se habrá perdido?<KEY><C><W>
 =35 2

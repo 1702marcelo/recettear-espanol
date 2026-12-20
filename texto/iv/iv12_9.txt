@@ -4,7 +4,7 @@
 +msg:4:19:¡¡Suelte a Prime<BR>de inmediato!!<KEY><W><C>
 =24 1
 +msg:3:27:¿No estarás algo<BR>confundida?<KEY>
-+msg:3:27:Deberías recordar en qué<BR>posición estás antes<BR>de hablar.<KEY><W><C>
++msg:3:27:Deberías recordar<BR>en qué posición estás<BR>antes de hablar.<KEY><W><C>
 =27 14
 +msg:3:27:...En fin, tienes<BR>un carácter tan opuesto<BR>al de tu padre...<KEY>
 +msg:3:27:¿Acaso te pareces<BR>a tu madre?<KEY><W><C>
@@ -12,9 +12,9 @@
 +msg:4:19:¿Q-qué está diciendo?<KEY>
 +msg:4:19:De mi madre no tengo<BR>ningún recuerdo...<KEY><W><C>
 =48 22
-+msg:4:19:...¡Y no le servirá<BR>de nada cambiar de tema!<KEY><W><C>
++msg:4:19:...¡Y no le servirá de<BR>nada cambiar de tema!<KEY><W><C>
 =24 1
-+msg:3:27:Vaya, vaya... Qué señorita<BR>tan problemática.<KEY><W><C>
++msg:3:27:Vaya, vaya...<BR>Qué señorita<BR>tan problemática.<KEY><W><C>
 =73 21
 +msg:3:27:¡Oh! Parece que tenemos<BR>visitas.<KEY><W><C>
 =95 6

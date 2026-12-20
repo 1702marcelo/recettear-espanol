@@ -11,11 +11,11 @@ using System.Threading;
 namespace RecettearES
 {
     // Localización de los textos que el juego mantiene en sus tablas de datos.
-    // Se usa solo con Jugar.cmd. El archivo recettear.exe queda siempre intacto.
+    // Se usa con Steam o Jugar.cmd. El archivo recettear.exe queda siempre intacto.
     internal static class Etiquetas
     {
-        const string SumaTextos="f2d9f33ab72bf5e2366a780b3c59257d64a3e45932a41192755c92bbad111251";
-        const string SumaTabla="cc652dcb9e11bc245b6a02b7bfafae57df9cbb1d2de733c93be9548a66004912";
+        const string SumaTextos="0a6b46021844c36c726dd0f69ebd9905265bfc87a4165091ec5f6022381dae1e";
+        const string SumaTabla="5d28a8f1e60fd70e3d4a14caba12c1716d5c63eb30b0d116716a0d1f59725259";
         const string Titulo="RECETTEAR Ver. 1.108";
         const string Archivo="recettear.exe";
         // Intervalo de datos estáticos de esta edición. Nunca se accede al código.
@@ -137,13 +137,27 @@ namespace RecettearES
             }
             return null;
         }
-        static Process Abrir(string archivo)
+        static Process Abrir(string archivo,bool desdeSteam)
+        {
+            if(desdeSteam)return Esperar(archivo,true);
+            using(var peticion=new EventWaitHandle(true,EventResetMode.ManualReset,InicioSteam.Peticion(archivo)))
+                return Esperar(archivo,false);
+        }
+        static Process Esperar(string archivo,bool desdeSteam)
         {
             Process p=Local(archivo);
             if(p==null)
             {
-                Console.WriteLine("Abriendo Recettear desde Steam…");
-                Process.Start(new ProcessStartInfo("steam://rungameid/70400"){UseShellExecute=true});
+                if(desdeSteam)
+                {
+                    Console.WriteLine("Inicio desde la biblioteca de Steam.");
+                    InicioSteam.AbrirOriginal(archivo);
+                }
+                else
+                {
+                    Console.WriteLine("Abriendo Recettear desde Steam…");
+                    Process.Start(new ProcessStartInfo("steam://rungameid/70400"){UseShellExecute=true});
+                }
             }
             var reloj=Stopwatch.StartNew();
             while(reloj.Elapsed.TotalSeconds<120)
@@ -212,16 +226,16 @@ namespace RecettearES
             }
             finally {CloseHandle(juego);}
         }
-        internal static void Jugar(string juego,string raiz)
+        internal static void Jugar(string juego,string raiz,bool desdeSteam)
         {
             string ruta=Path.GetFullPath(Path.Combine(juego,Archivo));
             var etiquetas=Preparar(juego,raiz);
-            using(var proceso=Abrir(ruta))
+            using(var proceso=Abrir(ruta,desdeSteam))
             {
                 Traducir(proceso,ruta,etiquetas);
                 Barra.Traducir(proceso.MainWindowHandle);
             }
-            Console.WriteLine("¡Listo! Para la próxima sesión, vuelve a abrir Jugar.cmd.");
+            Console.WriteLine("¡Listo! Los menús de esta sesión están en español.");
         }
     }
 }

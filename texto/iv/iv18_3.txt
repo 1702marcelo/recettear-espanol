@@ -19,7 +19,7 @@
 =67 2
 +msg:1:1:...Griff, ¿sabe?<KEY>
 =53 1
-+msg:1:1:A veces parece un<BR>poquito... un señor mayor.<KEY><W><C>
++msg:1:1:A veces parece<BR>un poquito...<BR>un señor mayor.<KEY><W><C>
 =72 23
 +msg:4:9:¡¿C-cómo?!<KEY><W><C>
 =96 7

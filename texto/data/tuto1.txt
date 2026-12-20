@@ -1,25 +1,25 @@
 @data/tuto1.txt
 +0,CHR1,0,Bien. Te explicaré<BR>cómo comprar y vender<BR>mercancía.
 +0,CHR0,4,¡Sííí!
-+0,CHR1,0,Primero te daré una<BR>lección sobre cómo vender<BR>un artículo.
++0,CHR1,0,Primero te daré<BR>una lección sobre cómo<BR>vender un artículo.
 +0,CHR0,4,¡A sus órdenes,<BR>instructora!
 +0,CHR1,0,Bien, entonces...
 +0,CHR0,0,...
 +0,CHR1,0,...Cuando llega un<BR>cliente, lo primero es<BR>darle la bienvenida.
 +0,CHR0,0,Ah... ¡B-bienvenida!
-+0,CHR1,1,El saludo es fundamental.<BR>Procura hacerlo bien,<BR>por favor.
++0,CHR1,1,El saludo<BR>es fundamental. Procura<BR>hacerlo bien, por favor.
 +0,CHR1,0,Ahora sí, empecemos.
-+0,CHR1,0,Por lo general, el cliente<BR>te indicará el artículo<BR>que quiere comprar.
++0,CHR1,0,Por lo general,<BR>el cliente te dirá qué<BR>quiere comprar.
 +0,CHR1,0,Te mostraré cómo.
 =18 1
 +0,CHR1,0,¿Me podría vender esto?
 +0,CHR0,3,Ah... A ver, este...
 +0,CHR1,0,Fíjate en la ventana<BR>donde aparece el objeto<BR>en cuestión.
-+0,CHR1,0,Ahí puedes ver el nombre<BR>del objeto y su precio<BR>base.
++0,CHR1,0,Ahí puedes ver<BR>el nombre del objeto<BR>y su precio base.
 +0,CHR1,0,¡Presta especial atención<BR>al precio base! Es muy<BR>importante.
 +0,CHR1,0,Además, con el botón<BR>3 puedes consultar los<BR>detalles del objeto.
-+0,CHR1,0,Luego te toca decidir a<BR>qué precio vas a venderlo.
-+0,CHR1,0,En general, si vendes por<BR>encima del precio base,<BR>no pierdes dinero.
++0,CHR1,0,Luego te toca decidir<BR>a qué precio vas<BR>a venderlo.
++0,CHR1,0,En general, si vendes<BR>por encima del precio<BR>base, no pierdes dinero.
 +0,CHR1,0,Prueba a ponerle<BR>un precio.
 +0,CHR0,0,A ver...
 =35 1
@@ -31,19 +31,19 @@
 +11,CHR1,1,Eso es. Así se fija<BR>el precio de venta.
 =44 1
 +0,CHR1,0,Si el cliente acepta el<BR>precio que le propongas,<BR>se cierra el trato.
-+0,CHR1,0,Si pides demasiado, puede<BR>que se enoje y se vaya.
-+0,CHR1,0,Ahí está la dificultad.<BR>Hay que saber hasta dónde<BR>se puede llegar.
-+0,CHR1,0,Si le parece caro, pero no<BR>tanto como para irse,
++0,CHR1,0,Si pides demasiado,<BR>puede que se enoje<BR>y se vaya.
++0,CHR1,0,Ahí está la dificultad.<BR>Hay que saber hasta<BR>dónde se puede llegar.
++0,CHR1,0,Si le parece caro,<BR>pero no tanto<BR>como para irse,
 +0,CHR1,0,intentará regatear.
-+0,CHR1,0,En ese caso, tendrás que<BR>volver a fijar un precio.
-+0,CHR1,0,Si pides menos que antes,<BR>como es natural,
++0,CHR1,0,En ese caso,<BR>tendrás que volver<BR>a fijar un precio.
++0,CHR1,0,Si pides menos que<BR>antes, como es natural,
 +0,CHR1,0,tendrás muchas más<BR>posibilidades de cerrar<BR>el trato.
-+0,CHR1,0,Algunos clientes regatean<BR>solo por probar suerte,
-+0,CHR1,0,así que a veces comprarán<BR>aunque repitas el mismo<BR>precio.
++0,CHR1,0,Algunos clientes<BR>regatean solo por<BR>probar suerte,
++0,CHR1,0,así que a veces<BR>comprarán aunque<BR>repitas el mismo precio.
 +0,CHR1,0,Cuánto puedes regatear<BR>depende de la fidelidad<BR>del cliente.
 +0,CHR1,0,Al principio es probable<BR>que no te dejen insistir<BR>mucho,
 +0,CHR1,0,pero cuando conozcan<BR>mejor la tienda, tendrás<BR>más intentos.
-+0,CHR1,1,Bien, pongamos en práctica<BR>todo lo que hemos visto<BR>hasta ahora.
++0,CHR1,1,Bien, pongamos<BR>en práctica todo lo que<BR>hemos visto hasta ahora.
 =66 1
 +0,CHR0,1,¡Sí!
 =68 1
@@ -51,9 +51,9 @@
 +0,CHR1,1,¿Me vendería esto?
 =18 1
 +0,CHR0,0,...A ver, tengo que<BR>ponerle un precio, ¿no?
-+0,CHR0,0,Tenía que ser más alto que<BR>el precio base, ¿verdad?
++0,CHR0,0,Tenía que ser<BR>más alto que el precio<BR>base, ¿verdad?
 =74 2
-+20,CHR1,2,¡¿Venderlo a ese precio?!<BR>¿Qué entiendes tú por<BR>hacer negocios?
++20,CHR1,2,¡¿Venderlo a ese<BR>precio?! ¿Qué entiendes<BR>tú por hacer negocios?
 =77 1
 +21,CHR1,0,Bueno, es posible vender<BR>tan barato, pero no<BR>ganarás nada.
 +0,CHR1,0,Probemos con un precio<BR>algo más alto esta vez.
@@ -70,22 +70,22 @@
 +26,CHR1,0,Ahora vamos a practicar<BR>cómo negociar un<BR>descuento.
 =44 1
 +0,CHR1,0,En principio nos conviene<BR>bajar el precio poco<BR>a poco,
-+0,CHR1,0,pero las rondas de regateo<BR>son limitadas.
++0,CHR1,0,pero las rondas de<BR>regateo son limitadas.
 +0,CHR1,0,Intenta calcular cuánto<BR>quiere pagar el cliente<BR>y propón esa cifra.
-+0,CHR0,3,¿Y cómo sé cuánto quiere<BR>pagar...?
-+0,CHR1,0,Muchas tiendas cobran<BR>alrededor de un 30 % más<BR>que el precio base.
-+0,CHR1,0,No es garantía de que lo<BR>compren, pero úsalo<BR>como referencia.
-+0,CHR1,0,Por supuesto, cuanto más<BR>caro logres venderlo,<BR>más ganarás.
++0,CHR0,3,¿Y cómo sé cuánto<BR>quiere pagar...?
++0,CHR1,0,Muchas tiendas cobran<BR>alrededor de un 30 %<BR>más que el precio base.
++0,CHR1,0,No es garantía de que<BR>lo compren, pero úsalo<BR>como referencia.
++0,CHR1,0,Por supuesto, cuanto<BR>más caro logres<BR>venderlo, más ganarás.
 +0,CHR1,0,Empecemos.
 =68 1
 +0,CHR1,3,¿No podría dejármelo<BR>un poco más barato?
 +0,CHR0,0,A ver... Toca poner<BR>otro precio. Cuidado<BR>con bajarlo demasiado...
 =107 2
-+30,CHR1,3,¡¿No te parece demasiado<BR>barato?!<C>¡Así perderemos<BR>una fortuna!
++30,CHR1,3,¡¿No te parece<BR>demasiado barato?!<C>¡Así perderemos<BR>una fortuna!
 =111 1
 +31,CHR1,0,Si pides menos que el<BR>precio base, apenas<BR>tendrás ganancias.
 =111 1
-+32,CHR1,1,Bien. Una rebaja<BR>de ese tamaño me parece<BR>aceptable.
++32,CHR1,1,Bien. Una rebaja<BR>de ese tamaño<BR>me parece aceptable.
 =115 1
 +33,CHR1,0,Es más barato, pero<BR>dependerá del cliente<BR>que acepte ese precio.
 =115 1
@@ -98,7 +98,7 @@
 =126 2
 +0,CHR1,0,...Y así es, en líneas<BR>generales, como se hace.
 +0,CHR1,0,Ahora haremos todo<BR>el proceso de venta<BR>de principio a fin.
-+0,CHR1,0,La lección termina cuando<BR>logres venderme un objeto.
++0,CHR1,0,La lección termina<BR>cuando logres venderme<BR>un objeto.
 +0,CHR1,0,Comencemos.
 =132 1
 +-2,Inténtalo otra vez.<BR>Practica vendiéndome<BR>algo a mí.

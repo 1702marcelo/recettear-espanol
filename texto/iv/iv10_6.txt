@@ -3,7 +3,7 @@
 +msg:4:19:...<KEY>
 +msg:4:19:No está.<KEY><W><C>
 =16 2
-+msg:4:19:Para empezar, ¿qué hago yo<BR>en un lugar como este?<KEY><W><C>
++msg:4:19:Para empezar, ¿qué<BR>hago yo en un lugar<BR>como este?<KEY><W><C>
 =19 11
 +msg:1:20:Sabía que te iba<BR>a encontrar aquí...<KEY><W><C>
 =31 23
@@ -13,11 +13,11 @@
 +msg:1:20:...Mira que te cuesta<BR>decir lo que sientes.<KEY>
 +msg:1:20:¿Se habrán ido a alguna<BR>mazmorra?<KEY><W><C>
 =13 1
-+msg:4:19:Como si a mí me importara<BR>lo que hagan.<KEY>
++msg:4:19:Como si a mí me<BR>importara lo que hagan.<KEY>
 +msg:4:19:...¡Seguro que andan<BR>por ahí deslomándose!<KEY><W><C>
 =64 2
 +msg:1:20:...Bueno, ¿qué hacemos?<KEY>
-+msg:1:20:¿Vamos a buscar a Recette<BR>y compañía?<KEY><W><C>
++msg:1:20:¿Vamos a buscar<BR>a Recette y compañía?<KEY><W><C>
 =68 2
 +msg:4:19:...<KEY><W><C>
 =71 2

@@ -1,6 +1,6 @@
 @iv/iv2_8.ivt
 =1 13
-+msg:2:0:¡Que nooo! ¿Cuántas veces<BR>tengo que repetirlo?<KEY>
++msg:2:0:¡Que nooo!<BR>¿Cuántas veces tengo<BR>que repetirlo?<KEY>
 +msg:2:0:¡Sin trabajo no hay<BR>dinero y sin dinero no<BR>puedo comprar nada!<KEY>
 +msg:2:0:Si tuviera con qué<BR>equiparme, esa mazmorra<BR>de prueba...<KEY><W><C>
 =19 22
@@ -11,17 +11,17 @@
 =40 1
 +msg:1:1:¿Examen?<KEY><W><C>
 =12 1
-+msg:0:2:El Gremio de Aventureros<BR>no le da trabajo<BR>a cualquiera.<KEY>
-+msg:0:2:Solo al aprobar el examen<BR>te autorizan a ejercer<BR>de aventurero.<KEY>
++msg:0:2:El Gremio de<BR>Aventureros no le da<BR>trabajo a cualquiera.<KEY>
++msg:0:2:Solo al aprobar<BR>el examen te autorizan<BR>a ejercer de aventurero.<KEY>
 +msg:0:2:Ganarse la vida cuesta<BR>en todas partes.<KEY><W><C>
 =51 24
 +msg:0:2:¡Eso es! Se me acaba<BR>de ocurrir una idea.<KEY><W><C>
 =40 1
 +msg:1:1:...¿Eh? ¿Cuál?<KEY><W><C>
 =12 1
-+msg:0:2:Quizá podamos conocer a<BR>un aventurero sin esperar<BR>a que venga a la tienda.<KEY><W><C>
++msg:0:2:Tal vez veamos a algún<BR>aventurero sin esperar<BR>a que venga.<KEY><W><C>
 =80 5
-+msg:1:1:¿Y eso qué...? ¡Ah! ¿Tear?<KEY><W><C>
++msg:1:1:¿Y eso qué...?<BR>¡Ah! ¿Tear?<KEY><W><C>
 =86 13
 +msg:2:0:Uuuf...<KEY>
 +msg:2:0:Para llegar hasta aquí<BR>ya me gasté casi todo<BR>lo que traía.<KEY>
@@ -42,14 +42,14 @@
 +msg:2:0:Comerciantes... ¿Oyeron<BR>lo de antes?<KEY>
 +msg:2:0:Pues qué pena, pero<BR>no tengo ni un pix.<BR>No puedo comprar nada.<KEY><W><C>
 =40 1
-+msg:0:2:Eso de que no tiene dinero<BR>se le nota en la cara.<KEY><W><C>
++msg:0:2:Eso de que no tiene<BR>dinero se le nota<BR>en la cara.<KEY><W><C>
 =167 15
 +msg:1:1:...Tear sí que va<BR>al grano.<KEY><W><C>
 =183 2
-+msg:2:0:...¿Y qué quieren de este<BR>muerto de hambre?<KEY><W><C>
++msg:2:0:...¿Y qué quieren de<BR>este muerto de hambre?<KEY><W><C>
 =40 1
 +msg:0:2:¿Qué le parecería<BR>llevarnos a las dos<BR>al examen?<KEY>
-+msg:0:2:Nosotras le<BR>proporcionaremos el equipo<BR>que necesite.<KEY><W><C>
++msg:0:2:Nosotras<BR>le proporcionaremos<BR>el equipo que necesite.<KEY><W><C>
 =12 1
 +msg:2:0:Me vendría de perlas,<BR>pero... ¿por qué?<KEY><W><C>
 =191 2
@@ -57,8 +57,8 @@
 +msg:0:2:A cambio, en cuanto<BR>apruebe, nos dará<BR>su tarjeta.<KEY><W><C>
 =40 1
 +msg:1:1:¡Ah, ya entendí!<KEY>
-+msg:1:1:Acompañamos a este<BR>espadachín a la mazmorra<BR>de prueba,<KEY>
-+msg:1:1:nos hacemos amigos y así<BR>nos da su tarjeta, ¿no?<KEY><W><C>
++msg:1:1:Acompañamos<BR>a este espadachín a la<BR>mazmorra de prueba,<KEY>
++msg:1:1:nos hacemos amigos<BR>y así nos da<BR>su tarjeta, ¿no?<KEY><W><C>
 =199 2
 +msg:0:2:En este caso, la amistad<BR>es del todo opcional...<KEY>
 =52 1
@@ -76,7 +76,7 @@
 =12 1
 +msg:2:0:Cuento con ustedes...<BR>Este...<KEY><W><C>
 =40 1
-+msg:1:1:¡Soy Recette! Mucho gusto.<KEY><W><C>
++msg:1:1:¡Soy Recette!<BR>Mucho gusto.<KEY><W><C>
 =33 1
 +msg:0:2:Tear.<KEY><W><C>
 =225 3

@@ -1,5 +1,5 @@
 @iv/iv1_15.ivt
 =1 12
-+msg:0:2:Es nuestra primera compra.<BR>No hace falta llevarnos<BR>tantas cosas.<KEY>
-+msg:0:2:Creo que con lo que<BR>tenemos ya es suficiente.<KEY><KEY><W><C>
++msg:0:2:Es nuestra primera<BR>compra. No hace falta<BR>llevarnos tantas cosas.<KEY>
++msg:0:2:Creo que con lo<BR>que tenemos ya<BR>es suficiente.<KEY><KEY><W><C>
 =15 4

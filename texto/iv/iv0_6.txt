@@ -18,9 +18,9 @@
 +msg:3:2:he fijado una cantidad<BR>bastante modesta.<KEY>
 +msg:3:2:Pero tengo previsto<BR>aumentarla cada semana,<KEY>
 +msg:3:2:así que tenlo presente,<BR>por favor.<KEY>
-+msg:3:2:Cobraré la cuota de esta<BR>semana al finalizar<BR>el día de hoy.<KEY>
++msg:3:2:Cobraré la cuota<BR>de esta semana al<BR>finalizar el día de hoy.<KEY>
 =8 1
-+msg:3:2:Confío en que hoy también<BR>te esforzarás al máximo.<KEY><W><C>
++msg:3:2:Confío en que hoy<BR>también te esforzarás<BR>al máximo.<KEY><W><C>
 =89 3
 +msg:1:1:¡Sííí!<KEY><W><C>
 =93 6

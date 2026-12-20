@@ -4,7 +4,7 @@
 =13 27
 +msg:1:1:Je, je, je.<KEY>
 +msg:1:1:¡Puse todo mi talento<BR>en este camuflaje<BR>y quedó perfecto!<KEY>
-+msg:1:1:¡Era lo que debimos hacer<BR>desde el principio!<KEY><W><C>
++msg:1:1:¡Era lo que debimos<BR>hacer desde el principio!<KEY><W><C>
 =44 1
 +msg:0:2:¿Te das cuenta de que<BR>ahora las sospechosas<BR>somos nosotras?<KEY><W><C>
 +msg:1:1:¡No te preocupes por<BR>los detalles!<KEY><W><C>
@@ -22,12 +22,12 @@
 +msg:4:5:¡Ah! ¡¿E-Elan?!<KEY><W><C>
 =122 3
 +msg:5:7:No te quedes ahí parado,<BR>hombre. ¿Por qué no<BR>entras?<KEY>
-+msg:5:7:Todos tienen muchas ganas<BR>de verte, ¿sabes?<KEY><W><C>
++msg:5:7:Todos tienen muchas<BR>ganas de verte, ¿sabes?<KEY><W><C>
 =127 2
 +msg:4:5:...<KEY><W><C>
 =37 1
 +msg:5:7:No has asomado la cara<BR>ni una sola vez desde<BR>aquel día.<KEY>
-+msg:5:7:¿A qué viene tanta<BR>distancia entre nosotros?<KEY><W><C>
++msg:5:7:¿A qué viene<BR>tanta distancia<BR>entre nosotros?<KEY><W><C>
 =134 3
 +msg:4:5:N-no puedo. Yo ya no<BR>puedo entrar aquí...<KEY><W><C>
 =138 2
@@ -35,13 +35,13 @@
 =127 2
 +msg:4:5:No... No es eso, pero...<KEY><W><C>
 =122 2
-+msg:5:7:Entonces, ¿qué te detiene?<KEY>
-+msg:5:7:Aunque ahora vivas en otro<BR>sitio, todos siguen<BR>siendo tus amigos.<KEY>
-+msg:5:7:Y si tú eres feliz ahora,<BR>ellos también lo serán.<KEY><W><C>
++msg:5:7:Entonces, ¿qué<BR>te detiene?<KEY>
++msg:5:7:Aunque ahora vivas en<BR>otro sitio, todos siguen<BR>siendo tus amigos.<KEY>
++msg:5:7:Y si tú eres feliz<BR>ahora, ellos también<BR>lo serán.<KEY><W><C>
 =149 2
 +msg:4:5:...Elan.<KEY><W><C>
 =37 1
-+msg:5:7:Anda, ¿quieres que entre<BR>contigo si te da un poco<BR>de miedo?<KEY><W><C>
++msg:5:7:Anda, ¿quieres que entre<BR>contigo si te da<BR>un poco de miedo?<KEY><W><C>
 =154 2
 +msg:4:5:¡N-no hace falta!<BR>Yo puedo solo...<KEY><W><C>
 =157 2

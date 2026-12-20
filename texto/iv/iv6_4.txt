@@ -1,7 +1,7 @@
 @iv/iv6_4.ivt
 =1 23
 +msg:1:1:¡Oiga, usted!<KEY>
-+msg:1:1:¿Qué hace aquí escondido?<KEY><W><C>
++msg:1:1:¿Qué hace<BR>aquí escondido?<KEY><W><C>
 =26 24
 +msg:4:0:¡Uaaah!<KEY><W><C>
 =13 1
@@ -21,8 +21,8 @@
 +msg:1:1:Entonces, ¿por qué anda<BR>a escondidas?<KEY><W><C>
 =72 2
 +msg:4:7:...Últimamente me entra<BR>muy poco dinero.<KEY>
-+msg:4:7:Ni siquiera puedo<BR>comprarles dulces o fruta<BR>a los chicos,<KEY>
-+msg:4:7:con lo que les gusta...<BR>Y me da un poco de cosa<BR>entrar así.<KEY><W><C>
++msg:4:7:Ni siquiera puedo<BR>comprarles dulces<BR>o fruta a los chicos,<KEY>
++msg:4:7:con lo que les gusta...<BR>Y me da un poco<BR>de cosa entrar así.<KEY><W><C>
 =82 2
 +msg:1:1:Ah, conque era eso.<BR>Pero...<KEY><W><C>
 =85 2
@@ -49,7 +49,7 @@
 =49 1
 +msg:4:7:...<KEY><W><C>
 =118 2
-+msg:1:1:Vaya, lo están esperando.<BR>Y no beba tanto, ¿sí?<KEY><W><C>
++msg:1:1:Vaya, lo están<BR>esperando. Y no<BR>beba tanto, ¿sí?<KEY><W><C>
 =143 6
 +msg:4:7:...Ja, ja, ja. Me<BR>atrapaste.<KEY><W><C>
 =150 2
@@ -57,6 +57,6 @@
 =153 10
 +msg:0:2:...<KEY><W><C>
 =164 17
-+msg:4:7:Juraría que alguien me<BR>miró con muy malos ojos...<KEY>
++msg:4:7:Juraría que alguien<BR>me miró con muy malos<BR>ojos...<KEY>
 +msg:4:7:¿Me lo habré imaginado?<KEY><W><C>
 =183 5

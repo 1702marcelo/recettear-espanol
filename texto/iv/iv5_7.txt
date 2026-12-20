@@ -26,13 +26,13 @@
 =81 23
 +msg:1:1:¡¿Eh?!<KEY><W><C>
 =25 1
-+msg:2:0:¡No me digas que una enana<BR>como tú va a ser la dueña!<KEY><W><C>
++msg:2:0:¡No me digas<BR>que una enana como tú<BR>va a ser la dueña!<KEY><W><C>
 =108 2
 +msg:1:1:¡N-no es mentira!<BR>¡Sí soy la dueña!<KEY><W><C>
 =111 10
-+msg:0:2:¿Qué ocurre? ¿Por qué le<BR>gritas a un cliente?<KEY><W><C>
++msg:0:2:¿Qué ocurre? ¿Por qué<BR>le gritas a un cliente?<KEY><W><C>
 =122 1
-+msg:1:1:¡Teeeear! Escucha, escucha<BR>lo que me dijo...<KEY><W><C>
++msg:1:1:¡Teeeear! Escucha,<BR>escucha lo que me dijo...<KEY><W><C>
 +msg:0:2:De veras... ¿Ha habido<BR>algún problema?<KEY><W><C>
 =125 2
 +msg:2:0:...<KEY>
@@ -40,7 +40,7 @@
 =3 1
 +msg:0:2:¿Perdón?<KEY><W><C>
 =25 1
-+msg:2:0:Escasa resistencia física,<BR>gran intelecto y dotes<BR>para la gestión.<KEY>
++msg:2:0:Escasa resistencia<BR>física, gran intelecto<BR>y dotes para la gestión.<KEY>
 +msg:2:0:¿La única especie<BR>que logró integrarse<BR>en la sociedad humana?<KEY>
 +msg:2:0:...En tal caso,<KEY><W><C>
 =136 2
@@ -63,7 +63,7 @@
 +msg:1:1:¿Eh? Pero si ya lo<BR>tengo todo.<KEY><W><C>
 =25 1
 =208 14
-+msg:2:5:¡¿Qué?! ¡Mentira! ¡Si<BR>hay cosas casi imposibles<BR>de conseguir!<KEY>
++msg:2:5:¡¿Qué?! ¡Mentira!<BR>¡Si hay cosas casi<BR>imposibles de conseguir!<KEY>
 +msg:2:5:¿Acaso esta tienda es<BR>mejor de lo que parece?<KEY><W><C>
 =226 3
 +msg:1:1:¡Esta tienda es tan<BR>maravillosa como parece!<KEY><W><C>
@@ -75,15 +75,15 @@
 =238 15
 +msg:2:5:Ya estás otra vez<BR>con eso...<KEY>
 =167 1
-+msg:2:5:Bueno, aunque no seas<BR>la dueña, aprende al menos<BR>a atender bien.<KEY>
-+msg:2:5:Veo que esta tienda es<BR>útil. De ahora en adelante<BR>vendré a menudo.<KEY><W><C>
++msg:2:5:Bueno, aunque no seas<BR>la dueña, aprende<BR>al menos a atender bien.<KEY>
++msg:2:5:Esta tienda me sirve.<BR>Vendré a menudo.<KEY><W><C>
 =259 12
 +msg:1:1:¡Jum!<KEY>
 +msg:1:1:¡Si yo ya atiendo<BR>de maravilla!<KEY><W><C>
 =273 3
 +msg:0:2:Vamos, vamos, no te<BR>enojes tanto.<KEY><W><C>
 =278 5
-+msg:1:1:...Tear, hace rato que te<BR>veo muy contenta.<KEY><W><C>
++msg:1:1:...Tear, hace rato que<BR>te veo muy contenta.<KEY><W><C>
 =284 3
 +msg:0:2:N-no es cierto.<KEY><W><C>
 =288 6

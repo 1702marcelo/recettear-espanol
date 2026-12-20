@@ -4,7 +4,7 @@
 +msg:1:1:La plaza de noche da<BR>un poco de miedo. Hay<BR>demasiado silencio.<KEY><W><C>
 =24 2
 +msg:0:2:Sí. Será mejor que<BR>volvamos pronto.<KEY>
-+msg:0:2:Una niña que anda por ahí<BR>a estas horas corre<BR>ciertos peligros.<KEY><W><C>
++msg:0:2:Una niña que anda<BR>por ahí a estas horas<BR>corre ciertos peligros.<KEY><W><C>
 =28 3
 +msg:1:1:¡Sí!<KEY>
 +msg:1:1:Tienes razón. ¡Una niña<BR>tan linda a estas horas<BR>atrae problemas!<KEY><W><C>
@@ -21,7 +21,7 @@
 =91 5
 +msg:2:11:Vamos, vamos, no se<BR>asusten tanto. Soy yo.<KEY><W><C>
 =97 3
-+msg:0:2:Estuve a punto de llamar<BR>a la guardia.<KEY><W><C>
++msg:0:2:Estuve a punto<BR>de llamar a la guardia.<KEY><W><C>
 =101 2
 +msg:1:1:Y con toda la razón<BR>del mundo, ¿eh?<KEY><W><C>
 =104 15

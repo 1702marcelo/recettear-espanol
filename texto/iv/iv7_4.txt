@@ -8,7 +8,7 @@
 =50 3
 +msg:4:9:Je... Me recuerdas.<KEY><W><C>
 =54 2
-+msg:1:1:¿Vino a comprarnos algo?<KEY>
++msg:1:1:¿Vino a comprarnos<BR>algo?<KEY>
 +msg:1:1:¿Qué clase de artículo<BR>busca?<KEY><W><C>
 =57 2
 +msg:4:9:...No. Espera un momento.<KEY><W><C>
@@ -23,14 +23,14 @@
 =60 2
 +msg:1:1:¿Eh?<KEY><W><C>
 =13 1
-+msg:4:9:¡Te he dicho que salgas de<BR>esta ciudad ahora mismo!<KEY><W><C>
++msg:4:9:¡Te he dicho que salgas<BR>de esta ciudad<BR>ahora mismo!<KEY><W><C>
 =76 2
 +msg:1:1:¿P-por qué?<KEY><W><C>
 =57 2
 +msg:4:9:El motivo... no te lo<BR>puedo decir.<KEY><W><C>
 =83 2
 +msg:1:1:¡Entonces no quiero!<KEY>
-+msg:1:1:No tengo ninguna intención<BR>de irme de esta ciudad.<KEY><W><C>
++msg:1:1:No tengo ninguna<BR>intención de irme<BR>de esta ciudad.<KEY><W><C>
 =68 2
 +msg:4:9:¡¿Qué?! ¡Con lo que me<BR>ha costado...!<KEY><W><C>
 =60 2
@@ -53,7 +53,7 @@
 =13 1
 +msg:4:9:...<KEY>
 =101 1
-+msg:4:9:Si la próxima vez que nos<BR>veamos aún me consideras<BR>un cliente,<KEY>
++msg:4:9:Si la próxima vez<BR>que nos veamos aún me<BR>consideras un cliente,<KEY>
 +msg:4:9:tal vez te compre algo...<KEY><W><C>
 =60 2
 +msg:1:1:Soy comerciante.<KEY>

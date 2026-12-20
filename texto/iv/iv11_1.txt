@@ -1,7 +1,7 @@
 @iv/iv11_1.ivt
 =1 22
 +msg:0:2:A propósito...<BR>Últimamente, por aquí,<BR>cerca de la fuente,<KEY>
-+msg:0:2:cada vez más personas se<BR>quejan de que las obligan<BR>a comprar cosas carísimas.<KEY><W><C>
++msg:0:2:más y más gente dice<BR>que la obligan a comprar<BR>cosas carísimas.<KEY><W><C>
 +msg:1:1:¿Qué cosas caras?<KEY><W><C>
 +msg:0:2:Sobre todo cuadros<BR>y otras obras de arte<BR>difíciles de tasar.<KEY>
 +msg:0:2:Cobrar precios<BR>disparatados por obras<BR>que, para empezar,<KEY>
@@ -15,14 +15,14 @@
 =48 4
 +msg:0:2:Sí, ¿qué desea?<KEY><W><C>
 =53 3
-+msg:4:0:¿Les interesa la pintura?<KEY><W><C>
++msg:4:0:¿Les interesa<BR>la pintura?<KEY><W><C>
 =48 2
 +msg:1:1:¿Es una... postal?<KEY><W><C>
 =33 1
 +msg:0:2:¿El mar y unos peces?<BR>Qué bonito.<KEY><W><C>
 =63 2
 +msg:4:0:¿Verdad que sí?<KEY>
-+msg:4:0:¿Se imaginan qué maravilla<BR>tener un cuadro así<BR>de bonito en casa?<KEY><W><C>
++msg:4:0:¿Se imaginan tener<BR>en casa un cuadro<BR>tan bonito?<KEY><W><C>
 =67 3
 +msg:1:1:Perooo... No sé si<BR>quedaría bien en mi<BR>habitación.<KEY><W><C>
 =72 3
@@ -33,13 +33,13 @@
 +msg:1:1:Mmm...<KEY><W><C>
 =49 2
 +msg:0:2:...A propósito,<KEY>
-+msg:0:2:¿cuánto cuesta ese cuadro?<KEY><W><C>
++msg:0:2:¿cuánto cuesta<BR>ese cuadro?<KEY><W><C>
 =63 2
 +msg:4:0:Quinientos mil pix.<KEY><W><C>
 =89 25
 +msg:0:2:...Vámonos.<KEY><W><C>
 =115 7
-+msg:4:0:¡Ah, pero, pero...!<BR>También es una inversión,<BR>¿saben?<KEY>
++msg:4:0:¡Ah, pero, pero...!<BR>También es una<BR>inversión, ¿saben?<KEY>
 +msg:4:0:¡En el futuro valdrá<BR>mucho más!<KEY><W><C>
 =124 2
 +msg:0:2:¡No nos interesa!<KEY><W><C>
@@ -51,7 +51,7 @@
 +msg:4:0:...<KEY>
 =142 2
 +msg:4:0:¡Aaaah, maldita sea!<BR>Últimamente no me<BR>sale una.<KEY>
-+msg:4:18:¡Qué descaro! ¡Dejar<BR>con la palabra en la boca<BR>a la gran Euria!<KEY>
++msg:4:18:¡Qué descaro! ¡Dejar<BR>con la palabra en la<BR>boca a la gran Euria!<KEY>
 =146 1
 +msg:4:18:Con esa cara de boba<BR>que tenía la mocosa,<BR>creí que iba a picar.<KEY><W><C>
 =148 15
@@ -60,9 +60,9 @@
 =166 10
 +msg:1:3:¡Me cayó un dinerito<BR>extra! A ver, ¿qué<BR>como hoy...?<KEY><W><C>
 =177 5
-+msg:4:18:¡Holaaa! ¡Usted,<BR>el muchacho guapo de ahí!<KEY><W><C>
++msg:4:18:¡Holaaa! ¡Usted, el<BR>muchacho guapo de ahí!<KEY><W><C>
 =183 2
 +msg:1:3:¿Mmm? ¿Yo?<KEY><W><C>
 =63 2
-+msg:4:18:¡Sí, sí! Tengo una oferta<BR>buenísima que hacerle...<KEY><W><C>
++msg:4:18:¡Sí, sí! Tengo<BR>una oferta buenísima<BR>que hacerle...<KEY><W><C>
 =189 4

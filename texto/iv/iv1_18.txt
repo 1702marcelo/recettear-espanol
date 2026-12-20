@@ -4,14 +4,14 @@
 =25 3
 +msg:1:1:¡Buenos díaaas!<KEY><W><C>
 =29 2
-+msg:3:2:...Al fin llegó el día<BR>de pagar la última cuota.<KEY><W><C>
++msg:3:2:...Al fin llegó el día de<BR>pagar la última cuota.<KEY><W><C>
 =32 3
 +msg:1:1:¡Sí! Es hoy.<KEY><W><C>
 =36 2
-+msg:3:2:...Cierro los ojos y me<BR>vuelven retazos de tantos<BR>días de trabajo.<KEY><W><C>
++msg:3:2:...Cierro los ojos<BR>y me vuelven retazos de<BR>tantos días de trabajo.<KEY><W><C>
 =26 1
 +msg:1:1:Es que nos pasaron<BR>tantas cosas...<KEY>
-+msg:1:1:Entre unas cosas y otras,<BR>¡sí que nos costó!<KEY><W><C>
++msg:1:1:Entre unas cosas<BR>y otras, ¡sí<BR>que nos costó!<KEY><W><C>
 =43 2
 +msg:3:2:Por difícil que se<BR>vea la situación,<BR>no nos rindamos.<KEY>
 +msg:3:2:Y si nos sobra dinero,<BR>no bajemos la guardia.<KEY>

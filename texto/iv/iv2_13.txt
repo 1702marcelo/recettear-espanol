@@ -5,7 +5,7 @@
 +msg:1:1:...Esto... ¿Qué pasa<BR>en estos casos?<KEY><W><C>
 =3 1
 +msg:0:2:Como ya te adelanté,<KEY>
-+msg:0:2:si el aventurero cae,<BR>lo metemos en la barrera<BR>para salir.<KEY>
++msg:0:2:si el aventurero cae,<BR>lo metemos en la<BR>barrera para salir.<KEY>
 +msg:0:2:En principio, perderíamos<BR>todo lo que tanto nos<BR>costó recoger.<KEY>
 +msg:0:2:Pero gracias a esta<BR>caja especial del Gremio<BR>de Aventureros...<KEY>
 +msg:0:2:hasta nosotras podemos<BR>llevarnos un objeto.<BR>Uno solo.<KEY><W><C>

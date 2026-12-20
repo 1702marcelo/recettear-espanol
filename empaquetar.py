@@ -10,15 +10,15 @@ from pathlib import Path
 from zipfile import ZipFile, ZipInfo, ZIP_STORED
 
 RAIZ = Path(__file__).resolve().parent
-VERSION = "1.0.0"
+VERSION = "1.1.0"
 NOMBRE = "Recettear-ES-v" + VERSION + ".zip"
 FUENTES = (
-    "Atlas Barra Edicion Etiquetas Fuente Huellas Instalacion Interfaz Lectura Manual "
+    "Atlas Barra Edicion Etiquetas Fuente Huellas InicioSteam Instalacion Interfaz Lectura Manual "
     "Multimedia Pelicula Programa Recursos Rotulos Steam Textos"
 ).split()
 EXTRAS = [
     "LEEME.txt", "Instalar.cmd", "Verificar.cmd", "Lectura.cmd",
-    "Restaurar.cmd", "Jugar.cmd", "src/Ejecutar.cmd", "datos.sha256"
+    "Restaurar.cmd", "Jugar.cmd", "Steam.cmd", "src/Ejecutar.cmd", "datos.sha256"
 ] + ["src/" + f + ".cs" for f in FUENTES]
 PATRON = re.compile(
     r"Manual\.html|Escenas\.txt|rotulos/[01][0-9]\.txt|"
@@ -57,7 +57,7 @@ def publicar(carpeta):
     # Almacenar sin compresión evita diferencias entre versiones de zlib.
     with ZipFile(zip_path, "w", compression=ZIP_STORED) as z:
         for ruta, datos in sorted(entradas.items()):
-            info = ZipInfo("Recettear-ES/" + ruta, (2026, 12, 19, 0, 0, 0))
+            info = ZipInfo("Recettear-ES/" + ruta, (2026, 12, 20, 0, 0, 0))
             info.create_system = 3
             info.external_attr = 0o100644 << 16
             z.writestr(info, datos)

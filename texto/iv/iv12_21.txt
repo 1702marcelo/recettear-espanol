@@ -11,7 +11,7 @@
 +msg:3:27:Por ciertos motivos,<BR>este no es mi verdadero<BR>aspecto.<KEY>
 +msg:3:27:Un placer. Soy Avare,<BR>presidente de la<BR>Financiera Terme.<KEY><W><C>
 =61 2
-+msg:4:19:¡¿La F-Financiera Terme?!<KEY>
++msg:4:19:¡¿La F-Financiera<BR>Terme?!<KEY>
 =55 1
 +msg:4:19:¡¡La gran financiera<BR>que compró Bicbashi!!<KEY><W><C>
 =29 1
@@ -20,7 +20,7 @@
 =70 1
 +msg:3:27:Hasta me confió<BR>cierta información<BR>privilegiada...<KEY><W><C>
 =72 3
-+msg:4:19:¿D-de qué está hablando?<KEY><W><C>
++msg:4:19:¿D-de qué<BR>está hablando?<KEY><W><C>
 =76 2
 +msg:3:27:Je, je... Son cosas<BR>que una niña como tú no<BR>necesita saber.<KEY><W><C>
 =79 9
@@ -33,7 +33,7 @@
 +msg:1:20:¡¿Y tú quién eres?!<KEY><W><C>
 =29 1
 +msg:3:27:Esto me viene de<BR>maravilla.<KEY>
-+msg:3:27:Cuantas más hadas tenga,<BR>mejor...<KEY><W><C>
++msg:3:27:Cuantas más hadas<BR>tenga, mejor...<KEY><W><C>
 =108 15
 +msg:4:19:...¿A qué se refiere?<KEY><W><C>
 =124 3

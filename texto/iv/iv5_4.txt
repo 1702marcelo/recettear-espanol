@@ -15,11 +15,11 @@
 =63 2
 +msg:2:5:...<KEY>
 =66 1
-+msg:2:5:¿A qué viene ese "tachán"?<BR>Qué vergüenza ajena.<KEY><W><C>
++msg:2:5:¿A qué viene<BR>ese "tachán"?<BR>Qué vergüenza ajena.<KEY><W><C>
 =68 2
 +msg:1:1:¿Eeeh? Vaya falta<BR>de entusiasmo...<KEY><W><C>
 =71 2
-+msg:2:5:Con todo lo que me hiciste<BR>esperar, ¿qué querías?<KEY>
++msg:2:5:Con todo lo que<BR>me hiciste esperar,<BR>¿qué querías?<KEY>
 +msg:2:5:En fin, lo encargué,<BR>así que lo compraré.<KEY>
 =45 1
 +msg:2:5:Dale las gracias a la<BR>dueña de mi parte.<KEY><W><C>
@@ -28,7 +28,7 @@
 =81 15
 +msg:2:5:Ya estás otra vez<BR>con eso...<KEY>
 =45 1
-+msg:2:5:Bueno, aunque no seas<BR>la dueña, aprende al menos<BR>a atender bien.<KEY>
++msg:2:5:Bueno, aunque no seas<BR>la dueña, aprende<BR>al menos a atender bien.<KEY>
 +msg:2:5:Porque de ahora en<BR>adelante voy a venir<BR>a menudo.<KEY><W><C>
 =100 5
 +msg:1:1:¡Jum!<KEY>

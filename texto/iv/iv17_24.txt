@@ -3,14 +3,14 @@
 +msg:4:13:...<KEY><W><C>
 =16 19
 +msg:1:1:Hola.<KEY>
-+msg:1:1:Lleva un buen rato mirando<BR>el cielo. ¿En qué piensa?<KEY><W><C>
++msg:1:1:Lleva un buen rato<BR>mirando el cielo.<BR>¿En qué piensa?<KEY><W><C>
 =37 23
-+msg:4:13:Ay, qué vergüenza que me<BR>hayas visto así.<KEY><W><C>
++msg:4:13:Ay, qué vergüenza<BR>que me hayas visto así.<KEY><W><C>
 =61 2
 +msg:4:13:La verdad... Desde<BR>jovencita, mi sueño ha<BR>sido volar.<KEY>
 +msg:4:13:Siempre pensé "Ay,<BR>si tuviera alas como<BR>las hadas...".<KEY>
 +msg:4:13:Toda la vida las he<BR>envidiado.<KEY>
-+msg:4:13:¿Por qué será que los<BR>humanos no podemos volar?<KEY><W><C>
++msg:4:13:¿Por qué será<BR>que los humanos no<BR>podemos volar?<KEY><W><C>
 =67 2
 +msg:0:2:"Al no tener alas,<BR>los humanos vivieron<BR>en tierra, lado a lado.<KEY>
 +msg:0:2:Y así crearon lazos<BR>entre sí...".<KEY><W><C>

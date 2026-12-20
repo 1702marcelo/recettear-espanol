@@ -51,7 +51,7 @@
 =238 16
 +msg:3:2:...Lo que quiero decir<BR>es que,<KEY>
 +msg:3:2:si me voy, la tienda<BR>se irá a pique en dos<BR>días, ¿verdad?<KEY>
-+msg:3:2:¡Todavía te queda mucho<BR>que aprender y voy a ser<BR>muy exigente!<KEY><W><C>
++msg:3:2:¡Todavía te queda mucho<BR>que aprender y voy<BR>a ser muy exigente!<KEY><W><C>
 =137 2
 +msg:4:1:Ah...<KEY><W><C>
 =260 3

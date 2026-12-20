@@ -14,7 +14,7 @@
 =67 2
 +msg:1:1:P-pero no hacía falta,<BR>¿verdad, Tear?<KEY><W><C>
 =70 1
-+msg:0:2:Dices eso, pero no puedes<BR>ocultar esa sonrisa.<KEY><W><C>
++msg:0:2:Dices eso, pero no<BR>puedes ocultar<BR>esa sonrisa.<KEY><W><C>
 =72 1
 +msg:1:1:Je, je, ¿tú crees?<KEY><W><C>
 =74 2
@@ -24,7 +24,7 @@
 =80 2
 +msg:1:1:¿Por qué?<KEY><W><C>
 =59 2
-+msg:4:17:Les voy a hacer un retrato<BR>a las dos.<KEY><W><C>
++msg:4:17:Les voy a hacer<BR>un retrato a las dos.<KEY><W><C>
 =67 2
 +msg:1:1:¿De veras? ¡Qué ilusión!<KEY><W><C>
 =89 8
@@ -45,7 +45,7 @@
 =140 2
 +msg:4:17:¡Sí, miren!<KEY><W><C>
 =143 7
-+msg:1:1:¡Guau! ¿Esta soy yo? Me da<BR>un poquito de vergüenza...<KEY><W><C>
++msg:1:1:¡Guau! ¿Esta soy yo?<BR>Me da un poquito<BR>de vergüenza...<KEY><W><C>
 =44 1
 +msg:0:2:Disculpa... ¿Y yo?<KEY><W><C>
 =59 2

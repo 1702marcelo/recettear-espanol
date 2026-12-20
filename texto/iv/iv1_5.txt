@@ -4,7 +4,7 @@
 =14 10
 +msg:1:1:¿Eh? ¿Qué pasa?<KEY><W><C>
 =2 1
-+msg:0:2:Esa es la mesa que mejor<BR>se ve desde la calle.<KEY>
++msg:0:2:Esa es la mesa<BR>que mejor se ve<BR>desde la calle.<KEY>
 +msg:0:2:Ahí debes poner tu<BR>producto estrella, lo<BR>que más quieras vender.<KEY>
 +msg:0:2:Es también la cara<BR>de nuestro negocio,<KEY>
 +msg:0:2:así que pon especial<BR>cuidado al elegir qué<BR>vas a exponer.<KEY><W><C>

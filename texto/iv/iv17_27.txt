@@ -8,7 +8,7 @@
 =32 2
 +msg:1:1:¿Qué te pasa? Tienes<BR>mala cara.<KEY><W><C>
 =3 1
-+msg:2:6:Me comí la copa de helado<BR>infernal del Mountain<BR>en media hora...<KEY><W><C>
++msg:2:6:Me comí la copa<BR>de helado infernal del<BR>Mountain en media hora...<KEY><W><C>
 =37 3
 +msg:1:1:¡¿Quééé?!<KEY><W><C>
 =26 1
@@ -18,9 +18,9 @@
 =45 2
 +msg:2:6:Pero estaba riquísima.<BR>Y como me la terminé,<BR>me salió gratis.<KEY><W><C>
 =48 2
-+msg:1:1:Con lo chiquita que eres,<BR>¿dónde te cabe tanta<BR>comida?<KEY><W><C>
++msg:1:1:Con lo chiquita<BR>que eres, ¿dónde<BR>te cabe tanta comida?<KEY><W><C>
 =3 1
-+msg:2:6:Dicen que para los dulces<BR>una tiene otro estómago.<KEY><W><C>
++msg:2:6:Dicen que para los<BR>dulces una tiene<BR>otro estómago.<KEY><W><C>
 =26 1
 +msg:1:1:...Sí, pero...<KEY><W><C>
 =55 2

@@ -1,9 +1,9 @@
 @iv/iv17_21.ivt
 =1 27
-+msg:4:18:...Ay... ¿Qué voy a hacer?<KEY><W><C>
++msg:4:18:...Ay... ¿Qué voy<BR>a hacer?<KEY><W><C>
 =29 18
 +msg:0:2:Qué raro verla tan<BR>abatida.<KEY>
-+msg:0:2:¿Contrajo tantas deudas<BR>que ya no puede pagarlas?<KEY><W><C>
++msg:0:2:¿Contrajo tantas<BR>deudas que ya no<BR>puede pagarlas?<KEY><W><C>
 =50 2
 +msg:4:18:Mmm... No es eso, pero<BR>tampoco estás tan lejos.<KEY>
 +msg:4:18:La central me mandó un<BR>montón de estas cosas...<KEY><W><C>
@@ -21,9 +21,9 @@
 +msg:4:18:Con tanta agua de<BR>manantial tan limpia,<BR>aquí nadie necesita esto.<KEY>
 +msg:4:18:No hay manera de vender<BR>un purificador de agua.<KEY><W><C>
 =4 1
-+msg:0:2:Y le han enviado una gran<BR>cantidad, ¿verdad?<KEY><W><C>
++msg:0:2:Y le han enviado una<BR>gran cantidad, ¿verdad?<KEY><W><C>
 =84 3
-+msg:4:18:Aaaah, ¡esto es imposible!<KEY>
++msg:4:18:Aaaah, ¡esto<BR>es imposible!<KEY>
 +msg:4:18:¡La ruina! ¡Estoy<BR>en la ruina!<KEY>
 +msg:4:18:Buaaa... Adiós a mis<BR>sueños...<KEY><W><C>
 =90 3
@@ -31,7 +31,7 @@
 =94 22
 +msg:4:18:¿Eh? S-sí...<KEY><W><C>
 =4 1
-+msg:1:1:No entiendo mucho del<BR>asunto, ¡pero no se rinda!<KEY>
++msg:1:1:No entiendo mucho<BR>del asunto, ¡pero<BR>no se rinda!<KEY>
 +msg:1:1:Usted y yo vamos<BR>por caminos muy,<BR>muy distintos,<KEY>
 +msg:1:1:pero admiro que siga<BR>adelante aunque todos<BR>la rechacen.<KEY>
 =121 1
@@ -44,9 +44,9 @@
 +msg:4:18:¡Ya sé!<KEY>
 +msg:4:18:¡Si no hay demanda,<BR>me la invento!<KEY>
 =134 1
-+msg:4:18:¿Qué tal si echo unas<BR>impurezas en el manantial?<KEY><W><C>
++msg:4:18:¿Qué tal si echo<BR>unas impurezas<BR>en el manantial?<KEY><W><C>
 =136 16
-+msg:0:2:Me parece que hubiera sido<BR>mejor no decirle nada.<KEY><W><C>
++msg:0:2:Me parece que hubiera<BR>sido mejor no<BR>decirle nada.<KEY><W><C>
 =153 1
 +msg:1:1:Ja, ja, ja...<KEY><W><C>
 =155 8

@@ -5,7 +5,7 @@
 +msg:1:1:¿Qué te pasa, Tear?<KEY>
 +msg:1:1:¿En qué piensas a estas<BR>horas de la noche?<KEY><W><C>
 =29 2
-+msg:0:2:¿Y tú? Si no te acuestas<BR>pronto, mañana volverás<BR>a levantarte tarde.<KEY><W><C>
++msg:0:2:¿Y tú? Si no<BR>te duermes ya, mañana<BR>tampoco madrugarás.<KEY><W><C>
 =33 3
 +msg:1:1:Je, je. Puede seeer.<KEY><W><C>
 =37 3
@@ -14,9 +14,9 @@
 =42 2
 +msg:1:1:¿Tielle?<KEY>
 =45 1
-+msg:1:1:Es la primera vez que veo<BR>a una elfa...<KEY><W><C>
++msg:1:1:Es la primera vez<BR>que veo a una elfa...<KEY><W><C>
 =14 1
-+msg:0:2:Hay muchos pueblos<BR>que evitan a los humanos,<BR>además de los elfos.<KEY><W><C>
++msg:0:2:Hay muchos pueblos que<BR>evitan a los humanos,<BR>además de los elfos.<KEY><W><C>
 =49 4
 +msg:1:1:...¿Tan mal les caemos<BR>los humanos?<KEY><W><C>
 =54 2

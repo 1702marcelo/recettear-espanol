@@ -1,6 +1,6 @@
 @iv/iv7_3.ivt
 =1 22
-+msg:1:1:Ya está bastante oscuro.<KEY>
++msg:1:1:Ya está bastante<BR>oscuro.<KEY>
 =24 2
 +msg:1:1:Ahora que lo pienso...<BR>Creo que ya me pasó<BR>algo así.<KEY><W><C>
 =27 11
@@ -17,7 +17,7 @@
 +msg:4:0:¡Vete derechito a casa<BR>y a dormir!<KEY><W><C>
 =87 2
 +msg:1:1:¡Ay, no me trate como<BR>a una niña!<KEY>
-+msg:1:1:¡Aunque no lo parezca,<BR>soy la dueña de una tienda<BR>de objetos!<KEY><W><C>
++msg:1:1:¡Aunque no lo parezca,<BR>soy la dueña de una<BR>tienda de objetos!<KEY><W><C>
 =91 2
 +msg:4:0:Ah... Ya entiendo.<KEY>
 +msg:4:0:Por eso necesitas<BR>el "apoyo" de un hada<BR>tan competente.<KEY><W><C>
@@ -28,16 +28,16 @@
 =102 2
 +msg:0:2:...<KEY><W><C>
 =105 21
-+msg:1:1:La otra vez también se<BR>la pasó con que las hadas<BR>esto y lo otro.<KEY>
++msg:1:1:La otra vez también<BR>se la pasó con que las<BR>hadas esto y lo otro.<KEY>
 +msg:1:1:¿Qué le ha hecho Tear<BR>a usted?<KEY><W><C>
 =128 23
 +msg:1:1:Aaaah, ya sé.<KEY>
 =37 1
-+msg:1:1:Señor demonio, ¿a que está<BR>enamorado de Tear?<KEY><W><C>
++msg:1:1:Señor demonio, ¿a que<BR>está enamorado de Tear?<KEY><W><C>
 =154 3
 +msg:4:0:...¿Qué estás diciendo?<KEY><W><C>
 =4 1
-+msg:1:1:¿Es de los que fastidian<BR>a la chica que les gusta?<KEY>
++msg:1:1:¿Es de los que<BR>fastidian a la chica<BR>que les gusta?<KEY>
 +msg:1:1:No puede ser, Tear ya<BR>me tiene a mí...<KEY><W><C>
 =76 1
 +msg:4:0:Tú... Me parece que te<BR>has confundido.<KEY><W><C>
@@ -55,9 +55,9 @@
 +msg:1:1:Sí... Más o menos, ¿no?<KEY><W><C>
 =168 2
 +msg:4:0:Las hadas de antes<BR>solo eran caprichosas,<BR>traviesas y astutas.<KEY>
-+msg:4:0:Los humanos las<BR>detestaban. Estaban<BR>a punto de exterminarlas.<KEY>
++msg:4:0:Los humanos las<BR>detestaban. Estaban a<BR>punto de exterminarlas.<KEY>
 =32 1
-+msg:4:0:¿Sabes qué hicieron las<BR>hadas al verse en peligro?<KEY><W><C>
++msg:4:0:¿Sabes qué hicieron<BR>las hadas al verse<BR>en peligro?<KEY><W><C>
 =102 2
 +msg:0:2:...<KEY><W><C>
 =208 3
@@ -71,24 +71,24 @@
 =4 1
 +msg:1:1:...<KEY><W><C>
 =222 2
-+msg:4:0:Salvo los humanos<BR>convertidos en hadas por<BR>hechizos o maldiciones.<KEY>
++msg:4:0:Salvo quienes antes eran<BR>humanos y ahora son<BR>hadas por un maleficio.<KEY>
 +msg:4:0:Odio a las hadas<BR>por elegir someterse<BR>a los humanos.<KEY>
 =83 1
-+msg:4:0:Y odio aún más a los<BR>humanos, que solo piensan<BR>en sí mismos.<KEY><W><C>
++msg:4:0:Y odio aún más a los<BR>humanos, que solo<BR>piensan en sí mismos.<KEY><W><C>
 =231 3
 +msg:1:1:...No puede ser.<KEY><W><C>
 =76 1
-+msg:4:0:Quizá sea algo difícil<BR>de entender para una niña.<KEY>
++msg:4:0:Quizá sea algo difícil de<BR>entender para una niña.<KEY>
 =32 1
 +msg:4:0:Pero si no sabes de qué<BR>hablas, más te vale<BR>quedarte callada.<KEY><W><C>
 =78 2
-+msg:1:1:¡No! ¡No me voy a quedar<BR>callada!<KEY><W><C>
++msg:1:1:¡No! ¡No me voy<BR>a quedar callada!<KEY><W><C>
 =242 3
 +msg:4:0:¡¿Qué has dicho?!<KEY><W><C>
 =4 1
-+msg:1:1:Es verdad que hay un<BR>montón de cosas que no sé,<KEY>
-+msg:1:1:¡pero conozco a Tear mucho<BR>mejor que usted!<KEY>
-+msg:1:1:¡Si yo me esfuerzo tanto<BR>es porque Tear se desvive<BR>por ayudarme!<KEY>
++msg:1:1:Es verdad que hay<BR>un montón de cosas<BR>que no sé,<KEY>
++msg:1:1:¡pero conozco a Tear<BR>mucho mejor que usted!<KEY>
++msg:1:1:¡Si yo me esfuerzo<BR>tanto es porque Tear se<BR>desvive por ayudarme!<KEY>
 +msg:1:1:Así que no voy a dejar<BR>que hable mal de ella...<KEY>
 =252 1
 +msg:1:1:¡No le permito que<BR>menosprecie todo lo<BR>que hace Tear!<KEY><W><C>
@@ -103,7 +103,7 @@
 +msg:4:0:...Ya veo.<KEY>
 =91 1
 +msg:4:9:Soy Griff. Griff,<BR>el demonio.<KEY>
-+msg:4:9:Aunque de poco te servirá<BR>recordar mi nombre.<KEY><W><C>
++msg:4:9:Aunque de poco<BR>te servirá recordar<BR>mi nombre.<KEY><W><C>
 =271 3
 +msg:1:1:...<KEY><W><C>
 =275 3
@@ -111,7 +111,7 @@
 =83 1
 +msg:4:9:La noche es peligrosa.<BR>Vuelvan a casa ya.<KEY><W><C>
 =281 6
-+msg:1:1:...¿Eh? ¿Se habrá<BR>preocupado por nosotras?<KEY><W><C>
++msg:1:1:...¿Eh? ¿Se habrá<BR>preocupado<BR>por nosotras?<KEY><W><C>
 =60 1
 +msg:0:2:...<KEY><W><C>
 =10 1

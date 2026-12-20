@@ -4,7 +4,7 @@
 =24 2
 +msg:1:1:Tiene su encanto, ¿no?<KEY><W><C>
 =19 1
-+msg:0:2:¿Ah, sí? ¡Pues yo no se lo<BR>veo por ninguna parte!<KEY><W><C>
++msg:0:2:¿Ah, sí? ¡Pues<BR>yo no se lo veo<BR>por ninguna parte!<KEY><W><C>
 =9 1
 +msg:1:1:...<KEY>
 =24 1

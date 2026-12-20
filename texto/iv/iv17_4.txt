@@ -7,7 +7,7 @@
 +msg:4:19:Próximamente, padre<BR>y yo daremos un paseo<BR>en dirigible.<KEY><W><C>
 =29 2
 +msg:1:1:Un dirigible es uno<BR>de esos barcos enormes<BR>que vuelan, ¿verdad?<KEY>
-+msg:1:1:Qué suerte... Vas a poder<BR>subir a uno.<KEY><W><C>
++msg:1:1:Qué suerte... Vas<BR>a poder subir a uno.<KEY><W><C>
 =33 3
 +msg:4:19:Oh, jo, jo, jo. Puedes<BR>asombrarte un poco más,<BR>si quieres.<KEY><W><C>
 =37 3
@@ -17,7 +17,7 @@
 +msg:4:19:¿Eh?<KEY>
 +msg:4:19:...<KEY><W><C>
 =46 2
-+msg:4:19:N-no me digas que ni eso<BR>sabes. Qué ignorancia<BR>la tuya.<KEY><W><C>
++msg:4:19:N-no me digas<BR>que ni eso sabes.<BR>Qué ignorancia la tuya.<KEY><W><C>
 =49 14
 +msg:4:19:¡P-Prime!<KEY><W><C>
 =64 13
@@ -35,21 +35,21 @@
 =93 4
 +msg:1:1:¡¿De veras?!<KEY><W><C>
 =21 1
-+msg:3:20:Por poca magia que tenga<BR>cada uno, si llenas<BR>el dirigible, alcanza.<KEY>
++msg:3:20:Aunque cada uno<BR>tenga poca magia,<BR>con la nave llena basta.<KEY>
 +msg:3:20:Por eso no puede zarpar<BR>hasta reunir suficientes<BR>pasajeros.<KEY><W><C>
 =102 2
 +msg:1:1:Ahhh...<KEY><W><C>
 =26 2
 +msg:4:19:C-cultura general,<BR>desde luego.<KEY><W><C>
-+msg:3:20:Eso sí, la velocidad<BR>depende de cuántos viajen<BR>y de su poder mágico.<KEY>
-+msg:3:20:El problema es que no<BR>hay forma de saber a qué<BR>hora vas a llegar.<KEY><W><C>
++msg:3:20:Eso sí, la velocidad<BR>varía según el pasaje<BR>y su magia.<KEY>
++msg:3:20:El problema es que no<BR>hay forma de saber<BR>a qué hora vas a llegar.<KEY><W><C>
 =110 2
 +msg:1:1:Ahora que lo dices, oí<BR>que suelen llegar tarde.<KEY>
 +msg:1:1:...Conque era por eso.<KEY><W><C>
 =21 1
 +msg:4:19:¿Lo entendiste?<KEY><W><C>
 =116 3
-+msg:1:1:¡Sí, ya entendí! Siento<BR>que ahora soy un poquito<BR>más lista.<KEY><W><C>
++msg:1:1:¡Sí, ya entendí!<BR>Siento que ahora soy<BR>un poquito más lista.<KEY><W><C>
 =33 3
 +msg:4:19:¡Oh, jo, jo, jo!<BR>Agradécemelo, anda.<KEY><W><C>
 =124 20

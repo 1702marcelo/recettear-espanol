@@ -6,17 +6,17 @@
 =35 2
 +msg:4:18:¡Invertir es lo más<BR>básico de lo básico!<KEY><W><C>
 =38 2
-+msg:0:2:Bueno, comparado con sus<BR>ideas anteriores,<BR>parece un avance.<KEY><W><C>
++msg:0:2:Bueno, comparado con<BR>sus ideas anteriores,<BR>parece un avance.<KEY><W><C>
 +msg:1:1:Yo... no sé si entiendo<BR>mucho de esas cosas.<KEY><W><C>
 =42 2
-+msg:4:18:¡La clave es apostar<BR>por algo que esté a punto<BR>de crecer!<KEY>
++msg:4:18:¡La clave es apostar<BR>por algo que esté<BR>a punto de crecer!<KEY>
 +msg:4:18:A ver...<KEY><W><C>
 =46 2
 +msg:4:18:¿Qué tal Bicbashi?<KEY><W><C>
 =49 23
 +msg:0:2:¡¿No le parece que ya<BR>ha crecido más que<BR>suficiente?!<KEY><W><C>
 =73 2
-+msg:4:18:¡Pues la Financiera Terme!<KEY><W><C>
++msg:4:18:¡Pues la Financiera<BR>Terme!<KEY><W><C>
 =76 3
 +msg:0:2:¡Mal, muy mal!<KEY><W><C>
 =80 3
@@ -25,14 +25,14 @@
 =38 2
 +msg:0:2:Veamos...<KEY><W><C>
 =88 2
-+msg:0:2:¿Qué le parece Recettear?<BR>Está en pleno crecimiento.<KEY><W><C>
++msg:0:2:¿Qué le parece<BR>Recettear? Está<BR>en pleno crecimiento.<KEY><W><C>
 =91 2
 +msg:4:18:...<KEY><W><C>
 =94 3
 +msg:4:18:Ay, qué estupidez...<KEY><W><C>
 =98 16
-+msg:1:1:Este... No es que entienda<BR>mucho de esto,<KEY>
++msg:1:1:Este... No es que<BR>entienda mucho de esto,<KEY>
 +msg:1:1:pero creo que acaban<BR>de burlarse de mí<BR>de lo lindo...<KEY><W><C>
 =116 1
-+msg:0:2:Bueno... Era de esperarse.<KEY><W><C>
++msg:0:2:Bueno... Era<BR>de esperarse.<KEY><W><C>
 =118 8

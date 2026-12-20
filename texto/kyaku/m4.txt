@@ -5,7 +5,7 @@
 +msg00:01:sno:¿No querrías comprarme<BR>esto?
 +msg01:01:sno:¿Me darías esto, hija?
 +msg01:01:sno:¿Me vendes esto?
-+msg01:04:sno:Andaba yo buscando esto.
++msg01:04:sno:Andaba yo<BR>buscando esto.
 +msg01:04:sno:¡Esto es, esto!
 +msg01:00:sno:Me lo encargó mi nuera.
 +msg02:01:sno:¡Eso, eso!
@@ -14,15 +14,15 @@
 +msg03:00:sno:Qué poquito, hija.
 +msg03:03:sno:¿Tan poco vale?
 +msg03:03:sno:Eso es demasiado poco.
-+msg03:03:sno:¿No podría ser algo más?
-+msg03:03:sno:¿No me pagarías un poquito<BR>más, hija?
++msg03:03:sno:¿No podría ser<BR>algo más?
++msg03:03:sno:¿No me pagarías<BR>un poquito más, hija?
 +msg03:03:sno:¿Es algo de tan poco<BR>valor?
 +msg03:00:sno:¿No se puede subir<BR>un poco?
 +msg04:03:sno:Quisiera que me lo<BR>dejaras más barato.
 +msg04:03:sno:¿Tanto cuesta?
 +msg04:02:sno:¡Caro, caro! ¡Más<BR>barato, hija!
-+msg04:03:sno:Es demasiado caro. ¿No me<BR>harías una rebajita?
-+msg04:03:sno:¿Es tan caro? ¿No podría<BR>ser menos?
++msg04:03:sno:Es demasiado caro. ¿No<BR>me harías una rebajita?
++msg04:03:sno:¿Es tan caro?<BR>¿No podría ser menos?
 +msg04:03:sno:A ese precio no lo<BR>puedo comprar.
 +msg04:03:sno:¿No me lo rebajarías<BR>un poquito, hija?
 +msg04:03:sno:¿Es algo tan costoso?
@@ -55,7 +55,7 @@
 +msg13:00:sno:Por ahí andará.
 +msg13:00:sno:Eso debe de valer.
 +msg13:00:sno:Bueno... Sí, algo así.
-+msg15:00:sno:Quisiera <D1><BR><S>...<C><DA> vendré a<BR>comprar. ¿Me lo preparas?
++msg15:00:sno:Quisiera <D1><BR><S>...<C><DA><BR>vendré a comprar.<BR>¿Me lo preparas?
 +msg16:00:sno:¿Ya está mi pedido de<BR><S>?
 +msg17:03:sno:Qué remedio, hija.
 +msg18:02:sno:¡No estabas el día<BR>de mi encargo! Eso no<BR>está bien, hija.

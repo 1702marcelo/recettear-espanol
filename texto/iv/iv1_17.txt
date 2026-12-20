@@ -5,7 +5,7 @@
 +msg:1:1:¡Buenos díaaas!<KEY><W><C>
 =29 2
 +msg:3:2:...Por fin hemos llegado<BR>a la última semana.<KEY>
-+msg:3:2:Revisa en el menú de pausa<BR>cuánto falta por pagar.<KEY><W><C>
++msg:3:2:Revisa en el menú<BR>de pausa cuánto<BR>falta por pagar.<KEY><W><C>
 =34 3
 +msg:1:1:Sería más rápido que me<BR>lo dijeras tú, Tear...<KEY><W><C>
 =21 2
@@ -13,11 +13,11 @@
 +msg:3:2:¿De verdad quieres<BR>oír la cifra?<KEY><W><C>
 =42 15
 +msg:1:1:...Ehhh...<KEY>
-+msg:1:1:Después le echo un vistazo<BR>a escondidas.<KEY><W><C>
++msg:1:1:Después le echo<BR>un vistazo a escondidas.<KEY><W><C>
 =58 3
 +msg:3:2:Te lo agradecería.<KEY><W><C>
 =62 3
-+msg:1:1:...¿De verdad podremos<BR>pagarlo todo esta semana?<KEY><W><C>
++msg:1:1:...¿De verdad podremos<BR>pagarlo todo<BR>esta semana?<KEY><W><C>
 =22 1
 +msg:3:2:¡Hagamos un último<BR>esfuerzo esta semana!<KEY><W><C>
 =26 1

@@ -1,10 +1,10 @@
 @iv/iv14_12.ivt
 =1 24
-+msg:1:1:¡La taberna siempre está<BR>llena! ¡Qué buen negocio!<KEY><C><W>
++msg:1:1:¡La taberna<BR>siempre está llena!<BR>¡Qué buen negocio!<KEY><C><W>
 =26 3
 +msg:0:2:Sí... Sobre todo<BR>con tantos aventureros<BR>en la ciudad.<KEY><C><W>
 =30 3
-+msg:1:1:Pero... ¿Y si un día<BR>desaparecen las mazmorras<KEY>
++msg:1:1:Pero... ¿Y si un día<BR>desaparecen<BR>las mazmorras<KEY>
 +msg:1:1:y dejan de venir<BR>aventureros?<KEY><C><W>
 =36 2
 +msg:0:2:Seguramente iría<BR>decayendo.<KEY>

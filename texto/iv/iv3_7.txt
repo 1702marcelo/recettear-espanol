@@ -35,7 +35,7 @@
 +msg:2:4:Bueeeno, yo me vuelvo<BR>a la tabernaaa...<KEY><W><C>
 =94 2
 +msg:1:1:Ah, sí...<KEY>
-+msg:1:1:¡Muchas gracias por venir<BR>hasta aquí a avisarme!<KEY><W><C>
++msg:1:1:¡Muchas gracias<BR>por venir hasta aquí<BR>a avisarme!<KEY><W><C>
 =145 7
 +msg:1:1:Una mazmorra nueva...<KEY><W><C>
 =153 4

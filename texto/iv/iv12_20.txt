@@ -24,9 +24,9 @@
 +msg:2:1:Sí... Tendré cuidado.<KEY><W><C>
 =46 1
 +msg:4:19:¡Más te vale! ¡Y aunque<BR>nos hayan arrebatado<BR>Bicbashi,<KEY>
-+msg:4:19:yo misma la recuperaré en<BR>un abrir y cerrar de ojos!<KEY>
++msg:4:19:yo misma la recuperaré<BR>en un abrir y cerrar<BR>de ojos!<KEY>
 =82 1
-+msg:4:19:¡Vamos! ¡No es momento<BR>de perder el tiempo aquí!<KEY>
++msg:4:19:¡Vamos! ¡No<BR>es momento de perder<BR>el tiempo aquí!<KEY>
 =84 2
 +msg:4:19:¡En marcha!<KEY><W><C>
 =87 19
@@ -72,7 +72,7 @@
 =210 2
 +msg:1:2:...Yo...<KEY>
 +msg:1:2:Ya no puedo volver a la<BR>Financiera Terme...<KEY>
-+msg:1:2:Si se sabe que desobedecí<BR>a un humano, tampoco podré<BR>ir con las hadas.<KEY>
++msg:1:2:Si se sabe que<BR>desobedecí a un humano,<BR>las hadas me echarán.<KEY>
 =216 1
 +msg:1:2:...Me quedé sin un lugar<BR>al que volver.<KEY><W><C>
 =46 1
@@ -83,12 +83,12 @@
 +msg:1:2:...¿Recette?<KEY><W><C>
 =46 1
 +msg:2:1:¡Si tienes un hogar<BR>aquí mismo, Tear!<KEY>
-+msg:2:1:¡Y no me vengas con que no<BR>te habías dado cuenta!<KEY><W><C>
++msg:2:1:¡Y no me vengas<BR>con que no te habías<BR>dado cuenta!<KEY><W><C>
 =230 2
 +msg:1:2:Pero... yo...<KEY><W><C>
 =233 2
 +msg:2:1:¡Vamos juntas!<KEY>
-+msg:2:1:Al lugar donde todos se<BR>reúnen... y donde tenemos<BR>nuestro hogar.<KEY>
++msg:2:1:Al lugar donde todos<BR>se reúnen... y donde<BR>tenemos nuestro hogar.<KEY>
 +msg:2:1:¡A Recettear!<KEY><W><C>
 =224 2
 +msg:1:2:...Recette.<KEY><W><C>

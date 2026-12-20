@@ -19,7 +19,7 @@
 +msg:1:1:Este... No entiendo<BR>de qué hablas...<KEY><W><C>
 =88 2
 +msg:0:2:¿Nunca te lo has<BR>preguntado?<KEY>
-+msg:0:2:Mazmorras que cambian<BR>de forma, objetos que<BR>aparecen justo a tiempo...<KEY>
++msg:0:2:Mazmorras que cambian<BR>de forma, objetos que<BR>surgen justo a tiempo...<KEY>
 +msg:0:2:¿Por qué ocurren esos<BR>fenómenos?<KEY><W><C>
 =34 1
 +msg:1:1:Mmm... ¿Porque las<BR>mazmorras están vivas?<KEY><W><C>
@@ -29,7 +29,7 @@
 +msg:1:1:Mmm... ¿Por qué será?<KEY><W><C>
 =27 1
 +msg:4:10:Acumular en exceso<BR>la energía de la tierra<BR>es peligroso...<KEY>
-+msg:4:10:Para mantenerla a un nivel<BR>seguro, creo mazmorras,<KEY>
++msg:4:10:Para mantenerla<BR>a un nivel seguro,<BR>creo mazmorras,<KEY>
 +msg:4:10:monstruos y objetos.<BR>Esa es mi función.<KEY><W><C>
 =108 2
 +msg:0:2:¿Esa es la verdadera<BR>naturaleza de las<BR>mazmorras?<KEY><W><C>
@@ -46,7 +46,7 @@
 =27 1
 +msg:4:10:Fue decisión mía...<KEY><W><C>
 =146 2
-+msg:0:2:Visto así, creo que puedo<BR>entenderlo.<KEY>
++msg:0:2:Visto así, creo<BR>que puedo entenderlo.<KEY>
 =149 1
 +msg:0:2:Recette tiene el don<BR>de hacer que todos<BR>a su alrededor<KEY>
 +msg:0:2:sintamos el impulso<BR>de echarle una mano...<KEY><W><C>
@@ -74,7 +74,7 @@
 =27 1
 +msg:4:10:...Ruinas de Lapislázuli.<BR>Conducen al núcleo<BR>del sistema.<KEY><W><C>
 =33 2
-+msg:1:1:¿Ahí es donde estás, Arma?<KEY><W><C>
++msg:1:1:¿Ahí es donde<BR>estás, Arma?<KEY><W><C>
 =114 2
 +msg:4:10:Sí...<KEY><W><C>
 =190 2
